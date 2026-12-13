@@ -1,0 +1,203 @@
+{
+ "case_id": "case_398",
+ "seconds": 11.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": [
+    "cursor.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_398"
+   },
+   "returned_ids": [
+    "scope_900",
+    "scope_901"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_900"
+   },
+   "returned_ids": [
+    "delivery_1696"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_901"
+   },
+   "returned_ids": [
+    "delivery_1697"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1696"
+   },
+   "returned_ids": [
+    "outcome-report_3564",
+    "outcome-report_3565"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1696"
+   },
+   "returned_ids": [
+    "secondary-report_1765"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1697"
+   },
+   "returned_ids": [
+    "outcome-report_3566",
+    "outcome-report_3567"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1697"
+   },
+   "returned_ids": [
+    "secondary-report_1766"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad_135"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_900",
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad-limit_320",
+    "ad-limit_321",
+    "ad-limit_322"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_901",
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad-limit_323"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1696"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1697"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_398"
+   },
+   "returned_ids": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_900",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ],
+   "raw_reply_chars": 2094
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_398",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_900\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_900\"},\"spend_usd\":446.95,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.06,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.72,\"unit\":\"percent\",\"numerator\":49,\"denominator\":504,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_901\"},\"spend_usd\":446.95,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.59,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.34,\"unit\":\"percent\",\"numerator\":39,\"denominator\":377,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_398\",\"detail\":\"$125 budget, objective cost_per_outcome, first_exercise_test_failure_rate <= 12%, as_of 2026-10-07, decision deadline 2026-10-10\"},{\"source_id\":\"scope_900\",\"detail\":\"Northeast facebook_feed desktop en-US is eligible and has no scope cap\"},{\"source_id\":\"scope_901\",\"detail\":\"West Coast facebook_feed desktop en-US is eligible with a $75 scope cap\"},{\"source_id\":\"outcome-report_3565\",\"detail\":\"ad_135 in scope_900 had 110 confirmed first submitted reviews on $446.95 spend, which is $4.06 per outcome\"},{\"source_id\":\"secondary-report_1765\",\"detail\":\"ad_135 in scope_900 had a first-exercise test failure rate of 49/504 = 9.72%, which meets the <=12% limit\"},{\"source_id\":\"outcome-report_3567\",\"detail\":\"ad_136 in scope_901 had 80 confirmed outcomes on $446.95 spend, which is $5.59 per outcome\"},{\"source_id\":\"secondary-report_1766\",\"detail\":\"ad_136 in scope_901 had a failure rate of 39/377 = 10.34%, which meets the limit\"},{\"source_id\":\"ad-limit_321\",\"detail\":\"Governing $125 worker-slot cap for ad_135, in effect from 2026-10-06; capacity is local and cannot be transferred\"},{\"source_id\":\"ad-limit_322\",\"detail\":\"Next worker-slot release for ad_135 takes effect 2026-10-11, after as_of and the 2026-10-10 deadline, so it cannot back today's booking\"},{\"source_id\":\"ad-limit_323\",\"detail\":\"ad_136 backup capacity is capped at $62 in scope_901\"}]",
+  "rationale": "We fund ad_135 in Northeast with the full $125. It has the lowest confirmed cost per review ($4.06) and a 9.72% failure rate within the 12% limit, and $125 matches its governing worker-slot cap (ad-limit_321). ad_136 in West Coast also qualifies ($5.59, 10.34%), but it costs more per review and no budget remains. Nothing is unallocated. The 2026-10-11 slot release falls after the deadline."
+ }
+}

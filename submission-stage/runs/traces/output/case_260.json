@@ -1,0 +1,237 @@
+{
+ "case_id": "case_260",
+ "seconds": 12.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": [
+    "nvidia.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_260"
+   },
+   "returned_ids": [
+    "scope_457",
+    "scope_458"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_457"
+   },
+   "returned_ids": [
+    "delivery_1010",
+    "delivery_1011"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_458"
+   },
+   "returned_ids": [
+    "delivery_1012"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1010"
+   },
+   "returned_ids": [
+    "outcome-report_2079",
+    "outcome-report_2082",
+    "outcome-report_2083",
+    "outcome-report_2086"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1010"
+   },
+   "returned_ids": [
+    "secondary-report_1079"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1011"
+   },
+   "returned_ids": [
+    "outcome-report_2080",
+    "outcome-report_2081"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1011"
+   },
+   "returned_ids": [
+    "secondary-report_1080"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1012"
+   },
+   "returned_ids": [
+    "outcome-report_2084",
+    "outcome-report_2085"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1012"
+   },
+   "returned_ids": [
+    "secondary-report_1081"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_457",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_458",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_457",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad-limit_98"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1010"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1011"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1012"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_260"
+   },
+   "returned_ids": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_457",
+   "allocation_usd": 60.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ],
+   "raw_reply_chars": 2028
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_260",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_457\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": 60,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_457\"},\"spend_usd\":160.35,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.52,\"unit\":\"percent\",\"numerator\":16,\"denominator\":290,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_457\"},\"spend_usd\":190.41,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.31,\"unit\":\"percent\",\"numerator\":12,\"denominator\":226,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_260\",\"detail\":\"$120 budget, objective cost_per_outcome, failed_guide_delivery_rate <= 8%, cutoff 2026-08-19, decision deadline 2026-08-22\"},{\"source_id\":\"scope_457\",\"detail\":\"Northeast facebook_feed iOS en-US, the only eligible scope, cap $120\"},{\"source_id\":\"scope_458\",\"detail\":\"West Coast scope is not eligible, so ad_46's settled $13.36 result there cannot back spend\"},{\"source_id\":\"ad-limit_98\",\"detail\":\"Governing $60 ceiling on ad_47, effective 2026-08-18, in effect at as_of\"},{\"source_id\":\"outcome-report_2081\",\"detail\":\"ad_47 in scope_457: 36 confirmed downloads on $190.41, cost per outcome $5.29\"},{\"source_id\":\"secondary-report_1080\",\"detail\":\"ad_47 failed guide delivery rate 5.31% (12/226), meets the 8% limit\"},{\"source_id\":\"outcome-report_2082\",\"detail\":\"ad_46 in scope_457 qualifying count is pending (review open) and settles 2026-08-23, after the 2026-08-22 deadline\"},{\"source_id\":\"outcome-report_2086\",\"detail\":\"Dashboard shows 0 for ad_46, but it is a placeholder and not the signed settled count\"},{\"source_id\":\"secondary-report_1079\",\"detail\":\"ad_46 failed guide delivery rate 5.52% (16/290), meets the limit, but the primary is still unsettled\"},{\"source_id\":\"outcome-report_2085\",\"detail\":\"ad_46 in scope_458: 6 outcomes on $80.16 ($13.36), in an ineligible scope\"}]",
+  "rationale": "Fund ad_47 in scope_457 at $60, its governing ad-limit_98 cap; it has a $5.29 cost per outcome and a 5.31% failure rate. ad_46's scope_457 count is pending until 2026-08-23, and the dashboard 0 is only a placeholder. That means the account note's settled-zero condition is unmet, so no follow-up test or creative revision is proposed yet. $60 stays unallocated."
+ }
+}

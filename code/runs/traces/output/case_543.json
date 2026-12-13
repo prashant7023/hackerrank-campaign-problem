@@ -1,0 +1,631 @@
+{
+ "case_id": "case_543",
+ "seconds": 17.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned_ids": [
+    "flipkart.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_543"
+   },
+   "returned_ids": [
+    "scope_1003",
+    "scope_1004",
+    "scope_1005"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1003"
+   },
+   "returned_ids": [
+    "delivery_1841",
+    "delivery_1842"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1004"
+   },
+   "returned_ids": [
+    "delivery_1843",
+    "delivery_1844"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1005"
+   },
+   "returned_ids": [
+    "delivery_1845",
+    "delivery_1846"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned_ids": [
+    "ad_88",
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1841"
+   },
+   "returned_ids": [
+    "outcome-report_3869",
+    "outcome-report_3870"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1841"
+   },
+   "returned_ids": [
+    "secondary-report_1910"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1842"
+   },
+   "returned_ids": [
+    "outcome-report_3871",
+    "outcome-report_3872"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1842"
+   },
+   "returned_ids": [
+    "secondary-report_1911"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1843"
+   },
+   "returned_ids": [
+    "outcome-report_3873",
+    "outcome-report_3874"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1843"
+   },
+   "returned_ids": [
+    "secondary-report_1912"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1844"
+   },
+   "returned_ids": [
+    "outcome-report_3875",
+    "outcome-report_3876"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1844"
+   },
+   "returned_ids": [
+    "secondary-report_1913"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1845"
+   },
+   "returned_ids": [
+    "outcome-report_3877",
+    "outcome-report_3878"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1845"
+   },
+   "returned_ids": [
+    "secondary-report_1914"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1846"
+   },
+   "returned_ids": [
+    "outcome-report_3879",
+    "outcome-report_3880"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1846"
+   },
+   "returned_ids": [
+    "secondary-report_1915"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_734"
+   },
+   "returned_ids": [
+    "outcome-report_1069",
+    "outcome-report_1070"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_734"
+   },
+   "returned_ids": [
+    "secondary-report_596"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_735"
+   },
+   "returned_ids": [
+    "outcome-report_1071",
+    "outcome-report_1072"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_735"
+   },
+   "returned_ids": [
+    "secondary-report_597"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_736"
+   },
+   "returned_ids": [
+    "outcome-report_1073",
+    "outcome-report_1074"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_736"
+   },
+   "returned_ids": [
+    "secondary-report_598"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_737"
+   },
+   "returned_ids": [
+    "outcome-report_1075",
+    "outcome-report_1076"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_737"
+   },
+   "returned_ids": [
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1984"
+   },
+   "returned_ids": [
+    "outcome-report_4169",
+    "outcome-report_4170"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1984"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2187"
+   },
+   "returned_ids": [
+    "outcome-report_4594",
+    "outcome-report_4595"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2187"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_85"
+   },
+   "returned_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_86"
+   },
+   "returned_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_85"
+   },
+   "returned_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_86"
+   },
+   "returned_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_85"
+   },
+   "returned_ids": [
+    "ad_85"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_86"
+   },
+   "returned_ids": [
+    "ad_86"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_88"
+   },
+   "returned_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_88"
+   },
+   "returned_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1003",
+    "ad_id": "ad_85"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1004",
+    "ad_id": "ad_85"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1005",
+    "ad_id": "ad_85"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1003",
+    "ad_id": "ad_86"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1004",
+    "ad_id": "ad_86"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1005",
+    "ad_id": "ad_86"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_271",
+    "ad_id": "ad_88"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_272",
+    "ad_id": "ad_88"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1096",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1242",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_273",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_274",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 12
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1841"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1842"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1843"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1844"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1845"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1846"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_734"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_735"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_736"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_737"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1984"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2187"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_543"
+   },
+   "returned_ids": [
+    "ad_85 (campaign) image media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "ad_86 (campaign) image media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_85",
+   "scope_id": "scope_1003",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_85 (campaign) image media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "ad_86 (campaign) image media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+   ],
+   "raw_reply_chars": 3226
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_543",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1003\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_85\",\"scope\":{\"scope_id\":\"scope_1003\"},\"spend_usd\":761.2,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.38,\"unit\":\"percent\",\"numerator\":72,\"denominator\":976,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_86\",\"scope\":{\"scope_id\":\"scope_1003\"},\"spend_usd\":761.2,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.65,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.32,\"unit\":\"percent\",\"numerator\":39,\"denominator\":533,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_85\",\"element\":\"product image matched to saved-clothing audience\",\"reference\":\"Image 1: model wearing a black polo shirt with a white logo on a plain white background\",\"proposed_change\":\"Keep this apparel image as the iOS Hyderabad creative. Do not credit the image alone for the win until a test isolates it.\",\"reason\":\"In eligible iOS scope_1003, ad_85 costs $5.01 per outcome against $8.65 for ad_86. Image, copy and product category all differ between the two ads, so no single element is isolated.\",\"source_id\":\"outcome-report_3870\"},{\"ad_variant_id\":\"ad_86\",\"element\":\"copy/image consistency\",\"reference\":\"Copy line 'Start with something for your home'; Image 2: red acupressure twister disc\",\"proposed_change\":\"If ad_86 is revised for this audience, show an item that matches the copy and the saved-clothing audience.\",\"reason\":\"The copy says 'home', the file name says pet accessory, and the image shows a fitness disc. None of these matches an audience that saved a clothing item. In scope_1003, ad_86 had 88 outcomes against 152 for ad_85 at equal spend.\",\"source_id\":\"outcome-report_3872\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_543\",\"detail\":\"$120 budget, cost_per_outcome objective, first_order_delivery_failure_rate <= 10%, as_of 2026-11-20\"},{\"source_id\":\"scope_1003\",\"detail\":\"Hyderabad iOS app_acquisition scope is the only eligible scope; cap $120\"},{\"source_id\":\"scope_1004\",\"detail\":\"Hyderabad Android scope is not eligible, so ad_86's $4.14 cost per outcome there cannot be funded\"},{\"source_id\":\"scope_1005\",\"detail\":\"Pune Android feed scope is not eligible, so ad_86's $5.80 there cannot be funded\"},{\"source_id\":\"outcome-report_3870\",\"detail\":\"ad_85 in scope_1003: 152 qualifying first orders on $761.20, $5.01 per outcome\"},{\"source_id\":\"secondary-report_1910\",\"detail\":\"ad_85 in scope_1003: delivery failure 72/976 = 7.38%, within the 10% limit\"},{\"source_id\":\"outcome-report_3872\",\"detail\":\"ad_86 in scope_1003: 88 outcomes on $761.20, $8.65 per outcome\"},{\"source_id\":\"secondary-report_1911\",\"detail\":\"ad_86 in scope_1003: delivery failure 39/533 = 7.32%, within the limit\"},{\"source_id\":\"outcome-report_3876\",\"detail\":\"ad_86 in scope_1004 (Android): $4.14 per outcome, so the winning ad flips by OS\"},{\"source_id\":\"outcome-report_4170\",\"detail\":\"Peer ad_91 in Hyderabad iOS first-time scope_1096: $9.01 per outcome; no delivery-failure rate, so it is a benchmark only\"}]",
+  "rationale": "All $120 goes to ad_85 in scope_1003, the only eligible scope: $5.01 per first delivered order with 7.38% delivery failure (limit 10%), beating ad_86 at $8.65. The OS/scope breakdown matters: ad_86 is cheaper on Android ($4.14) and in Pune ($5.80), but those scopes are ineligible. Peer Meesho results lack the failure rate. Nothing is left unallocated."
+ }
+}

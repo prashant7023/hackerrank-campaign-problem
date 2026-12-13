@@ -1,0 +1,374 @@
+{
+ "case_id": "case_178",
+ "seconds": 13.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": [
+    "nvidia.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_178"
+   },
+   "returned_ids": [
+    "scope_744",
+    "scope_745",
+    "scope_746"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_744"
+   },
+   "returned_ids": [
+    "delivery_1452",
+    "delivery_1453"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_745"
+   },
+   "returned_ids": [
+    "delivery_1454",
+    "delivery_1455"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_746"
+   },
+   "returned_ids": [
+    "delivery_1456",
+    "delivery_1457"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1452"
+   },
+   "returned_ids": [
+    "outcome-report_3054",
+    "outcome-report_3055"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1452"
+   },
+   "returned_ids": [
+    "secondary-report_1521"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1453"
+   },
+   "returned_ids": [
+    "outcome-report_3056",
+    "outcome-report_3057"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1453"
+   },
+   "returned_ids": [
+    "secondary-report_1522"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1454"
+   },
+   "returned_ids": [
+    "outcome-report_3058",
+    "outcome-report_3059"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1454"
+   },
+   "returned_ids": [
+    "secondary-report_1523"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1455"
+   },
+   "returned_ids": [
+    "outcome-report_3060",
+    "outcome-report_3061"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1455"
+   },
+   "returned_ids": [
+    "secondary-report_1524"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1456"
+   },
+   "returned_ids": [
+    "outcome-report_3062",
+    "outcome-report_3063"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1456"
+   },
+   "returned_ids": [
+    "secondary-report_1525"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1457"
+   },
+   "returned_ids": [
+    "outcome-report_3064",
+    "outcome-report_3065"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1457"
+   },
+   "returned_ids": [
+    "secondary-report_1526"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_744",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_745",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_746",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_744",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_745",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_746",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 6
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1452"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1453"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1454"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1455"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1456"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1457"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_178"
+   },
+   "returned_ids": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_744",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ],
+   "raw_reply_chars": 2196
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_178",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_744\"},\"spend_usd\":320.44,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.71,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.76,\"unit\":\"percent\",\"numerator\":12,\"denominator\":252,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_744\"},\"spend_usd\":320.44,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.25,\"unit\":\"percent\",\"numerator\":12,\"denominator\":192,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_745\"},\"spend_usd\":320.44,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.63,\"unit\":\"percent\",\"numerator\":32,\"denominator\":568,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_745\"},\"spend_usd\":320.44,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.29,\"unit\":\"percent\",\"numerator\":27,\"denominator\":429,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_178\",\"detail\":\"$120 budget, objective cost_per_outcome, failed_guide_delivery_rate <= 8%, cutoff 2026-08-22, decision deadline 2026-08-25\"},{\"source_id\":\"scope_744\",\"detail\":\"Northeast facebook_feed mobile iOS, eligible, cap $120: the only scope that can take spend\"},{\"source_id\":\"scope_745\",\"detail\":\"Northeast facebook_feed desktop web, eligible but cap $0, so it cannot be funded\"},{\"source_id\":\"scope_746\",\"detail\":\"West Coast facebook_feed mobile Android, not eligible\"},{\"source_id\":\"outcome-report_3055\",\"detail\":\"ad_46 in scope_744: 68 confirmed guide downloads on $320.44 spend, $4.71 per download\"},{\"source_id\":\"secondary-report_1521\",\"detail\":\"ad_46 in scope_744: failed guide delivery 12/252 = 4.76%, meets the <=8% limit\"},{\"source_id\":\"outcome-report_3057\",\"detail\":\"ad_47 in scope_744: 36 confirmed downloads on $320.44 spend, $8.90 per download\"},{\"source_id\":\"secondary-report_1522\",\"detail\":\"ad_47 in scope_744: failed guide delivery 12/192 = 6.25%, meets the limit\"},{\"source_id\":\"outcome-report_3061\",\"detail\":\"ad_47 in scope_745 desktop: $3.81 per download (84 downloads), but that scope's cap is $0\"},{\"source_id\":\"secondary-report_1524\",\"detail\":\"ad_47 in scope_745: failed guide delivery 27/429 = 6.29%\"},{\"source_id\":\"outcome-report_3059\",\"detail\":\"ad_46 in scope_745 desktop: $10.01 per download (32 downloads), the reverse of the mobile ranking\"},{\"source_id\":\"outcome-report_3065\",\"detail\":\"ad_47 in scope_746: $5.22 per download (116 downloads), but the scope is ineligible\"}]",
+  "rationale": "Fund ad_46 in scope_744 (Northeast iOS mobile) with the full $120: $4.71 per download with 4.76% failed delivery, versus ad_47 at $8.90 there. The device breakdown is what matters. Pooled, and on desktop ($3.81, scope_745), ad_47 looks better, but desktop is capped at $0. West Coast (scope_746) is ineligible. Nothing is left unallocated."
+ }
+}

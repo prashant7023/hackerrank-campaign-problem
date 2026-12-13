@@ -1,0 +1,233 @@
+{
+ "case_id": "case_510",
+ "seconds": 15.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": [
+    "linkedin.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_510"
+   },
+   "returned_ids": [
+    "scope_590",
+    "scope_591"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_590"
+   },
+   "returned_ids": [
+    "delivery_1212",
+    "delivery_1213"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_591"
+   },
+   "returned_ids": [
+    "delivery_1214"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1212"
+   },
+   "returned_ids": [
+    "outcome-report_2535",
+    "outcome-report_2536"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1212"
+   },
+   "returned_ids": [
+    "secondary-report_1281"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1213"
+   },
+   "returned_ids": [
+    "outcome-report_2537",
+    "outcome-report_2538"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1213"
+   },
+   "returned_ids": [
+    "secondary-report_1282"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1214"
+   },
+   "returned_ids": [
+    "outcome-report_2539",
+    "outcome-report_2540"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1214"
+   },
+   "returned_ids": [
+    "secondary-report_1283"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_590",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_591",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_590",
+    "ad_id": "ad_132"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1212"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1213"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1214"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_510"
+   },
+   "returned_ids": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_590",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ],
+   "raw_reply_chars": 2421
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_510",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_590\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_590\"},\"spend_usd\":272.1,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":11,\"unit\":\"percent\",\"numerator\":11,\"denominator\":100,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_590\"},\"spend_usd\":272.1,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.05,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8,\"unit\":\"percent\",\"numerator\":20,\"denominator\":250,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_132\",\"element\":\"draft-to-publish follow-through\",\"reference\":\"copy line: '3M+ views and no conversions? Smells a lot like bullspend. LinkedIn Ads' / CTA 'Try the campaign exercise'\",\"proposed_change\":\"Keep the bull$pend hook. Consider adding a step that tells drafters how to reach published status in the sandbox.\",\"reason\":\"In Texas, ad_132 produced 256 sandbox drafts but only 45 verified first publishes. ad_131 produced 154 drafts and 60 publishes. No test isolates the copy, so treat this as a hypothesis, not credit for a creative element.\",\"source_id\":\"outcome-report_2537\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_510\",\"detail\":\"$120 budget, objective cost_per_outcome, first_sandbox_publish_failure_rate <= 10%, cutoff 2026-08-29\"},{\"source_id\":\"scope_590\",\"detail\":\"Texas linkedin_feed is eligible, cap $120\"},{\"source_id\":\"scope_591\",\"detail\":\"New York linkedin_feed is not eligible, so ad_131's 9% failure rate there ($4.36 per outcome) cannot back spend\"},{\"source_id\":\"outcome-report_2538\",\"detail\":\"ad_132 in Texas: 45 verified first publishes on $272.10, $6.05 per outcome, confirmed\"},{\"source_id\":\"secondary-report_1282\",\"detail\":\"ad_132 in Texas: failure rate 20/250 = 8%, meets the 10% limit\"},{\"source_id\":\"outcome-report_2536\",\"detail\":\"ad_131 in Texas: 60 publishes on $272.10, $4.54 per outcome\"},{\"source_id\":\"secondary-report_1281\",\"detail\":\"ad_131 in Texas: failure rate 11/100 = 11%, breaches the 10% limit\"},{\"source_id\":\"secondary-report_1283\",\"detail\":\"ad_131 in New York: 9/100 = 9%, in an ineligible scope\"},{\"source_id\":\"outcome-report_2535\",\"detail\":\"ad_131 in Texas: 154 sandbox drafts created\"},{\"source_id\":\"outcome-report_2537\",\"detail\":\"ad_132 in Texas: 256 sandbox drafts created\"}]",
+  "rationale": "The full $120 goes to ad_132 in Texas: $6.05 per verified first publish, with an 8% failure rate (20/250) under the 10% cap. ad_131 is cheaper at $4.54 but is rejected for an 11% failure rate in Texas. Its 9% result is in New York, which is ineligible. Nothing is left unallocated."
+ }
+}

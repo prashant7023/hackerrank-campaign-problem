@@ -1,0 +1,242 @@
+{
+ "case_id": "case_116",
+ "seconds": 16.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned_ids": [
+    "amul.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_116"
+   },
+   "returned_ids": [
+    "scope_373",
+    "scope_374",
+    "scope_375"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_373"
+   },
+   "returned_ids": [
+    "delivery_882"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_374"
+   },
+   "returned_ids": [
+    "delivery_883"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_375"
+   },
+   "returned_ids": [
+    "delivery_884"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_882"
+   },
+   "returned_ids": [
+    "outcome-report_1784",
+    "outcome-report_1785"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_882"
+   },
+   "returned_ids": [
+    "secondary-report_951"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_883"
+   },
+   "returned_ids": [
+    "outcome-report_1786",
+    "outcome-report_1787"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_883"
+   },
+   "returned_ids": [
+    "secondary-report_952"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_884"
+   },
+   "returned_ids": [
+    "outcome-report_1788",
+    "outcome-report_1789"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_884"
+   },
+   "returned_ids": [
+    "secondary-report_953"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_72"
+   },
+   "returned_ids": [
+    "ad_72"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_71"
+   },
+   "returned_ids": [
+    "ad_71"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_72"
+   },
+   "returned_ids": [
+    "ad_72"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_374",
+    "ad_id": "ad_71"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_373",
+    "ad_id": "ad_72"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_375",
+    "ad_id": "ad_72"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_882"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_883"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_884"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_116"
+   },
+   "returned_ids": [
+    "ad_72 (campaign) image media/amul/parbhani-parlour-1705825387657865.jpg",
+    "ad_71 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope_id": "scope_373",
+   "allocation_usd": 150.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_72 (campaign) image media/amul/parbhani-parlour-1705825387657865.jpg",
+    "ad_71 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+   ],
+   "raw_reply_chars": 3417
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_116",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_373\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_373\"},\"spend_usd\":586.98,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":10,\"unit\":\"percent\",\"numerator\":60,\"denominator\":600,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_374\"},\"spend_usd\":586.98,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8,\"unit\":\"percent\",\"numerator\":48,\"denominator\":600,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"store address in image\",\"reference\":\"Image text: 'PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136' vs copy line 'In Panchvati, Nashik? Visit the Amul Scooping Parlour'\",\"proposed_change\":\"Replace the image address with the participating Panchvati, Nashik parlour address so the image matches the copy and the Nashik scope.\",\"reason\":\"The image names a Sambhajinagar store. That city is outside the campaign's Parbhani/Nashik markets. Shoppers may go to a non-participating parlour, which can push up invalid campaign codes (now 8.0%, 48/600).\",\"source_id\":\"secondary-report_952\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"store address and location pin in image\",\"reference\":\"Image text: 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA-431401'\",\"proposed_change\":\"Keep the Parbhani address and pin as they are. It matches the copy line 'Near a participating Amul parlour in Parbhani?'\",\"reason\":\"The image, copy and Parbhani scope all agree. This ad has the lowest eligible cost per verified purchase ($6.52, 90 outcomes).\",\"source_id\":\"outcome-report_1785\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_116\",\"detail\":\"$150 budget, objective cost_per_outcome, invalid_campaign_code_rate <= 10%, cutoff 2026-05-23\"},{\"source_id\":\"scope_373\",\"detail\":\"Parbhani facebook_feed is eligible with no cap, so it can take the full $150\"},{\"source_id\":\"scope_374\",\"detail\":\"Nashik facebook_feed is eligible with a $150 cap\"},{\"source_id\":\"scope_375\",\"detail\":\"Nashik scope is not eligible, so ad_72's $5.82 there cannot be funded\"},{\"source_id\":\"outcome-report_1785\",\"detail\":\"ad_72/scope_373: 90 verified purchases on $586.98 spend = $6.52 per outcome, confirmed\"},{\"source_id\":\"secondary-report_951\",\"detail\":\"ad_72/scope_373: invalid code rate 60/600 = 10.0%, which meets the 10% limit exactly\"},{\"source_id\":\"outcome-report_1787\",\"detail\":\"ad_71/scope_374: 60 verified purchases on $586.98 = $9.78 per outcome, confirmed\"},{\"source_id\":\"secondary-report_952\",\"detail\":\"ad_71/scope_374: invalid code rate 48/600 = 8.0%, meets the limit\"},{\"source_id\":\"outcome-report_1789\",\"detail\":\"ad_72/scope_375: $5.82 per outcome, but the scope is ineligible\"},{\"source_id\":\"secondary-report_953\",\"detail\":\"ad_72/scope_375: invalid code rate 45/500 = 9.0%, not usable because the scope is ineligible\"},{\"source_id\":\"ad_71\",\"detail\":\"Copy names Panchvati, Nashik, but the image address is in Sambhajinagar\"},{\"source_id\":\"ad_72\",\"detail\":\"Copy and image both name the Parbhani parlour\"}]",
+  "rationale": "All $150 goes to ad_72 in Parbhani (scope_373). It has the lowest eligible cost per verified purchase ($6.52) and a confirmed 10.0% invalid-code rate, which meets the limit. ad_71 in Nashik costs more ($9.78) and its image shows a Sambhajinagar address. ad_72's ineligible Nashik scope is excluded. ad_72 sits exactly at the 10% limit, so one more invalid code would breach it."
+ }
+}

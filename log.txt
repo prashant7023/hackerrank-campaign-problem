@@ -1,0 +1,279 @@
+## [2026-12-13T07:42:15Z] SESSION START
+
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+Repo Root: d:/hackerank/repo
+Branch: main (shallow clone of interviewstreet/hackerrank-orchestrate-december26)
+Worktree: main
+Parent Agent: none
+
+## [2026-12-13T07:42:15Z] Understand problem and plan solution
+
+User Prompt:
+Shared an earlier claude.ai chat summary of the HackerRank Orchestrate "Are the Campaigns Working?" problem and asked whether Claude could access the shared chat link; asked to think through the solution before building.
+
+Agent Response Summary:
+Could not open the claude.ai chat link (needs a logged-in browser session); used the pasted summary instead. Cloned the starter repo, read problem_statement.md, output_json.md, AGENTS.md, SUBMISSION.md, the SQLite schemas and several worked samples (cost_per_outcome, net_value, max_confirmed_outcomes). Proposed a hybrid design: deterministic evidence + metric + allocation engine, LLM for question parsing (hidden constraints), creative/test recommendations and rationale, plus a code verifier and an evaluator scored against the 37 samples. No solution code written yet.
+
+Actions:
+- git clone --depth 1 of the starter repo into d:/hackerank/repo
+- Read problem statement, JSON field guide, submission rules, DB schemas, sample outputs
+- Created this log.txt
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+code/main.py and code/evaluation/* in the starter are empty placeholders. Open question: which LLM provider/API key the user has available.
+
+## [2026-12-13T07:57:31Z] Build agent, evaluator, and run on samples and full set
+
+User Prompt:
+Pasted the HackerRank challenge page text (requirements: read CSVs and local media, exact output schema, evaluation workflow, no hardcoded answers, avoid purely deterministic/regex solutions; three uploads) and the dataset link; allowed use of Claude Fable to build the best solution.
+
+Agent Response Summary:
+Built the agent in code/: evidence tools over the SQLite files, a deterministic evidence pack (as_of filtering, latest visible revisions, pending detection, governing ad limit, metrics, greedy default allocation), creative inspection (OpenCV frames at video-segment midpoints, image stills), an Opus 5.5 planner that reads request + brief + pack + creatives and returns a JSON plan, a verifier with one LLM repair round and a final clip, and a renderer. Built the evaluator (evidence / reasoning / decision / contract checks, gold comparison) and a usage-report generator. A Fable subagent reverse-engineered the sample rules (37/37) and listed scored-set features absent from samples. Sample run: 37/37 PASS, allocations/unallocated/metrics/tests all match worked answers. Started the full 500-case run.
+
+Actions:
+- Subagent (parent: this session, model fable): read-only rule derivation on sample_output.csv; reported 37/37 match and scored-set edge cases (multiple ad limits, future-effective limits, revised outcome rows, override sentences).
+- Wrote code/agent/{store,evidence,media,llm,prompts,planner,verify,render}.py, code/main.py, code/evaluation/{main,usage_report}.py, code/README.md, code/requirements.txt.
+- No API key on the machine: LLM client uses the local claude CLI headless (system prompt replaced, tools disabled) with token accounting and a disk cache; Anthropic SDK used when ANTHROPIC_API_KEY is set.
+- Correction: default allocation first chose one ad per scope (35/37); changed to a global greedy with per-scope room (37/37).
+- Correction: planner treated a what-if stress test as a funding gate (case_28 funded nothing); prompt now says what-ifs are reported, not gates. Also stopped the model restating computed metric rows.
+- Correction: evaluator compared extra metric rows against canonical ones; now checks canonical rows only.
+- Full run: python code/main.py --workers 12 (running).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+Planner model at runtime: claude-opus-5-5 via claude CLI. Remaining: full-run evaluation, usage report, packaging of code.zip and chat_transcript.zip.
+
+## [2026-12-13T08:14:40Z] Full scored run, evaluation, usage report, code.zip
+
+User Prompt:
+(No new user prompt; continuation of the previous turn's build-and-run request. Entry records background-run completion and packaging.)
+
+Agent Response Summary:
+Full run on dataset/marketing_requests.csv completed: 500/500 rows, 0 failed cases, 512 model calls (12 verifier-triggered repairs), est. $40.20 at Opus 5.5 list prices via the claude CLI backend. Evaluator: 500 PASS / 0 WARN / 0 FAIL on its hard checks; 74 plans departed from the rule-based default for request-specific rules. Wrote usage_report.md and built code.zip (518 files incl. 500 scored traces), verified by extracting to a clean folder and running one case.
+
+Actions:
+- python code/main.py --workers 12 -> output.csv (repo root)
+- python code/evaluation/main.py --out output.csv --report code/evaluation/evaluation.md
+- python code/evaluation/usage_report.py --usage code/runs/output_usage.json
+- python make_submission.py code -> code.zip; clean-extract test run of case_37 succeeded
+- README: clarified that code.zip extracts into code/ beside dataset/
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+Remaining: chat_transcript.zip must be built after this Claude Code session is closed (python make_submission.py transcript --session e747a280-f695-48b5-9e4d-5c01ad558f4a); the evaluator's PASS covers hard constraints and metric correctness, not the quality of the model's judgment on request-specific rules.
+
+## [2026-12-13T08:23:32Z] Upload guidance
+
+User Prompt:
+Shared a screenshot of the HackerRank submission page, step 1 of 3 "Upload Code" (Solution ZIP with README, max 50 MB).
+
+Agent Response Summary:
+Gave the upload order: code.zip (1.1 MB, README.md at zip root) for step 1, output.csv for step 2, and chat_transcript.zip for step 3, built after closing the Claude Code session.
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+Final step for the participant: close the session, run python make_submission.py transcript --session e747a280-f695-48b5-9e4d-5c01ad558f4a, upload chat_transcript.zip.
+
+## [2026-12-13T08:25:10Z] Wrong zip selected for upload
+
+User Prompt:
+Shared a screenshot of D:\hackerank showing a self-made prashant-repo.zip of 56.3 MB and asked why the file is 56 MB.
+
+Agent Response Summary:
+Explained that zip contains the whole repository (dataset with media videos, .git, LLM cache, frames), which is over the 50 MB limit and includes the dataset the rules exclude. Pointed to the prepared D:\hackerank\repo\code.zip (1.1 MB) instead.
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:28:11Z] Explain what was built
+
+User Prompt:
+"what we build and what problem solved"
+
+Agent Response Summary:
+Explained in plain language the problem (ad agency budget decisions for 500 client requests under budgets, caps, cutoff dates and a guardrail metric), the solution (code-computed evidence and metrics, Opus 5.5 planner with vision, deterministic verifier with repair, evaluator), and results (37/37 sample match, 500/500 rows, 74 request-specific overrides, ~$40 run), framed for the AI interview.
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:31:47Z] Interview prep: as_of cutoff handling
+
+User Prompt:
+Asked whether records published after as_of are dropped or kept, and why; wanted a fast, clean answer.
+
+Agent Response Summary:
+Explained that such records are dropped from metrics and citations (reported_on > as_of is invisible); visible-but-unsettled records count as pending; future-effective limits are shown but never govern. Reason: the decision is made at as_of, so later data is look-ahead; the problem statement requires it and the samples confirm it.
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:35:12Z] Interview prep: pending results block spend
+
+User Prompt:
+Asked yes/no whether a result published before the cutoff but settling after it fully blocks that ad's spend, and where in the code that is decided.
+
+Agent Response Summary:
+Yes for that (ad, scope) pair. Pointed to evidence.py (pending status lines 82/106, meets_limit None line 113, fundable gate line 218, default allocation line 255), verify.py (check_plan error line 43 triggers the repair round; clip_plan line 78 drops it as the final guard). Noted the same ad in another scope with settled evidence can still be funded.
+
+Actions:
+- Grep for line numbers; appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:36:52Z] Interview prep: what stops the planner funding pending evidence
+
+User Prompt:
+Asked what stops the LLM planner from funding an ad whose evidence is pending, and which check enforces it.
+
+Agent Response Summary:
+Prompt rule (prompts.py:15) is guidance only; enforcement is check_plan (verify.py:43, called at planner.py:75, rechecked after repair at planner.py:84) and clip_plan (verify.py:78, planner.py:94) which drops the allocation regardless of the model; the evaluator reruns check_plan (evaluation/main.py:73).
+
+Actions:
+- Grep for call sites; appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:40:09Z] Interview prep: misattributed evidence ids
+
+User Prompt:
+Asked what verify.py catches and what clip_plan does if the LLM cites a real evidence id that belongs to a different ad, or a settled result from the wrong market.
+
+Agent Response Summary:
+Funding is safe: verify.py and clip_plan look up status by the allocation's own (ad, scope) key (verify.py:32, 75), so a citation cannot unlock spend. Citations are only checked for existence and visibility at as_of (verify.py:54, clip at verify.py:100); a real id attached to the wrong ad passes both. The evaluator only warns when a funded pair cites none of its own records (evaluation/main.py:81). Reported this as a real gap and offered an ownership check.
+
+Actions:
+- Grep for line numbers; appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:43:07Z] Interview prep: primary user and cost of a bad decision
+
+User Prompt:
+Relayed an interviewer question: who is the primary user, and what does a bad budget decision cost them in a case from the data? (Ownership-check fix offered last turn was not taken up; no code changes.)
+
+Agent Response Summary:
+Primary user: the agency media buyer / account lead who books spend for the client. Costs illustrated with verified sample numbers: case_01 Starbucks Boston (cheaper video 6 USD/order but 12% uninstalls vs 10% limit), case_19 Amazon Atlanta (cheapest ad 18.52% substitution vs 7%; cheaper ad_84 still pending), case_10 Samsung (cheapest ad 19.05% returns vs 8%).
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:45:38Z] Interview prep: case_01 guardrail metric and cap value
+
+User Prompt:
+Relayed interviewer follow-up: which metric is the 10% limit on in the Starbucks request, and what value does the code use for the ~55 USD cap?
+
+Agent Response Summary:
+Ran build_pack on case_01. Limit is seven_day_uninstall_rate <= 10; ad_12 Boston = 1/25 = 4.0%. Cap is exactly 55.0 USD = min(scope_110 cap 70, ad-limit_01 max_spend 55, remaining_capacity 12 x 9 USD = 108), evidence.py:202-215; source ad-limit_01.
+
+Actions:
+- Ran build_pack for case_01 and grep for cap lines; appended this entry (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:48:03Z] Interview prep: binding cap clarification
+
+User Prompt:
+Interviewer follow-up asking which of the three cap candidates binds and which ad limit governs as of June 5 (question restated 55 as remaining capacity and 108 as rupees).
+
+Agent Response Summary:
+Corrected the mix-up: 55 USD is ad-limit_01 max_spend_usd (binding); remaining capacity is 12 orders (12 x 9 USD = 108 USD); 70 USD is the scope_110 cap. Governing limit at 2026-06-05 is ad-limit_01 (only limit for ad_12 in scope_110, effective and reported 2026-06-05).
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:49:50Z] Interview prep: source of the 55 USD cap
+
+User Prompt:
+Interviewer asked whether the 55 USD cap comes from the ad limit record itself or is computed from remaining capacity after prior spend.
+
+Agent Response Summary:
+It is read directly from ad-limit_01 max_spend_usd (evidence.py:211). The code does not subtract prior spend; remaining_capacity (12 orders) is a separate field converted to 108 USD (evidence.py:214) and does not bind.
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:51:30Z] Interview prep: cumulative spend vs limit
+
+User Prompt:
+Interviewer asked whether the code ever checks cumulative spend (e.g. 72 USD already spent) against the 55 USD limit, or applies the limit only to the new allocation.
+
+Agent Response Summary:
+Code never checks cumulative spend: limits and scope caps bound only the new allocation in the request; past delivery spend is used only for metrics; requests are independent. Justified by the record wording (additional spend), the worked sample (case_01 allocates 55 despite 72 spent), and a scan of all 792 limit reasons (none describe lifetime/cumulative caps; "total" refers to next-flight block prices). Named the limitation: a true lifetime cap would be overstated.
+
+Actions:
+- Scanned ad_limits reasons for cumulative wording; appended this entry (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:53:34Z] Interview prep: same ad funded by two requests
+
+User Prompt:
+Interviewer asked what stops the code funding the same ad up to 55 USD twice if two requests want it (premise restated the limit as lifetime).
+
+Agent Response Summary:
+Corrected premise (record says additional spend, not lifetime). Nothing in the code stops it: no shared ledger across requests. Data check: every limit sits on a case-specific scope (scope_110 belongs only to case_01), but different requests do describe the same ad/market/date with their own limit copies (e.g. case_293 and case_442, same Starbucks question, ad-limit_15 vs ad-limit_18). Treated as independent alternative scenarios per the one-plan-per-request contract; named the double-booking risk and a ledger fix for real use.
+
+Actions:
+- Queried ad_limits/case_scopes for shared limits; appended this entry (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5
+
+## [2026-12-13T08:55:29Z] Interview prep: design for a shared placement cap
+
+User Prompt:
+Interviewer asked which request should carry the cap when two requests fund the same ad in the same market, and how to stop total overspend.
+
+Agent Response Summary:
+Proposed: the cap belongs to the placement, not to a request; canonical placement key; booking ledger with reserve/commit/release; room = governing limit minus other bookings in the same limit period; earliest decision deadline gets first claim, same-client conflicts merged into one joint allocation; ledger enforced in build_pack, check_plan and clip_plan with an atomic reservation; evaluator adds a cross-request sum check. Noted it is not applied to the scored output because the task scores each request as an independent scenario.
+
+Actions:
+- Appended this entry to log.txt (no code changes).
+
+Context:
+tool=Claude Code (VS Code extension)
+model=claude-opus-5-5

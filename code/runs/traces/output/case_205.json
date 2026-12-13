@@ -1,0 +1,246 @@
+{
+ "case_id": "case_205",
+ "seconds": 20.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": [
+    "draftkings.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_205"
+   },
+   "returned_ids": [
+    "scope_1392",
+    "scope_1393"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1392"
+   },
+   "returned_ids": [
+    "delivery_2390",
+    "delivery_2392"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1393"
+   },
+   "returned_ids": [
+    "delivery_2391"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2390"
+   },
+   "returned_ids": [
+    "outcome-report_5015",
+    "outcome-report_5016"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2390"
+   },
+   "returned_ids": [
+    "secondary-report_2401"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2392"
+   },
+   "returned_ids": [
+    "outcome-report_5019",
+    "outcome-report_5020"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2392"
+   },
+   "returned_ids": [
+    "secondary-report_2403"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2391"
+   },
+   "returned_ids": [
+    "outcome-report_5017",
+    "outcome-report_5018"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2391"
+   },
+   "returned_ids": [
+    "secondary-report_2402"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_63"
+   },
+   "returned_ids": [
+    "ad_63"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_164"
+   },
+   "returned_ids": [
+    "ad_164"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_64"
+   },
+   "returned_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1392",
+    "ad_id": "ad_164"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1392",
+    "ad_id": "ad_63"
+   },
+   "returned_ids": [
+    "ad-limit_509",
+    "ad-limit_510",
+    "ad-limit_512"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1393",
+    "ad_id": "ad_64"
+   },
+   "returned_ids": [
+    "ad-limit_511"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2390"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2392"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2391"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_205"
+   },
+   "returned_ids": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_164 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_63",
+   "scope_id": "scope_1392",
+   "allocation_usd": 85.0
+  },
+  {
+   "ad_variant_id": "ad_64",
+   "scope_id": "scope_1393",
+   "allocation_usd": 55.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_164 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ],
+   "raw_reply_chars": 4217
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_205",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1392\"},\"allocation_usd\":85},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1393\"},\"allocation_usd\":55}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_1392\"},\"spend_usd\":860.97,\"qualifying_outcomes\":275,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.8,\"unit\":\"percent\",\"numerator\":18,\"denominator\":642,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_1393\"},\"spend_usd\":860.97,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.65,\"unit\":\"percent\",\"numerator\":15,\"denominator\":565,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_164\",\"scope\":{\"scope_id\":\"scope_1392\"},\"spend_usd\":860.97,\"qualifying_outcomes\":363,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.37,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":9.57,\"unit\":\"percent\",\"numerator\":45,\"denominator\":470,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_164\",\"element\":\"added lead copy line\",\"reference\":\"Eligible adults can open the fantasy app to see the Battle Royale format.\",\"proposed_change\":\"Do not roll out the ad_164 copy. Keep ad_63's single-paragraph copy on the same Battle Royale image until a controlled test says otherwise.\",\"reason\":\"ad_164 uses the same image and scope as ad_63 and only adds this line. It had the lower cost per open ($2.37) but a 9.57% eligibility rejection rate (45/470), which breaks the 5% limit. ad_63 is at 2.8% (18/642). This is an observed pairing, not a formal A/B test, so the line gets no causal credit.\",\"source_id\":\"secondary-report_2403\"},{\"ad_variant_id\":\"ad_64\",\"element\":\"first-session explanation copy\",\"reference\":\"New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.\",\"proposed_change\":\"Use this plainer first-session wording as the challenger arm in the proposed test, on the Battle Royale image in scope_1392.\",\"reason\":\"This is the only creative that explains the first session directly. However, it differs from ad_63 in image ('$50,000 with ONE $3 lineup' football creative), OS (Android) and area (B). Its $4.35 cost per open therefore cannot be credited to the copy.\",\"source_id\":\"outcome-report_5018\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_63 current Battle Royale copy\",\"plain first-session explanation copy\"],\"varied\":[\"ad copy explaining the first app session\"],\"held_fixed\":[\"Battle Royale image (battle-royale-app-1697032385453118.jpg)\",\"CTA Install Now\",\"scope_1392 (designated area A, facebook_feed, iOS, en-US, 18+)\",\"audience language en-US\",\"3-day eligibility window\",\"outcome definition: eligible attributed first app open\"],\"decision_rule\":\"Switch to the plain first-session copy only if its settled cost per eligible attributed first app open is lower than ad_63's and its install_eligibility_rejection_rate stays <= 5%. The test is awaiting approval and does not change today's spend.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_205\",\"detail\":\"$140 budget, cost_per_outcome objective, install_eligibility_rejection_rate <= 5%, as_of 2026-09-15\"},{\"source_id\":\"scope_1392\",\"detail\":\"Designated area A iOS facebook_feed is eligible, with a $140 scope cap\"},{\"source_id\":\"scope_1393\",\"detail\":\"Designated area B Android facebook_feed is eligible, with no scope cap\"},{\"source_id\":\"ad-limit_510\",\"detail\":\"Governing $85 signed clearance for ad_63, in effect 2026-09-14\"},{\"source_id\":\"ad-limit_512\",\"detail\":\"$140 limit for ad_63 takes effect 2026-09-18, after as_of, so it cannot back today's booking\"},{\"source_id\":\"ad-limit_511\",\"detail\":\"Governing $80 signed clearance for ad_64\"},{\"source_id\":\"outcome-report_5016\",\"detail\":\"ad_63: 275 opens on $860.97, $3.13 per open\"},{\"source_id\":\"secondary-report_2401\",\"detail\":\"ad_63 rejection rate 2.8% (18/642), meets the limit\"},{\"source_id\":\"outcome-report_5018\",\"detail\":\"ad_64: 198 opens on $860.97, $4.35 per open\"},{\"source_id\":\"secondary-report_2402\",\"detail\":\"ad_64 rejection rate 2.65% (15/565), meets the limit\"},{\"source_id\":\"outcome-report_5020\",\"detail\":\"ad_164: 363 opens, $2.37 per open\"},{\"source_id\":\"secondary-report_2403\",\"detail\":\"ad_164 rejection rate 9.57% (45/470), fails the 5% limit\"}]",
+  "rationale": "Fund ad_63 in area A at $85 ($3.13 per open, 2.8% rejection), its governing clearance. Fund ad_64 in area B at $55 ($4.35 per open, 2.65% rejection). ad_164 is cheapest at $2.37 but is rejected for a 9.57% rejection rate. The plain first-session copy test awaits approval and does not change today's spend; nothing is left unallocated."
+ }
+}

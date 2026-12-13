@@ -1,0 +1,208 @@
+{
+ "case_id": "case_82",
+ "seconds": 19.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": [
+    "cursor.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_82"
+   },
+   "returned_ids": [
+    "scope_1381",
+    "scope_1382"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1381"
+   },
+   "returned_ids": [
+    "delivery_2376"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1382"
+   },
+   "returned_ids": [
+    "delivery_2377"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2376"
+   },
+   "returned_ids": [
+    "outcome-report_4987",
+    "outcome-report_4988"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2376"
+   },
+   "returned_ids": [
+    "secondary-report_2387"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2377"
+   },
+   "returned_ids": [
+    "outcome-report_4989",
+    "outcome-report_4990"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2377"
+   },
+   "returned_ids": [
+    "secondary-report_2388"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad_135"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1381",
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad-limit_489",
+    "ad-limit_490",
+    "ad-limit_492"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1382",
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad-limit_491"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2376"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2377"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_82"
+   },
+   "returned_ids": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_1381",
+   "allocation_usd": 72.0
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope_id": "scope_1382",
+   "allocation_usd": 53.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ],
+   "raw_reply_chars": 3777
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_82",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1381\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1382\"},\"allocation_usd\":38}]",
+  "unallocated_budget_usd": 15,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1381\"},\"spend_usd\":407.45,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"numerator\":60,\"denominator\":660,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1382\"},\"spend_usd\":407.45,\"qualifying_outcomes\":50,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"numerator\":36,\"denominator\":344,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_136\",\"element\":\"Order of passing-test proof vs demo preview\",\"reference\":\"Check that the assigned change passes the exercise tests before submitting your first review.\",\"proposed_change\":\"Build a draft variant that shows a passing exercise-test result on screen before the demo preview. Keep the copy, CTA, scope and length unchanged, and run it only through the proposed A/B test once approved.\",\"reason\":\"A review is credited only after the assigned change passes the tests. No completed comparison isolates this ordering, so it earns no credit yet and must be tested before any rollout.\",\"source_id\":\"ad_136\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Passing test result shown before demo preview\",\"Demo preview first (current ad_136 cut)\"],\"varied\":[\"whether a passing exercise-test result appears before the demo preview\"],\"held_fixed\":[\"ad copy\",\"CTA\",\"scope_1382 West Coast linkedin_feed desktop macOS en-US\",\"audience language\",\"budget per arm\",\"flight dates\",\"3-day secondary window\",\"review crediting rule\"],\"decision_rule\":\"Switch to the passing-test-first cut if its settled cost per first submitted review of a passing agent change is lower than the control's, and its first_exercise_test_failure_rate stays at or below 12%. Launch only after the test is approved.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_82\",\"detail\":\"$125 budget, cost_per_outcome objective, first_exercise_test_failure_rate <= 12%, as_of 2026-10-06\"},{\"source_id\":\"scope_1381\",\"detail\":\"Northeast linkedin_feed eligible, cap $125\"},{\"source_id\":\"scope_1382\",\"detail\":\"West Coast linkedin_feed eligible, cap $125\"},{\"source_id\":\"outcome-report_4988\",\"detail\":\"ad_135: 80 qualifying reviews on $407.45 spend = $5.09 per outcome\"},{\"source_id\":\"secondary-report_2387\",\"detail\":\"ad_135 failure rate 60/660 = 9.09%, meets the limit\"},{\"source_id\":\"outcome-report_4990\",\"detail\":\"ad_136: 50 qualifying reviews on $407.45 spend = $8.15 per outcome\"},{\"source_id\":\"secondary-report_2388\",\"detail\":\"ad_136 failure rate 36/344 = 10.47%, meets the limit\"},{\"source_id\":\"ad-limit_490\",\"detail\":\"Governing $72 signed clearance for ad_135, effective 2026-10-05\"},{\"source_id\":\"ad-limit_489\",\"detail\":\"Earlier $84 provisional limit for ad_135, superseded\"},{\"source_id\":\"ad-limit_492\",\"detail\":\"$125 limit for ad_135 effective 2026-10-10, not in effect at as_of\"},{\"source_id\":\"ad-limit_491\",\"detail\":\"Governing $53 signed clearance for ad_136, effective 2026-10-05\"}]",
+  "rationale": "Fund ad_135 at $72 (its signed limit; $5.09 per review, 9.09% failure) and ad_136 at $38 ($8.15 per review, 10.47% failure). That fills the $110 shared cap effective 2026-10-05. $15 stays unallocated. ad_135's $125 limit from 2026-10-10 cannot back today's booking. The passing-test-first ordering should be A/B tested once approved."
+ }
+}

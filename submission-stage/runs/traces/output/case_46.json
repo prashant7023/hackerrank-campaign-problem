@@ -1,0 +1,278 @@
+{
+ "case_id": "case_46",
+ "seconds": 14.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": [
+    "fanout.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_46"
+   },
+   "returned_ids": [
+    "scope_1081",
+    "scope_1082",
+    "scope_1083"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1081"
+   },
+   "returned_ids": [
+    "delivery_1963"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1082"
+   },
+   "returned_ids": [
+    "delivery_1960",
+    "delivery_1961"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1083"
+   },
+   "returned_ids": [
+    "delivery_1962"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1963"
+   },
+   "returned_ids": [
+    "outcome-report_4126"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1963"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1960"
+   },
+   "returned_ids": [
+    "outcome-report_4119",
+    "outcome-report_4120",
+    "outcome-report_4125"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1960"
+   },
+   "returned_ids": [
+    "secondary-report_2029"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1961"
+   },
+   "returned_ids": [
+    "outcome-report_4121",
+    "outcome-report_4122"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1961"
+   },
+   "returned_ids": [
+    "secondary-report_2030"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1962"
+   },
+   "returned_ids": [
+    "outcome-report_4123",
+    "outcome-report_4124"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1962"
+   },
+   "returned_ids": [
+    "secondary-report_2031"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1081",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1082",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1082",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1083",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1963"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1960"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1961"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1962"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_46"
+   },
+   "returned_ids": []
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope_id": "scope_1082",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [],
+   "raw_reply_chars": 2331
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_46",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1082\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1082\"},\"spend_usd\":310.15,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.42,\"unit\":\"percent\",\"numerator\":25,\"denominator\":240,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1082\"},\"spend_usd\":310.15,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.8,\"unit\":\"percent\",\"numerator\":25,\"denominator\":255,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_46\",\"detail\":\"$135 budget, objective cost_per_outcome, success event first_confirmed_two_channel_cross_post, two_channel_publication_failure_rate <= 12%, as_of 2026-04-11\"},{\"source_id\":\"scope_1082\",\"detail\":\"US Eastern workspace_prompt is the only eligible scope, capped at $135\"},{\"source_id\":\"scope_1081\",\"detail\":\"Scope of the reference extract delivery_1963 is not eligible for funding\"},{\"source_id\":\"scope_1083\",\"detail\":\"US Pacific scope (delivery_1962, $2.92 per outcome) is not eligible, so it cannot be funded and is a different region\"},{\"source_id\":\"delivery_1963\",\"detail\":\"Reference extract: ad_58 in scope_1081, $292.90 spend, 1,415 clicks on 28,315 impressions (about 5.0% CTR). It has no cross-post outcome and no failure-rate report\"},{\"source_id\":\"outcome-report_4126\",\"detail\":\"Only metric in delivery_1963 is paid outbound clicks (window 2026-03-04 to 2026-03-10), a funnel stage rather than the qualifying outcome\"},{\"source_id\":\"outcome-report_4120\",\"detail\":\"ad_58 in scope_1082: 75 confirmed two-channel cross-posts on $310.15, $4.14 per outcome\"},{\"source_id\":\"secondary-report_2029\",\"detail\":\"ad_58 in scope_1082: failure rate 25/240 = 10.42%, meets the 12% limit\"},{\"source_id\":\"outcome-report_4122\",\"detail\":\"ad_61 in scope_1082: 55 outcomes on $310.15, $5.64 per outcome\"},{\"source_id\":\"secondary-report_2030\",\"detail\":\"ad_61 in scope_1082: failure rate 25/255 = 9.80%, meets the limit but costs more per outcome\"},{\"source_id\":\"outcome-report_4125\",\"detail\":\"ad_58 in scope_1082 had 835 outbound clicks. Its stronger click rate in delivery_1963 says nothing about cross-post cost\"}]",
+  "rationale": "Reference delivery_1963 looks stronger only on clicks (5.0% CTR). It has no confirmed two-channel cross-posts or failure rate, and its scope is ineligible, so it is not a usable benchmark. We fund ad_58 in scope_1082 with $135 ($4.14 per outcome, 10.42% failures). ad_61 was rejected at $5.64 per outcome. Nothing is left unallocated."
+ }
+}

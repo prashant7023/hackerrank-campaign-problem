@@ -1,0 +1,229 @@
+{
+ "case_id": "case_438",
+ "seconds": 24.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": [
+    "fanout.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_438"
+   },
+   "returned_ids": [
+    "scope_179",
+    "scope_180"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_179"
+   },
+   "returned_ids": [
+    "delivery_602",
+    "delivery_603"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_180"
+   },
+   "returned_ids": [
+    "delivery_604"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_602"
+   },
+   "returned_ids": [
+    "outcome-report_1259",
+    "outcome-report_1260"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_602"
+   },
+   "returned_ids": [
+    "secondary-report_694"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_603"
+   },
+   "returned_ids": [
+    "outcome-report_1261",
+    "outcome-report_1262"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_603"
+   },
+   "returned_ids": [
+    "secondary-report_695"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_604"
+   },
+   "returned_ids": [
+    "outcome-report_1263",
+    "outcome-report_1264"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_604"
+   },
+   "returned_ids": [
+    "secondary-report_696"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_163"
+   },
+   "returned_ids": [
+    "ad_163"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_179",
+    "ad_id": "ad_163"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_179",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_180",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_438"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_602"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_603"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_604"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_438"
+   },
+   "returned_ids": []
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_163",
+   "scope_id": "scope_179",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [],
+   "raw_reply_chars": 4754
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_438",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_163\",\"scope\":{\"scope_id\":\"scope_179\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_179\"},\"spend_usd\":597.9,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":11.24,\"unit\":\"percent\",\"numerator\":60,\"denominator\":534,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_163\",\"scope\":{\"scope_id\":\"scope_179\"},\"spend_usd\":597.9,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.83,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.81,\"unit\":\"percent\",\"numerator\":72,\"denominator\":666,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_163\",\"element\":\"opening line plus CTA package\",\"reference\":\"Open the preview and check both publishing destinations. / CTA: Learn More\",\"proposed_change\":\"Keep ad_163 as it is for today's US Eastern spend. Do not describe the gain as coming from a single edit. Treat the opening line and the 'Learn More' CTA as one bundled change until a test separates them.\",\"reason\":\"ab-test_438 changed two elements together: it added the opening line and switched the CTA from 'Schedule a test post' to 'Learn More'. The lift (156 vs 72 outcomes on equal $597.90 spend) belongs to the bundle, not to one edit.\",\"source_id\":\"ab-test_438\"},{\"ad_variant_id\":\"ad_58\",\"element\":\"opening line only\",\"reference\":\"Open the preview and check both publishing destinations.\",\"proposed_change\":\"Build a variant that adds only the preview/destinations opening line to ad_58 and keeps the CTA 'Schedule a test post', so the line can be tested alone.\",\"reason\":\"This is the only way to learn whether the line, the CTA or both drove the drop from $8.30 to $3.83 per confirmed two-channel cross-post.\",\"source_id\":\"ab-test_438\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_438\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening line 'Open the preview and check both publishing destinations.'\",\"CTA 'Schedule a test post' -> 'Learn More'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (workspace_home_prompt, US Eastern)\",\"delivery dates (2025-09-29)\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"Arm A (ad_58) spent $597.90 for 72 first confirmed two-channel cross-posts, or $8.30 each, with failure rate 11.24% (60/534). Arm B (ad_163) spent $597.90 for 156, or $3.83 each, with failure rate 10.81% (72/666). Both arms are settled and both meet the <=12% limit; nothing is pending. Arm B wins on cost per outcome, so it is funded. Because two elements changed together, the lift cannot be credited to a single creative edit.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_58 + opening line, CTA 'Schedule a test post'\",\"ad_163 (opening line + CTA 'Learn More')\"],\"varied\":[\"CTA text\"],\"held_fixed\":[\"opening line\",\"original body copy\",\"audience\",\"workspace_home_prompt placement\",\"US Eastern scope\",\"delivery dates\",\"spend per arm\",\"3-day publication-failure window\"],\"decision_rule\":\"Credit the opening line alone, and reuse it with the original CTA, if the line-only arm's cost per confirmed two-channel cross-post is within 10% of ad_163 and its failure rate stays <=12%. Otherwise credit the CTA change, or the combination.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_438\",\"detail\":\"$135 budget, objective cost_per_outcome, two_channel_publication_failure_rate <= 12%, as_of 2026-04-10\"},{\"source_id\":\"scope_179\",\"detail\":\"US Eastern workspace_home_prompt is eligible with a $135 cap; this is the only place the result can be repeated today\"},{\"source_id\":\"scope_180\",\"detail\":\"US Pacific is not eligible, so the edit cannot be repeated there today, and ad_61 ($2.73/outcome, 11.11%) is unfundable\"},{\"source_id\":\"ab-test_438\",\"detail\":\"Treatment changed both the opening line and the CTA; all other elements were held fixed\"},{\"source_id\":\"outcome-report_1262\",\"detail\":\"ad_163: 156 confirmed two-channel cross-posts on $597.90 spend\"},{\"source_id\":\"secondary-report_695\",\"detail\":\"ad_163: failure rate 72/666 = 10.81%, meets the limit\"},{\"source_id\":\"outcome-report_1260\",\"detail\":\"ad_58: 72 confirmed two-channel cross-posts on $597.90 spend\"},{\"source_id\":\"secondary-report_694\",\"detail\":\"ad_58: failure rate 60/534 = 11.24%, meets the limit\"},{\"source_id\":\"outcome-report_1264\",\"detail\":\"ad_61 in scope_180: 186 outcomes on $508.20 spend; scope is ineligible\"},{\"source_id\":\"secondary-report_696\",\"detail\":\"ad_61: failure rate 66/594 = 11.11%\"}]",
+  "rationale": "Fund ad_163 in US Eastern at the $135 cap. It costs $3.83 per confirmed two-channel cross-post versus $8.30 for ad_58, with failure rates of 10.81% and 11.24%, both within 12%. ab-test_438 changed the opening line and the CTA together, so no single edit can be credited. US Pacific is ineligible, so it cannot be repeated there today. A line-only test is proposed."
+ }
+}

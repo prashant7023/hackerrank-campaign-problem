@@ -1,0 +1,325 @@
+{
+ "case_id": "case_123",
+ "seconds": 23.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned_ids": [
+    "chagee.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_123"
+   },
+   "returned_ids": [
+    "scope_217",
+    "scope_218"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_217"
+   },
+   "returned_ids": [
+    "delivery_660",
+    "delivery_661"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_218"
+   },
+   "returned_ids": [
+    "delivery_662"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_660"
+   },
+   "returned_ids": [
+    "outcome-report_1375",
+    "outcome-report_1376"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_660"
+   },
+   "returned_ids": [
+    "secondary-report_755"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_661"
+   },
+   "returned_ids": [
+    "outcome-report_1377",
+    "outcome-report_1378"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_661"
+   },
+   "returned_ids": [
+    "secondary-report_756"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_662"
+   },
+   "returned_ids": [
+    "outcome-report_1379",
+    "outcome-report_1380"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_662"
+   },
+   "returned_ids": [
+    "secondary-report_757"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": [
+    "outcome-report_1081",
+    "outcome-report_1082"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": [
+    "secondary-report_602"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": [
+    "outcome-report_1083",
+    "outcome-report_1084"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": [
+    "secondary-report_603"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_102"
+   },
+   "returned_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_176"
+   },
+   "returned_ids": [
+    "ad_176"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_101"
+   },
+   "returned_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_105"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_105"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_218",
+    "ad_id": "ad_101"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_217",
+    "ad_id": "ad_102"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_277",
+    "ad_id": "ad_105"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_278",
+    "ad_id": "ad_105"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_217",
+    "ad_id": "ad_176"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 5
+   },
+   "returned_ids": [
+    "ab-test_123"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_660"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_661"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_662"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_123"
+   },
+   "returned_ids": [
+    "ad_102 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_176 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_101 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_176",
+   "scope_id": "scope_217",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_102 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_176 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_101 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+   ],
+   "raw_reply_chars": 5277
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_123",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.6,\"unit\":\"percent\",\"numerator\":28,\"denominator\":424,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_176\",\"scope\":{\"scope_id\":\"scope_217\"},\"spend_usd\":606.06,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.74,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":7.5,\"unit\":\"percent\",\"numerator\":36,\"denominator\":480,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_176\",\"element\":\"opening copy line plus 'Learn More' CTA (bundled edit)\",\"reference\":\"Picking up one tiramisu tea? Check which drinks your shop has available.\",\"proposed_change\":\"Keep the bundled edit in Los Angeles. Do not attribute the gain to the opening line alone or to the CTA alone. Split the two elements in a follow-up test.\",\"reason\":\"ab-test_123 changed two elements at once: it added an opening line and changed the CTA from no label to 'Learn More'. The improvement is credited only to the combination. Cost per outcome fell from 7.77 to 3.74 USD, and cancellations rose to 7.5%, which is still within the 8% limit.\",\"source_id\":\"ab-test_123\"},{\"ad_variant_id\":\"ad_101\",\"element\":\"same bundled copy and CTA edit on the matcha-comparison image\",\"reference\":\"Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.\",\"proposed_change\":\"If Orange County (scope_218) becomes eligible, add the opening line and 'Learn More' CTA to ad_101 as a tested variant. Do not roll it out as a proven win.\",\"reason\":\"ad_101 uses a different image (the matcha latte pair, -02.jpg) and ran on Android in Orange County. The LA test held the Da Hong Pao image (-01.jpg) and iOS fixed, so its result does not carry over automatically. scope_218 is currently ineligible.\",\"source_id\":\"delivery_662\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_123\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line added to ad copy\",\"CTA changed from no label to 'Learn More'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Instagram feed, Los Angeles)\",\"delivery date 2026-07-12\",\"media asset (tiramisu-teas-1-...-01.jpg)\",\"offer\",\"original body copy\",\"total arm spend (606.06 USD each)\"],\"finding\":\"Arm A (ad_102): 78 fulfilled orders, 7.77 USD each, cancellation 28/424 = 6.6%. Arm B (ad_176): 162 fulfilled orders, 3.74 USD each, cancellation 36/480 = 7.5%. Both arms met the 8% limit and both are settled, with nothing pending. Two elements changed together, so no single edit can be credited. Arm B can absorb two more cancellations (38/480 = 7.92%) before breaching the limit. The result supports funding ad_176 in scope_217.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"opening line only, no CTA\",\"'Learn More' CTA only, original copy\"],\"varied\":[\"single element: opening line vs CTA label\"],\"held_fixed\":[\"audience\",\"Instagram feed placement\",\"Los Angeles\",\"media asset -01.jpg\",\"offer\",\"body copy\",\"dates\",\"spend per arm\"],\"decision_rule\":\"Credit an element only if its arm alone lowers cost per fulfilled order versus the ad_102 control (7.77 USD) with cancellation <= 8%. If neither arm alone matches ad_176's 3.74 USD, keep the bundled edit.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_123\",\"detail\":\"$135 budget, objective cost_per_outcome, paid_pickup_cancellation_rate <= 8%, cutoff 2026-07-25\"},{\"source_id\":\"scope_217\",\"detail\":\"Los Angeles Instagram feed is eligible, cap $135\"},{\"source_id\":\"scope_218\",\"detail\":\"Orange County is not eligible, so the edit cannot be repeated there today\"},{\"source_id\":\"ab-test_123\",\"detail\":\"Opening line and CTA changed together; all other factors held fixed\"},{\"source_id\":\"outcome-report_1378\",\"detail\":\"ad_176: 162 fulfilled orders on $606.06 spend, 3.74 USD per order\"},{\"source_id\":\"secondary-report_756\",\"detail\":\"ad_176 cancellation rate 36/480 = 7.5%\"},{\"source_id\":\"outcome-report_1376\",\"detail\":\"ad_102: 78 fulfilled orders on $606.06 spend, 7.77 USD per order\"},{\"source_id\":\"secondary-report_755\",\"detail\":\"ad_102 cancellation rate 28/424 = 6.6%\"},{\"source_id\":\"outcome-report_1380\",\"detail\":\"ad_101 in Orange County: 192 orders, 2.68 USD each, but its scope is ineligible\"},{\"source_id\":\"secondary-report_757\",\"detail\":\"ad_101 cancellation rate 42/606 = 6.93%\"},{\"source_id\":\"delivery_740\",\"detail\":\"Peer ad_105 (Gong cha, Vietnam) measured mint-drink orders in a different market, so it is not a comparable benchmark\"},{\"source_id\":\"delivery_741\",\"detail\":\"Peer ad_105 Hanoi cancellation rate 48/252; different goal and market, used only as context\"}]",
+  "rationale": "We fund ad_176 in Los Angeles with the full $135: 3.74 USD per fulfilled order and 7.5% cancellation, against ad_102's 7.77 USD. ab-test_123 changed the opening line and the CTA together, so the gain belongs to the bundled edit, not a single element. Orange County's ad_101 (2.68 USD) is unfunded because its scope is ineligible. Peers are not comparable. Nothing is left unallocated."
+ }
+}

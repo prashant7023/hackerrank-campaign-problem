@@ -1,0 +1,235 @@
+{
+ "case_id": "case_267",
+ "seconds": 23.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": [
+    "nvidia.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_267"
+   },
+   "returned_ids": [
+    "scope_1194",
+    "scope_1195"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1194"
+   },
+   "returned_ids": [
+    "delivery_2119",
+    "delivery_2120"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1195"
+   },
+   "returned_ids": [
+    "delivery_2121"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2119"
+   },
+   "returned_ids": [
+    "outcome-report_4450",
+    "outcome-report_4451"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2119"
+   },
+   "returned_ids": [
+    "secondary-report_2167"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2120"
+   },
+   "returned_ids": [
+    "outcome-report_4452",
+    "outcome-report_4453"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2120"
+   },
+   "returned_ids": [
+    "secondary-report_2168"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2121"
+   },
+   "returned_ids": [
+    "outcome-report_4454",
+    "outcome-report_4455"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2121"
+   },
+   "returned_ids": [
+    "secondary-report_2169"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_49"
+   },
+   "returned_ids": [
+    "ad_49"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1194",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1194",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1195",
+    "ad_id": "ad_49"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2119"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2120"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2121"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_267"
+   },
+   "returned_ids": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "ad_49 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_1194",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "ad_49 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg"
+   ],
+   "raw_reply_chars": 4742
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_267",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5,\"unit\":\"percent\",\"numerator\":9,\"denominator\":180,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_1194\"},\"spend_usd\":174.39,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.12,\"unit\":\"percent\",\"numerator\":9,\"denominator\":147,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_47\",\"element\":\"headline / sizing hook\",\"reference\":\"copy line: 'Sizing your next AI deployment?'\",\"proposed_change\":\"Keep this opening line visible and untruncated in the mobile feed placement.\",\"reason\":\"It carries the sizing message that placement approval requires. ad_47 is the only eligible ad that has it.\",\"source_id\":\"ad_47\"},{\"ad_variant_id\":\"ad_47\",\"element\":\"cost and capacity message plus Download CTA\",\"reference\":\"copy line: 'Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.'\",\"proposed_change\":\"Keep the words 'cost and capacity considerations' and the 'Download' CTA unchanged in the shipped creative.\",\"reason\":\"Removing or rewording them would break the placement condition. Under this copy, scope_1194 settled at $3.88 per confirmed download with a 6.12% failed delivery rate.\",\"source_id\":\"outcome-report_4453\"},{\"ad_variant_id\":\"ad_47\",\"element\":\"image audience cue\",\"reference\":\"image detail: empty data-center aisle of DGX racks with gold front panels; no people and no on-image text\",\"proposed_change\":\"Do not change the image yet. Test a version that shows the infrastructure team, such as an engineer working at a rack, before switching.\",\"reason\":\"The copy names the infrastructure team but the image shows no audience. No comparison isolates the image, so the evidence does not support crediting a people-forward image.\",\"source_id\":\"delivery_2120\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_47 copy + current empty-aisle DGX rack image\",\"ad_47 copy + image showing an engineer at a DGX rack\"],\"varied\":[\"image audience cue (people shown vs. no people)\"],\"held_fixed\":[\"ad_47 copy and Download CTA\",\"scope_1194 (US Northeast, Facebook feed, mobile iOS, en-US, 25-44)\",\"success event: first confirmed guide delivery after an eligible click\",\"failed_guide_delivery_rate measured over a 3-day window\"],\"decision_rule\":\"Switch to the people-forward image if its settled cost per unique confirmed download is lower than the current image's and its failed_guide_delivery_rate stays <= 8%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_267\",\"detail\":\"$120 budget, objective cost_per_outcome, failed_guide_delivery_rate <= 8%, cutoff 2026-08-21\"},{\"source_id\":\"scope_1194\",\"detail\":\"Northeast facebook_feed is eligible, with a $120 cap\"},{\"source_id\":\"scope_1195\",\"detail\":\"West Coast facebook_feed is not eligible, so ad_49 ($3.13 per outcome) cannot be funded\"},{\"source_id\":\"ad_47\",\"detail\":\"Copy uses the sizing and 'cost and capacity considerations' message, meeting the placement condition\"},{\"source_id\":\"ad_46\",\"detail\":\"Copy is an 'overview of the systems and infrastructure choices' with no cost/capacity sizing message, so it fails the placement condition\"},{\"source_id\":\"outcome-report_4453\",\"detail\":\"ad_47 in scope_1194: 45 confirmed downloads on $174.39 spend, $3.88 per outcome\"},{\"source_id\":\"secondary-report_2168\",\"detail\":\"ad_47 failed guide delivery rate 9/147 = 6.12%, meets <= 8%\"},{\"source_id\":\"outcome-report_4451\",\"detail\":\"ad_46 in scope_1194: 45 downloads, $3.88 per outcome (tie)\"},{\"source_id\":\"secondary-report_2167\",\"detail\":\"ad_46 failed delivery rate 5.0%, meets the limit, but the ad is excluded by the placement condition\"},{\"source_id\":\"delivery_2120\",\"detail\":\"ad_47 delivery in scope_1194, the record its image was assessed against\"}]",
+  "rationale": "We fund ad_47 in scope_1194 at $120: it costs $3.88 per confirmed download with a 6.12% failed delivery rate. ad_46 has the same cost but is rejected because its copy lacks the required cost and capacity sizing message. ad_49 runs only in ineligible scope_1195. Keep ad_47's sizing line and cost and capacity copy visible. Nothing is left unallocated."
+ }
+}

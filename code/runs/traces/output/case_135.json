@@ -1,0 +1,228 @@
+{
+ "case_id": "case_135",
+ "seconds": 17.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": [
+    "fanout.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_135"
+   },
+   "returned_ids": [
+    "scope_384",
+    "scope_385"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_384"
+   },
+   "returned_ids": [
+    "delivery_898",
+    "delivery_899"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_385"
+   },
+   "returned_ids": [
+    "delivery_900"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_898"
+   },
+   "returned_ids": [
+    "outcome-report_1822",
+    "outcome-report_1823",
+    "outcome-report_1826"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_898"
+   },
+   "returned_ids": [
+    "secondary-report_967"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_899"
+   },
+   "returned_ids": [
+    "outcome-report_1824",
+    "outcome-report_1825"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_899"
+   },
+   "returned_ids": [
+    "secondary-report_968"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_900"
+   },
+   "returned_ids": [
+    "outcome-report_1827",
+    "outcome-report_1828"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_900"
+   },
+   "returned_ids": [
+    "secondary-report_969"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_384",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_385",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_384",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_898"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_899"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_900"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_135"
+   },
+   "returned_ids": []
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_61",
+   "scope_id": "scope_384",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [],
+   "raw_reply_chars": 2410
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_135",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.38,\"unit\":\"percent\",\"numerator\":36,\"denominator\":384,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_384\"},\"spend_usd\":388.88,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.3,\"unit\":\"percent\",\"numerator\":32,\"denominator\":344,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_61\",\"element\":\"landing destination and checklist\",\"reference\":\"Open on the scheduled post preview / Scheduling checklist\",\"proposed_change\":\"Keep the preview landing and the scheduling checklist in the next US Eastern spend.\",\"reason\":\"In scope_384, ad_61 cost $5.72 per confirmed cross-post against $7.48 for ad_58, which opens on the calendar. Both ads share the same CTA. The checklist and the landing destination differ together, so no single element can be credited, and there is no A/B test.\",\"source_id\":\"outcome-report_1825\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_135\",\"detail\":\"$135 budget, cost_per_outcome objective, two_channel_publication_failure_rate <= 12%, as_of 2026-04-09\"},{\"source_id\":\"scope_384\",\"detail\":\"US Eastern composer_setup_prompt is eligible with a $135 cap\"},{\"source_id\":\"scope_385\",\"detail\":\"Sydney is not eligible; ad_58's $3.47 there cannot be funded\"},{\"source_id\":\"outcome-report_1822\",\"detail\":\"ad_58 scope_384: 384 announcements scheduled (funnel stage, not the success event)\"},{\"source_id\":\"outcome-report_1826\",\"detail\":\"ad_58 scope_384: signed review replacing the cumulative snapshot gives 52 confirmed cross-posts; it excludes workspaces where one channel never confirms and repeat runs by the same workspace; $7.48 per outcome\"},{\"source_id\":\"secondary-report_967\",\"detail\":\"ad_58 failure rate 36/384 = 9.38%, meets the 12% limit\"},{\"source_id\":\"outcome-report_1824\",\"detail\":\"ad_61 scope_384: 344 announcements scheduled\"},{\"source_id\":\"outcome-report_1825\",\"detail\":\"ad_61 scope_384: 68 confirmed cross-posts, $5.72 per outcome; report has no stated definition\"},{\"source_id\":\"secondary-report_968\",\"detail\":\"ad_61 failure rate 32/344 = 9.3%, meets the 12% limit\"}]",
+  "rationale": "Scheduled counts (384, 344) are funnel volume. Only workspaces confirmed live on both channels count, once each. ad_58's signed review cut its total to 52. Fund ad_61 in scope_384 at $135: $5.72 per outcome, 9.3% failures, versus ad_58 at $7.48. Sydney is ineligible. A signed review of ad_61 with the same exclusions would change the plan if its count fell below 52."
+ }
+}

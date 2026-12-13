@@ -1,0 +1,241 @@
+{
+ "case_id": "case_317",
+ "seconds": 21.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": [
+    "att.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_317"
+   },
+   "returned_ids": [
+    "scope_148",
+    "scope_149"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_148"
+   },
+   "returned_ids": [
+    "delivery_555",
+    "delivery_556"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_149"
+   },
+   "returned_ids": [
+    "delivery_557"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_555"
+   },
+   "returned_ids": [
+    "outcome-report_1165",
+    "outcome-report_1166"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_555"
+   },
+   "returned_ids": [
+    "secondary-report_645"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_556"
+   },
+   "returned_ids": [
+    "outcome-report_1167",
+    "outcome-report_1168"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_556"
+   },
+   "returned_ids": [
+    "secondary-report_646"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_557"
+   },
+   "returned_ids": [
+    "outcome-report_1169",
+    "outcome-report_1170"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_557"
+   },
+   "returned_ids": [
+    "secondary-report_647"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_151"
+   },
+   "returned_ids": [
+    "ad_151"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_148",
+    "ad_id": "ad_151"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_148",
+    "ad_id": "ad_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_149",
+    "ad_id": "ad_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_317"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_555"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_556"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_557"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_317"
+   },
+   "returned_ids": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_151 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_151",
+   "scope_id": "scope_148",
+   "allocation_usd": 145.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_151 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ],
+   "raw_reply_chars": 4863
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_317",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"numerator\":24,\"denominator\":280,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_151\",\"scope\":{\"scope_id\":\"scope_148\"},\"spend_usd\":475.56,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.73,\"unit\":\"percent\",\"numerator\":44,\"denominator\":504,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_151\",\"element\":\"Opening line of ad copy\",\"reference\":\"Check all four devices before you start switching your household.\",\"proposed_change\":\"Keep the added opening line as the Dallas\u2013Fort Worth default. The image, body copy and 'Shop Now' CTA stay unchanged.\",\"reason\":\"ab-test_317 isolates this line. Audience, placement, dates, media asset, offer, body copy, CTA and spend were held fixed. Qualifying households rose from 52 to 108 on equal $475.56 spend, so cost per outcome fell from $9.15 to $4.40. Transfer failure stayed within the 10% limit (8.73% vs 8.57%).\",\"source_id\":\"ab-test_317\"},{\"ad_variant_id\":\"ad_29\",\"element\":\"Opening line of ad copy (repeat candidate)\",\"reference\":\"Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.\",\"proposed_change\":\"If Houston becomes eligible, test adding the same 'check all four devices first' opening line ahead of the existing caption. Keep the video ('Same phones. New plan.' at 00:04, $25/mo end card at 00:08) unchanged.\",\"reason\":\"The lift was proven only for a static image in Dallas\u2013Fort Worth on iOS. ad_29 is a video in Houston on Android, and its caption already contains a device-check prompt. The effect does not transfer automatically and needs its own isolated test.\",\"source_id\":\"delivery_557\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_317\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening ad-copy line 'Check all four devices before you start switching your household.'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Instagram feed, Dallas\u2013Fort Worth)\",\"delivery date 2026-02-27\",\"media asset\",\"offer\",\"original body copy\",\"CTA label 'Shop Now'\",\"total arm spend\"],\"finding\":\"Control ad_28 spent $475.56 for 52 qualifying households ($9.15 each) with 8.57% transfer failure (24/280). Treatment ad_151 spent $475.56 for 108 households ($4.40 each) with 8.73% failure (44/504). Both arms met the 10% limit and both results are settled; nothing is pending. The single copy edit can be credited for the gain in Dallas\u2013Fort Worth on Instagram feed (iOS, 35-44). The plan funds ad_151.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_29 current caption (Houston)\",\"ad_29 with added 'check all four devices first' opening line (Houston)\"],\"varied\":[\"opening ad-copy line\"],\"held_fixed\":[\"video asset\",\"body copy\",\"CTA 'Learn More'\",\"audience\",\"Instagram feed placement in Houston\",\"delivery dates\",\"spend per arm\",\"seven-day qualifying window\",\"transfer-failure measurement\"],\"decision_rule\":\"Switch Houston to the edited caption only once scope_149 is eligible, and only if the edit lowers cost per qualifying household with settled seven-day cohorts while number_transfer_failure_rate stays at or below 10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_317\",\"detail\":\"$145 budget, cost_per_outcome objective, number_transfer_failure_rate <= 10%, as_of 2026-03-14\"},{\"source_id\":\"scope_148\",\"detail\":\"Dallas\u2013Fort Worth Instagram feed eligible, cap $145\"},{\"source_id\":\"scope_149\",\"detail\":\"Houston Instagram feed not eligible, so ad_29 cannot be funded today\"},{\"source_id\":\"ab-test_317\",\"detail\":\"Isolates the added opening line; all other elements and spend held fixed\"},{\"source_id\":\"outcome-report_1168\",\"detail\":\"ad_151: 108 qualifying households on $475.56\"},{\"source_id\":\"secondary-report_646\",\"detail\":\"ad_151: 44/504 = 8.73% transfer failure, meets limit\"},{\"source_id\":\"outcome-report_1166\",\"detail\":\"ad_28: 52 qualifying households on $475.56\"},{\"source_id\":\"secondary-report_645\",\"detail\":\"ad_28: 24/280 = 8.57% transfer failure, meets limit\"},{\"source_id\":\"outcome-report_1170\",\"detail\":\"ad_29 Houston: 128 households, $3.16 each, but in an ineligible scope\"},{\"source_id\":\"secondary-report_647\",\"detail\":\"ad_29: 32/376 = 8.51% transfer failure\"},{\"source_id\":\"delivery_557\",\"detail\":\"ad_29 is a different creative (video) in a different market and OS\"}]",
+  "rationale": "We fund ad_151 in Dallas\u2013Fort Worth at the $145 cap. ab-test_317 credits its added opening line, which cut cost from $9.15 to $4.40 per household with failure at 8.73%. ad_28 costs more, and ad_29 ($3.16) sits in ineligible Houston. Nothing is left unallocated. Repeating the edit in Houston requires eligibility and its own test."
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "case_id": "case_352",
+ "seconds": 24.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": [
+    "att.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_352"
+   },
+   "returned_ids": [
+    "scope_299",
+    "scope_300"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_299"
+   },
+   "returned_ids": [
+    "delivery_768",
+    "delivery_770"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_300"
+   },
+   "returned_ids": [
+    "delivery_769"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_768"
+   },
+   "returned_ids": [
+    "outcome-report_1536",
+    "outcome-report_1535"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_768"
+   },
+   "returned_ids": [
+    "secondary-report_837"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_770"
+   },
+   "returned_ids": [
+    "outcome-report_1540",
+    "outcome-report_1539"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_770"
+   },
+   "returned_ids": [
+    "secondary-report_839"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_769"
+   },
+   "returned_ids": [
+    "outcome-report_1538",
+    "outcome-report_1537"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_769"
+   },
+   "returned_ids": [
+    "secondary-report_838"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad_29"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_299",
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad-limit_27",
+    "ad-limit_28",
+    "ad-limit_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_299",
+    "ad_id": "ad_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_300",
+    "ad_id": "ad_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_768"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_770"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_769"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_352"
+   },
+   "returned_ids": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_299",
+   "allocation_usd": 69.0
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_300",
+   "allocation_usd": 75.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ],
+   "raw_reply_chars": 4257
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_352",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_299\"},\"allocation_usd\":69},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_300\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": 71,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_299\"},\"spend_usd\":93,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.55,\"unit\":\"percent\",\"numerator\":4,\"denominator\":53,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_300\"},\"spend_usd\":93,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.84,\"unit\":\"percent\",\"numerator\":4,\"denominator\":51,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_299\"},\"spend_usd\":93,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.82,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":13.11,\"unit\":\"percent\",\"numerator\":8,\"denominator\":61,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_29\",\"element\":\"end-card offer qualifier\",\"reference\":\"00:08\",\"proposed_change\":\"Add the 'for 4 lines' qualifier and an eligible, unlocked phone check under the '$25 mo per line' price on the end card. The ad_28 still image already shows this qualifier.\",\"reason\":\"In Dallas\u2013Fort Worth, ad_29 had the lowest cost per outcome ($2.82) but a 13.11% transfer failure rate (8/61), which breaks the 10% limit. The 00:08 frame shows the price without the four-line condition. This is a hypothesis to test because no comparison isolates the qualifier.\",\"source_id\":\"secondary-report_839\"},{\"ad_variant_id\":\"ad_28\",\"element\":\"pre-click eligibility prompt\",\"reference\":\"Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited plan.\",\"proposed_change\":\"Test a variant that asks households to check phone compatibility and unlock status, and to count eligible phones, before they start a switch.\",\"reason\":\"This may qualify households with fewer than four eligible phones earlier. ad_28 currently meets the limit at 7.55% (4/53).\",\"source_id\":\"secondary-report_837\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_28 current copy (control)\",\"ad_28 with an in-ad eligible-phone checker step\"],\"varied\":[\"ad copy/landing step: eligibility check before the switch starts\"],\"held_fixed\":[\"scope_299 Dallas\u2013Fort Worth facebook_feed iOS en-US\",\"ad_28 still image\",\"Shop Now CTA\",\"$25/mo for 4 lines offer\",\"7-day activation window from click\",\"same delivery dates and $32+ media per arm\"],\"decision_rule\":\"Switch to the checker variant if its cost per qualifying household (four distinct lines active and ports complete within 7 days of click) is at or below the control's, and its number transfer failure rate stays at or below 10%. Each cohort must have a closed 7-day window. Keep the control if the checker arm breaks 10% or costs more.\",\"estimated_cost_usd\":64,\"available_for_test_usd\":71,\"fits_budget\":true,\"fits_deadline\":false}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_352\",\"detail\":\"$215 budget, cost_per_outcome objective, number_transfer_failure_rate <= 10%, as_of 2026-03-11, decision deadline 2026-03-15\"},{\"source_id\":\"scope_299\",\"detail\":\"Dallas\u2013Fort Worth facebook_feed eligible, scope cap $114; $45 headroom remains after the $69 rollout\"},{\"source_id\":\"scope_300\",\"detail\":\"Houston facebook_feed eligible, cap $75\"},{\"source_id\":\"ad-limit_28\",\"detail\":\"Signed clearance governs ad_28 at $69; it was effective 2026-03-10 and replaces the provisional $106 limit (ad-limit_27)\"},{\"source_id\":\"outcome-report_1535\",\"detail\":\"ad_28 DFW: 26 qualifying households on $93, $3.58 each\"},{\"source_id\":\"secondary-report_837\",\"detail\":\"ad_28 DFW transfer failure 4/53 = 7.55%, meets limit\"},{\"source_id\":\"outcome-report_1537\",\"detail\":\"ad_29 Houston: 21 households on $93, $4.43 each\"},{\"source_id\":\"secondary-report_838\",\"detail\":\"ad_29 Houston transfer failure 4/51 = 7.84%, meets limit\"},{\"source_id\":\"outcome-report_1539\",\"detail\":\"ad_29 DFW: 33 households on $93, $2.82 each\"},{\"source_id\":\"secondary-report_839\",\"detail\":\"ad_29 DFW transfer failure 8/61 = 13.11%, fails limit, not funded\"},{\"source_id\":\"outcome-report_1536\",\"detail\":\"ad_28 DFW: 53 household switches started, reported 2026-02-28\"}]",
+  "rationale": "Funded ad_28 in Dallas\u2013Fort Worth at its signed $69 cap ($3.58, 7.55% failure) and ad_29 in Houston at its $75 cap ($4.43, 7.84%). ad_29 in Dallas\u2013Fort Worth was rejected for 13.11% transfer failure. $71 stays unallocated. The $64 two-arm test fits that balance but not the March 15 review, given the seven-day window, and exceeds DFW's $45 scope headroom."
+ }
+}

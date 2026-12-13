@@ -1,0 +1,247 @@
+{
+ "case_id": "case_166",
+ "seconds": 41.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned_ids": [
+    "lovable.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_166"
+   },
+   "returned_ids": [
+    "scope_223",
+    "scope_224"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_223"
+   },
+   "returned_ids": [
+    "delivery_669",
+    "delivery_670"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_224"
+   },
+   "returned_ids": [
+    "delivery_671"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_669"
+   },
+   "returned_ids": [
+    "outcome-report_1393",
+    "outcome-report_1394"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_669"
+   },
+   "returned_ids": [
+    "secondary-report_764"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_670"
+   },
+   "returned_ids": [
+    "outcome-report_1395",
+    "outcome-report_1396"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_670"
+   },
+   "returned_ids": [
+    "secondary-report_765"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_671"
+   },
+   "returned_ids": [
+    "outcome-report_1397",
+    "outcome-report_1398"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_671"
+   },
+   "returned_ids": [
+    "secondary-report_766"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_113"
+   },
+   "returned_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_179"
+   },
+   "returned_ids": [
+    "ad_179"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_114"
+   },
+   "returned_ids": [
+    "ad_114"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_223",
+    "ad_id": "ad_113"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_224",
+    "ad_id": "ad_114"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_223",
+    "ad_id": "ad_179"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_166"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_669"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_670"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_671"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_166"
+   },
+   "returned_ids": [
+    "ad_113 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_179 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_179 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_179 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_179",
+   "scope_id": "scope_223",
+   "allocation_usd": 145.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_113 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_179 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_179 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_179 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+   ],
+   "raw_reply_chars": 4812
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_166",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_223\"},\"spend_usd\":1050.3,\"qualifying_outcomes\":99,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.8,\"unit\":\"percent\",\"numerator\":99,\"denominator\":1125,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_179\",\"scope\":{\"scope_id\":\"scope_223\"},\"spend_usd\":1050.3,\"qualifying_outcomes\":225,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":8.54,\"unit\":\"percent\",\"numerator\":63,\"denominator\":738,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_179\",\"element\":\"opening caption line\",\"reference\":\"Run the required workflow before publishing your first project.\",\"proposed_change\":\"Keep this added opening line on the Northeast rollout. Treat it as the copy edit to carry into other eligible placements, but test it there first.\",\"reason\":\"This line is the only element that differs between the two arms of ab-test_166. With it, cost per verified first published project was $4.67 (225 outcomes on $1,050.30). Without it, ad_113 was $10.61 (99 outcomes on the same spend). Both arms met the 10% failure limit (8.54% vs 8.80%).\",\"source_id\":\"ab-test_166\"},{\"ad_variant_id\":\"ad_114\",\"element\":\"opening caption line\",\"reference\":\"Start with the example brief and build a working version in Lovable. Check the starter workflow before you publish.\",\"proposed_change\":\"Candidate for repeating the edit: prepend 'Run the required workflow before publishing your first project.' and run it as a controlled test before claiming any lift.\",\"reason\":\"ad_114 has different body copy and runs in a different region and OS (West Coast, Android). The Northeast result does not transfer automatically. scope_224 is also currently ineligible, so this can only be a later test.\",\"source_id\":\"scope_224\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_166\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening line to ad copy: 'Run the required workflow before publishing your first project.'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (YouTube in-feed, Northeast, iOS, en-US)\",\"delivery date 2025-12-03\",\"media asset\",\"offer\",\"original body copy\",\"CTA label (none)\",\"total arm spend $1,050.30\"],\"finding\":\"Arm A (ad_113, control): 99 verified first published projects on $1,050.30, $10.61 per outcome, failure rate 8.80% (99/1125). Arm B (ad_179, treatment): 225 outcomes on $1,050.30, $4.67 per outcome, failure rate 8.54% (63/738). Both meet the <=10% limit and both are settled; nothing is pending. Randomized assignment with everything else held fixed isolates the opening line, so the account team can credit that edit. The claim is limited to Northeast YouTube in-feed iOS en-US. This supports funding ad_179 in scope_223.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_114 current copy\",\"ad_114 + opening line 'Run the required workflow before publishing your first project.'\"],\"varied\":[\"added opening line to ad copy\"],\"held_fixed\":[\"audience\",\"platform and placement\",\"delivery dates\",\"media asset\",\"body copy\",\"CTA label\",\"spend per arm\",\"verification rule (one first published project per builder, URL and workflow verified)\"],\"decision_rule\":\"Once the scope is eligible, switch the West Coast creative to the opening-line version only if its settled cost per verified first published project is lower than the control and its post-publish verification failure rate stays <=10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_166\",\"detail\":\"$145 budget, objective cost_per_outcome, post_publish_verification_failure_rate <= 10%, cutoff 2026-02-07\"},{\"source_id\":\"scope_223\",\"detail\":\"Northeast YouTube in-feed eligible, cap $145\"},{\"source_id\":\"scope_224\",\"detail\":\"West Coast YouTube in-feed not eligible, so ad_114 cannot be funded today despite $3.31 per outcome\"},{\"source_id\":\"ab-test_166\",\"detail\":\"Randomized test that varied only the added opening line; all else held fixed\"},{\"source_id\":\"outcome-report_1396\",\"detail\":\"ad_179: 225 verified first published projects, $4.67 per outcome\"},{\"source_id\":\"secondary-report_765\",\"detail\":\"ad_179: failure rate 8.54% (63/738), meets limit\"},{\"source_id\":\"outcome-report_1394\",\"detail\":\"ad_113: 99 outcomes, $10.61 per outcome\"},{\"source_id\":\"secondary-report_764\",\"detail\":\"ad_113: failure rate 8.80% (99/1125), meets limit\"},{\"source_id\":\"outcome-report_1398\",\"detail\":\"ad_114 West Coast: 270 outcomes, $3.31 per outcome; benchmark only because the scope is ineligible\"},{\"source_id\":\"secondary-report_766\",\"detail\":\"ad_114: failure rate 8.62% (90/1044)\"}]",
+  "rationale": "Fund ad_179 in Northeast for the full $145. Its added opening line is isolated by ab-test_166 and cut cost per verified project from $10.61 to $4.67, with failure at 8.54% (limit 10%). ad_113 is rejected on cost. ad_114 ($3.31) sits in ineligible West Coast scope_224, so repeating the edit there is only a later test. Nothing is left unallocated."
+ }
+}

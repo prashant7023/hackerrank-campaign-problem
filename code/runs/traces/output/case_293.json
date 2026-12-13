@@ -1,0 +1,415 @@
+{
+ "case_id": "case_293",
+ "seconds": 24.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "starbucks.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_293"
+   },
+   "returned_ids": [
+    "scope_291",
+    "scope_292"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_291"
+   },
+   "returned_ids": [
+    "delivery_756",
+    "delivery_758"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_292"
+   },
+   "returned_ids": [
+    "delivery_757"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_756"
+   },
+   "returned_ids": [
+    "outcome-report_1512",
+    "outcome-report_1511"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_756"
+   },
+   "returned_ids": [
+    "secondary-report_825"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_758"
+   },
+   "returned_ids": [
+    "outcome-report_1516",
+    "outcome-report_1515"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_758"
+   },
+   "returned_ids": [
+    "secondary-report_827"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_757"
+   },
+   "returned_ids": [
+    "outcome-report_1514",
+    "outcome-report_1513"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_757"
+   },
+   "returned_ids": [
+    "secondary-report_826"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "outcome-report_1049",
+    "outcome-report_1050"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "secondary-report_586"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "outcome-report_1051",
+    "outcome-report_1052"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": [
+    "outcome-report_4661",
+    "outcome-report_4662"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": [
+    "outcome-report_4930",
+    "outcome-report_4931"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_291",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_292",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_291",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad-limit_15",
+    "ad-limit_16",
+    "ad-limit_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1265",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1360",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_261",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_262",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_756"
+   },
+   "returned_ids": [
+    "video-segment_445",
+    "video-segment_446"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_758"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_757"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_293"
+   },
+   "returned_ids": [
+    "ad_13 (campaign) video frame at 1.5s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.5s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_13",
+   "scope_id": "scope_291",
+   "allocation_usd": 62.0
+  },
+  {
+   "ad_variant_id": "ad_12",
+   "scope_id": "scope_292",
+   "allocation_usd": 58.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_13 (campaign) video frame at 1.5s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.5s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ],
+   "raw_reply_chars": 4784
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_293",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105,\"qualifying_outcomes\":23,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":23,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8,\"unit\":\"percent\",\"numerator\":4,\"denominator\":50,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_292\"},\"spend_usd\":105,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":18,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":8.33,\"unit\":\"percent\",\"numerator\":4,\"denominator\":48,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_291\"},\"spend_usd\":105,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":30,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":12.07,\"unit\":\"percent\",\"numerator\":7,\"denominator\":58,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false}},{\"ad_variant_id\":null,\"scope\":{\"scope_id\":\"scope_291+scope_292\"},\"name\":\"projected_qualifying_outcomes\",\"value\":20,\"unit\":\"count\",\"status\":\"projected\",\"detail\":\"Seattle video option 12 (ad_13, $60) + Boston text option 8 (ad_12, $60); fixed signed-plan counts\"},{\"ad_variant_id\":null,\"scope\":{\"scope_id\":\"scope_291+scope_292\"},\"name\":\"projected_rollout_seven_day_uninstall_rate\",\"value\":10,\"unit\":\"percent\",\"numerator\":4,\"denominator\":40,\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true,\"status\":\"projected\",\"detail\":\"(3 Seattle + 1 Boston uninstalls) / (20 + 20 installs)\"},{\"ad_variant_id\":null,\"scope\":{\"scope_id\":\"scope_291+scope_292\"},\"name\":\"projected_bundle_qualifying_outcomes\",\"value\":17,\"unit\":\"count\",\"status\":\"projected\",\"detail\":\"Rejected alternative: $42 ad_13 Seattle (10) + $58 ad_12 Boston (7); uninstalls 2/30 = 6.67%\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening hook / order-ahead message timing\",\"reference\":\"00:00-00:03\",\"proposed_change\":\"Test bringing the 'Order ahead in the app' phone shot, now at 00:03, into the first seconds, ahead of the 'Coffee break? We've got you.' hook at 00:01.\",\"reason\":\"Playbacks fell from 651 to 377 in 0-3s, with only 10 CTA clicks. In 3-4s, 20 CTA clicks came from 377\u2192331 playbacks once the app-ordering frame appears. This is suggestive only, because no A/B test isolates the element.\",\"source_id\":\"video-segment_445\"},{\"ad_variant_id\":\"ad_13\",\"element\":\"app-ordering frame\",\"reference\":\"00:03-00:04\",\"proposed_change\":\"Keep the 'Order ahead in the app' super with the phone in hand as the core message frame.\",\"reason\":\"The 3000-4000ms segment produced 20 CTA clicks, double the 0-3s segment.\",\"source_id\":\"video-segment_446\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_293\",\"detail\":\"$120 budget, max_confirmed_outcomes objective, seven_day_uninstall_rate <= 10%, as_of 2026-06-02\"},{\"source_id\":\"scope_291\",\"detail\":\"Seattle facebook_feed eligible, cap $80\"},{\"source_id\":\"scope_292\",\"detail\":\"Boston facebook_feed eligible, cap $64\"},{\"source_id\":\"ad-limit_16\",\"detail\":\"Governing signed placement clearance for ad_13: $62, effective 2026-06-01; the $60 Seattle booking fits\"},{\"source_id\":\"ad-limit_15\",\"detail\":\"Superseded provisional $72 limit for ad_13\"},{\"source_id\":\"outcome-report_1511\",\"detail\":\"ad_13 Seattle: 23 settled qualifying orders on $105\"},{\"source_id\":\"secondary-report_825\",\"detail\":\"ad_13 Seattle uninstall 4/50 = 8.0%, meets limit\"},{\"source_id\":\"outcome-report_1513\",\"detail\":\"ad_12 Boston: 18 settled qualifying orders on $105\"},{\"source_id\":\"secondary-report_826\",\"detail\":\"ad_12 Boston uninstall 4/48 = 8.33%, meets limit\"},{\"source_id\":\"secondary-report_827\",\"detail\":\"ad_12 Seattle uninstall 7/58 = 12.07%, fails limit; not booked\"},{\"source_id\":\"video-segment_445\",\"detail\":\"ad_13 0-3s playbacks 651\u2192377, 10 CTA clicks\"},{\"source_id\":\"video-segment_446\",\"detail\":\"ad_13 3-4s playbacks 377\u2192331, 20 CTA clicks\"}]",
+  "rationale": "Book the Seattle video ($60, ad_13) and the Boston text ($60, ad_12) options. They project 20 first fulfilled orders, and the combined uninstall rate of 4/40 = 10.0% meets the <=10% limit. The bundle was rejected because it projects only 17 orders. Seattle video alone fails at 15%, and ad_12 in Seattle fails at 12.07%. Nothing is left unallocated. One more projected uninstall would break the limit."
+ }
+}

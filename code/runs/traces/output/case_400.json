@@ -1,0 +1,195 @@
+{
+ "case_id": "case_400",
+ "seconds": 12.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": [
+    "nvidia.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_400"
+   },
+   "returned_ids": [
+    "scope_902",
+    "scope_903"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_902"
+   },
+   "returned_ids": [
+    "delivery_1698"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_903"
+   },
+   "returned_ids": [
+    "delivery_1699"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1698"
+   },
+   "returned_ids": [
+    "outcome-report_3568",
+    "outcome-report_3569"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1698"
+   },
+   "returned_ids": [
+    "secondary-report_1767"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1699"
+   },
+   "returned_ids": [
+    "outcome-report_3570",
+    "outcome-report_3571"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1699"
+   },
+   "returned_ids": [
+    "secondary-report_1768"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_902",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad-limit_324",
+    "ad-limit_325",
+    "ad-limit_326"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_903",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad-limit_327"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1698"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1699"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_400"
+   },
+   "returned_ids": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_902",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ],
+   "raw_reply_chars": 2422
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_400",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_902\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_902\"},\"spend_usd\":631.86,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"numerator\":24,\"denominator\":432,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_903\"},\"spend_usd\":631.86,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.73,\"unit\":\"percent\",\"numerator\":33,\"denominator\":576,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_400\",\"detail\":\"The budget is $120, the objective is cost_per_outcome, the limit is failed_guide_delivery_rate <= 8%, as_of is 2026-08-20 and the decision deadline is 2026-08-23.\"},{\"source_id\":\"scope_902\",\"detail\":\"Northeast LinkedIn feed (iOS, en-US) is eligible and has no scope cap.\"},{\"source_id\":\"scope_903\",\"detail\":\"West Coast LinkedIn feed (Android, en-US) is eligible, with a scope cap of $95.\"},{\"source_id\":\"outcome-report_3569\",\"detail\":\"ad_46 in scope_902 had 108 confirmed guide downloads on $631.86 spend, which is $5.85 per download.\"},{\"source_id\":\"secondary-report_1767\",\"detail\":\"ad_46 in scope_902 had 24 failed guide deliveries out of 432, a rate of 5.56%. This meets the 8% limit.\"},{\"source_id\":\"outcome-report_3571\",\"detail\":\"ad_47 in scope_903 had 72 confirmed guide downloads on $631.86 spend, which is $8.78 per download.\"},{\"source_id\":\"secondary-report_1768\",\"detail\":\"ad_47 in scope_903 had 33 failed guide deliveries out of 576, a rate of 5.73%. This meets the 8% limit.\"},{\"source_id\":\"ad-limit_325\",\"detail\":\"This is the governing $120 capacity limit for ad_46, effective 2026-08-19. The capacity is local and cannot be transferred.\"},{\"source_id\":\"ad-limit_324\",\"detail\":\"This provisional $120 limit for ad_46 has been superseded by ad-limit_325.\"},{\"source_id\":\"ad-limit_326\",\"detail\":\"This next $120 capacity release for ad_46 takes effect 2026-08-24. That is after as_of and after the 2026-08-23 deadline, so it cannot back spend before the cutoff.\"},{\"source_id\":\"ad-limit_327\",\"detail\":\"This is the governing $60 local backup capacity limit for ad_47 in scope_903.\"}]",
+  "rationale": "The full $120 goes to ad_46 in Northeast scope_902. It has the lowest cost per download ($5.85) and a failed-delivery rate of 5.56%, within the 8% limit. Its governing ad-limit_325 caps spend at exactly $120. ad_47 in West Coast scope_903 also passes ($8.78 per download, 5.73% failed) but costs more, and no budget remains. Nothing is unallocated. The ad-limit_326 release starts 2026-08-24, after the deadline, so it cannot be used."
+ }
+}

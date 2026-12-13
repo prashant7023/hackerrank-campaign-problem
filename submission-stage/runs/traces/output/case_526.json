@@ -1,0 +1,243 @@
+{
+ "case_id": "case_526",
+ "seconds": 17.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": [
+    "puma.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_526"
+   },
+   "returned_ids": [
+    "scope_990",
+    "scope_991"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_990"
+   },
+   "returned_ids": [
+    "delivery_1821",
+    "delivery_1822"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_991"
+   },
+   "returned_ids": [
+    "delivery_1823"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1821"
+   },
+   "returned_ids": [
+    "outcome-report_3825",
+    "outcome-report_3826",
+    "outcome-report_3831"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1821"
+   },
+   "returned_ids": [
+    "secondary-report_1890"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1822"
+   },
+   "returned_ids": [
+    "outcome-report_3827",
+    "outcome-report_3828"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1822"
+   },
+   "returned_ids": [
+    "secondary-report_1891"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1823"
+   },
+   "returned_ids": [
+    "outcome-report_3829",
+    "outcome-report_3830"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1823"
+   },
+   "returned_ids": [
+    "secondary-report_1892"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_990",
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad-limit_407"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_990",
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad-limit_406"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_991",
+    "ad_id": "ad_98"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1821"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1822"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1823"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_526"
+   },
+   "returned_ids": [
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_990",
+   "allocation_usd": 65.0
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope_id": "scope_991",
+   "allocation_usd": 35.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg"
+   ],
+   "raw_reply_chars": 3591
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_526",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"allocation_usd\":65},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 30,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_990\"},\"spend_usd\":903.87,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.91,\"unit\":\"percent\",\"numerator\":66,\"denominator\":834,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_990\"},\"spend_usd\":903.87,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.88,\"unit\":\"percent\",\"numerator\":33,\"denominator\":561,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_991\"},\"spend_usd\":960.41,\"qualifying_outcomes\":55,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":17.46,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.25,\"unit\":\"percent\",\"numerator\":22,\"denominator\":352,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"early-access framing with a product-led lifestyle image (two models, sneakers in focus, PUMA cat logo top-left)\",\"reference\":\"copy line: \\\"Looking for early-access drops? Check what\u2019s available in the PUMA app before placing your first order.\\\"\",\"proposed_change\":\"Keep ad_97 as the Colorado lead. Do not attribute ad_97's results to ad_98 in reporting.\",\"reason\":\"Delivery-level records show ad_97 produced the 154 fulfilled first orders at $5.87 per outcome with a 5.88% uninstall rate. The planning deck credits that same 154 to ad_98, which is a planning attribution and not the served creative. Copy and image differ between the two ads, so no single element can be isolated as the cause.\",\"source_id\":\"outcome-report_3828\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_97 early-access image, Texas\",\"ad_98 phone-in-hand image, Texas\"],\"varied\":[\"creative (copy and image)\"],\"held_fixed\":[\"scope_991 Texas facebook_feed Android en-US\",\"audience\",\"fulfilled first app order from new install\",\"7-day uninstall window\"],\"decision_rule\":\"Switch Texas to ad_97 if its settled cost per fulfilled first app order is below ad_98's $17.46 and its seven_day_uninstall_rate is <= 10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_526\",\"detail\":\"$130 budget, objective cost_per_outcome, seven_day_uninstall_rate <= 10%, as_of 2026-10-15\"},{\"source_id\":\"scope_990\",\"detail\":\"Colorado facebook_feed iOS, eligible, cap $65\"},{\"source_id\":\"scope_991\",\"detail\":\"Texas facebook_feed Android, eligible, cap $35\"},{\"source_id\":\"ad-limit_407\",\"detail\":\"ad_97 in scope_990 placement approval: $65 cap, effective 2026-10-14\"},{\"source_id\":\"ad-limit_406\",\"detail\":\"ad_98 in scope_990 placement approval: $65 cap, effective 2026-10-14\"},{\"source_id\":\"outcome-report_3828\",\"detail\":\"ad_97 in Colorado (delivery_1822): 154 fulfilled first orders on $903.87 spend = $5.87 per outcome\"},{\"source_id\":\"secondary-report_1891\",\"detail\":\"ad_97 in Colorado: uninstall rate 33/561 = 5.88%, meets limit\"},{\"source_id\":\"outcome-report_3826\",\"detail\":\"ad_98 in Colorado (delivery_1821): 88 fulfilled first orders = $10.27 per outcome; rejected in favor of ad_97\"},{\"source_id\":\"secondary-report_1890\",\"detail\":\"ad_98 in Colorado: uninstall rate 66/834 = 7.91%\"},{\"source_id\":\"outcome-report_3831\",\"detail\":\"Deck credits 154 outcomes to ad_98 across two deliveries; this is a planning attribution that delivery records contradict\"},{\"source_id\":\"outcome-report_3830\",\"detail\":\"ad_98 in Texas (delivery_1823): 55 fulfilled first orders = $17.46 per outcome, the only Texas option\"},{\"source_id\":\"secondary-report_1892\",\"detail\":\"ad_98 in Texas: uninstall rate 22/352 = 6.25%, meets limit\"}]",
+  "rationale": "The deck's 154 orders credited to ad_98 actually belong to ad_97 per delivery_1822. We fund ad_97 in Colorado at $65 ($5.87 per order, 5.88% uninstalls) and ad_98 in Texas at $35 ($17.46, 6.25%). We reject ad_98 in Colorado at $10.27 per order. $30 stays unallocated because both scopes are at cap. A Texas ad_97 test could change that scope."
+ }
+}

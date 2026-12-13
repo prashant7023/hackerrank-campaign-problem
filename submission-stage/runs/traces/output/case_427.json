@@ -1,0 +1,247 @@
+{
+ "case_id": "case_427",
+ "seconds": 24.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": [
+    "cursor.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_427"
+   },
+   "returned_ids": [
+    "scope_244",
+    "scope_245"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_244"
+   },
+   "returned_ids": [
+    "delivery_701",
+    "delivery_702"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_245"
+   },
+   "returned_ids": [
+    "delivery_703"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_701"
+   },
+   "returned_ids": [
+    "outcome-report_1457",
+    "outcome-report_1458"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_701"
+   },
+   "returned_ids": [
+    "secondary-report_799"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_702"
+   },
+   "returned_ids": [
+    "outcome-report_1459",
+    "outcome-report_1460"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_702"
+   },
+   "returned_ids": [
+    "secondary-report_800"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_703"
+   },
+   "returned_ids": [
+    "outcome-report_1461",
+    "outcome-report_1462"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_703"
+   },
+   "returned_ids": [
+    "secondary-report_801"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad_135"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_185"
+   },
+   "returned_ids": [
+    "ad_185"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_244",
+    "ad_id": "ad_135"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_245",
+    "ad_id": "ad_136"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_244",
+    "ad_id": "ad_185"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_427"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_701"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_702"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_703"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_427"
+   },
+   "returned_ids": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_185 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_185 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_185 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_185",
+   "scope_id": "scope_244",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_185 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_185 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_185 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ],
+   "raw_reply_chars": 4687
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_427",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_244\"},\"spend_usd\":212.49,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.68,\"unit\":\"percent\",\"numerator\":33,\"denominator\":309,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_185\",\"scope\":{\"scope_id\":\"scope_244\"},\"spend_usd\":212.49,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.87,\"unit\":\"percent\",\"numerator\":30,\"denominator\":276,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_185\",\"element\":\"Opening copy line\",\"reference\":\"Run the starter tests before submitting your first agent-change review.\",\"proposed_change\":\"Keep the added opening line as the lead sentence. Keep the video, body copy and the CTA 'Open the starter exercise' unchanged.\",\"reason\":\"This line is the only element that changed in ab-test_427. With the same $212.49 spend, outcomes rose from 36 to 78 and cost per outcome fell from $5.90 to $2.72. The failure rate stayed within the limit at 10.87% against 12%.\",\"source_id\":\"ab-test_427\"},{\"ad_variant_id\":\"ad_135\",\"element\":\"Video asset (shared with ad_185)\",\"reference\":\"00:00-00:18\",\"proposed_change\":\"None. Do not credit the video for the lift.\",\"reason\":\"Frames at 00:00, 00:09 and 00:18 are identical across ad_135 and ad_185. They show the same presenter and laptop scenes, so the video was held fixed and cannot explain the difference.\",\"source_id\":\"ab-test_427\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_427\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line added to ad copy: 'Run the starter tests before submitting your first agent-change review.'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (LinkedIn feed, Northeast)\",\"delivery date 2026-07-30\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Both arms were randomized from the same audience. Arm_01 (ad_135, control) spent $212.49 for 36 outcomes, a cost of $5.90, with a failure rate of 10.68% (33/309). Arm_02 (ad_185, with the opening line) spent $212.49 for 78 outcomes, a cost of $2.72, with a failure rate of 10.87% (30/276). Both arms met the 12% limit and both results are settled. Nothing is pending. Because the test isolates the opening line, the lift can be credited to that single copy edit, but only for Northeast LinkedIn feed on one delivery date. The result confirms the default allocation to ad_185.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"West Coast control copy (ad_135)\",\"West Coast copy with starter-tests opening line (ad_185)\"],\"varied\":[\"opening line added to ad copy\"],\"held_fixed\":[\"audience\",\"LinkedIn feed placement\",\"media asset\",\"body copy\",\"CTA label\",\"delivery dates\",\"arm spend\"],\"decision_rule\":\"Only run this if scope_245 becomes eligible. Roll out the opening line in West Coast if the treatment arm's cost per first verified review is lower and its first_exercise_test_failure_rate stays at or below 12%. Otherwise keep the line limited to Northeast.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_427\",\"detail\":\"$125 budget, objective cost_per_outcome, first_exercise_test_failure_rate <= 12%, cutoff 2026-10-09\"},{\"source_id\":\"scope_244\",\"detail\":\"Northeast LinkedIn feed, eligible, cap $125\"},{\"source_id\":\"scope_245\",\"detail\":\"West Coast LinkedIn feed, not eligible, so ad_136 ($1.94 per outcome) cannot be funded\"},{\"source_id\":\"ab-test_427\",\"detail\":\"Randomized test that varied only the opening copy line, with media, body copy, CTA and spend held fixed\"},{\"source_id\":\"outcome-report_1460\",\"detail\":\"ad_185: 78 qualifying outcomes on $212.49 spend, $2.72 per outcome\"},{\"source_id\":\"secondary-report_800\",\"detail\":\"ad_185 failure rate 10.87% (30/276), meets the 12% limit\"},{\"source_id\":\"outcome-report_1458\",\"detail\":\"ad_135: 36 qualifying outcomes on $212.49 spend, $5.90 per outcome\"},{\"source_id\":\"secondary-report_799\",\"detail\":\"ad_135 failure rate 10.68% (33/309), meets the 12% limit\"},{\"source_id\":\"outcome-report_1462\",\"detail\":\"ad_136: 93 outcomes, $1.94 per outcome, in an ineligible scope. Its copy already carries a tests-first instruction but differs in media and CTA, so it gives no isolated credit\"},{\"source_id\":\"secondary-report_801\",\"detail\":\"ad_136 failure rate 11.2% (42/375)\"}]",
+  "rationale": "We fund ad_185 in Northeast at $125 ($2.72 per review, failure rate 10.87% within the 12% limit). Ad_135 is rejected at $5.90 per review. Ab-test_427 credits the opening line alone, but only for Northeast LinkedIn feed. West Coast (scope_245) is ineligible, so repeating the line there needs eligibility and a replication test. Nothing is left unallocated."
+ }
+}

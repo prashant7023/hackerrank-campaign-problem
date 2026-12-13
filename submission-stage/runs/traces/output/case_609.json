@@ -1,0 +1,191 @@
+{
+ "case_id": "case_609",
+ "seconds": 14.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_609"
+   },
+   "returned_ids": [
+    "scope_646"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_646"
+   },
+   "returned_ids": [
+    "delivery_1298",
+    "delivery_1299"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1298"
+   },
+   "returned_ids": [
+    "outcome-report_2729",
+    "outcome-report_2732",
+    "outcome-report_2733"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1298"
+   },
+   "returned_ids": [
+    "secondary-report_1367"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1299"
+   },
+   "returned_ids": [
+    "outcome-report_2730",
+    "outcome-report_2731"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1299"
+   },
+   "returned_ids": [
+    "secondary-report_1368"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad_140"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_646",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_646",
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad-limit_126"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1298"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1299"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_609"
+   },
+   "returned_ids": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_646",
+   "allocation_usd": 65.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ],
+   "raw_reply_chars": 1926
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_609",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_646\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": 65,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_646\"},\"spend_usd\":106.09,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.53,\"unit\":\"percent\",\"numerator\":10,\"denominator\":95,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_646\"},\"spend_usd\":106.09,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.82,\"unit\":\"percent\",\"numerator\":11,\"denominator\":112,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_609\",\"detail\":\"$130 budget, objective cost_per_outcome, workflow_verification_failure_rate <= 12%, as_of 2026-11-11, decision deadline 2026-11-14\"},{\"source_id\":\"scope_646\",\"detail\":\"US Northeast linkedin_feed iOS en-US scope is eligible with a $130 cap\"},{\"source_id\":\"outcome-report_2731\",\"detail\":\"ad_140 has 12 confirmed first verified assigned workflows on $106.09 spend, or $8.84 per outcome. This meets the 10-outcome minimum.\"},{\"source_id\":\"secondary-report_1368\",\"detail\":\"ad_140 verification failure rate is 11/112 = 9.82%, within the 12% limit\"},{\"source_id\":\"outcome-report_2730\",\"detail\":\"ad_140 has 112 attributed new Copilot app installs\"},{\"source_id\":\"ad-limit_126\",\"detail\":\"ad_140 has a governing $65 ceiling, in effect since 2026-11-10\"},{\"source_id\":\"outcome-report_2732\",\"detail\":\"ad_139 qualifying outcomes are still pending qualification review. They settle on 2026-11-15, after the 2026-11-14 deadline.\"},{\"source_id\":\"secondary-report_1367\",\"detail\":\"ad_139 verification failure rate is 10/95 = 10.53%, within the limit, but its primary result is unsettled\"},{\"source_id\":\"outcome-report_2729\",\"detail\":\"ad_139 has 95 attributed new installs, but none have confirmed qualifying outcomes yet\"}]",
+  "rationale": "We can commit $65 today, not the full $130. That $65 goes to ad_140 in scope_646, capped by ad-limit_126. It has 12 confirmed outcomes at $8.84 each, which clears the 10-outcome minimum, and a 9.82% failure rate. ad_139 is rejected because its outcomes stay pending until 2026-11-15, after the deadline. The remaining $65 stays unallocated."
+ }
+}

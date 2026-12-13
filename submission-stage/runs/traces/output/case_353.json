@@ -1,0 +1,508 @@
+{
+ "case_id": "case_353",
+ "seconds": 17.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_23"
+   },
+   "returned_ids": [
+    "stripe.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_353"
+   },
+   "returned_ids": [
+    "scope_867",
+    "scope_868"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_867"
+   },
+   "returned_ids": [
+    "delivery_1645",
+    "delivery_1646"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_868"
+   },
+   "returned_ids": [
+    "delivery_1647"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_23"
+   },
+   "returned_ids": [
+    "ad_110",
+    "ad_109"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1645"
+   },
+   "returned_ids": [
+    "outcome-report_3459",
+    "outcome-report_3460"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1645"
+   },
+   "returned_ids": [
+    "secondary-report_1714"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1646"
+   },
+   "returned_ids": [
+    "outcome-report_3461",
+    "outcome-report_3462",
+    "outcome-report_3465"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1646"
+   },
+   "returned_ids": [
+    "secondary-report_1715"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1647"
+   },
+   "returned_ids": [
+    "outcome-report_3463",
+    "outcome-report_3464"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1647"
+   },
+   "returned_ids": [
+    "secondary-report_1716"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_742"
+   },
+   "returned_ids": [
+    "outcome-report_1085",
+    "outcome-report_1086"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_742"
+   },
+   "returned_ids": [
+    "secondary-report_604"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_743"
+   },
+   "returned_ids": [
+    "outcome-report_1087",
+    "outcome-report_1088"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_743"
+   },
+   "returned_ids": [
+    "secondary-report_605"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_744"
+   },
+   "returned_ids": [
+    "outcome-report_1089",
+    "outcome-report_1090"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_744"
+   },
+   "returned_ids": [
+    "secondary-report_606"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_745"
+   },
+   "returned_ids": [
+    "outcome-report_1091",
+    "outcome-report_1092"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_745"
+   },
+   "returned_ids": [
+    "secondary-report_607"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2057"
+   },
+   "returned_ids": [
+    "outcome-report_4322",
+    "outcome-report_4323"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2057"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2159"
+   },
+   "returned_ids": [
+    "outcome-report_4535",
+    "outcome-report_4536"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2159"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_107"
+   },
+   "returned_ids": [
+    "ad_107"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_108"
+   },
+   "returned_ids": [
+    "ad_108"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_108"
+   },
+   "returned_ids": [
+    "ad_108"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_109"
+   },
+   "returned_ids": [
+    "ad_109"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_109"
+   },
+   "returned_ids": [
+    "ad_109"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_110"
+   },
+   "returned_ids": [
+    "ad_110"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_110"
+   },
+   "returned_ids": [
+    "ad_110"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_110"
+   },
+   "returned_ids": [
+    "ad_110"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_110"
+   },
+   "returned_ids": [
+    "ad_110"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_867",
+    "ad_id": "ad_107"
+   },
+   "returned_ids": [
+    "ad-limit_290"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_867",
+    "ad_id": "ad_108"
+   },
+   "returned_ids": [
+    "ad-limit_291"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_868",
+    "ad_id": "ad_108"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_279",
+    "ad_id": "ad_109"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_280",
+    "ad_id": "ad_109"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1148",
+    "ad_id": "ad_110"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1222",
+    "ad_id": "ad_110"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_281",
+    "ad_id": "ad_110"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_282",
+    "ad_id": "ad_110"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 9
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1645"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1646"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1647"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_742"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_743"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_744"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_745"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2057"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2159"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_353"
+   },
+   "returned_ids": [
+    "ad_107 (campaign) video frame at 0.5s [00:00] of media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "ad_107 (campaign) video frame at 15.4s [00:15] of media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "ad_107 (campaign) video frame at 30.9s [00:30] of media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "ad_108 (campaign) video frame at 0.5s [00:00] of media/stripe/get-paid-without-code-956203527035969.mp4",
+    "ad_108 (campaign) video frame at 8.6s [00:08] of media/stripe/get-paid-without-code-956203527035969.mp4",
+    "ad_108 (campaign) video frame at 17.3s [00:17] of media/stripe/get-paid-without-code-956203527035969.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_107",
+   "scope_id": "scope_867",
+   "allocation_usd": 70.0
+  },
+  {
+   "ad_variant_id": "ad_108",
+   "scope_id": "scope_868",
+   "allocation_usd": 35.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_107 (campaign) video frame at 0.5s [00:00] of media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "ad_107 (campaign) video frame at 15.4s [00:15] of media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "ad_107 (campaign) video frame at 30.9s [00:30] of media/stripe/share-a-payment-link-1683921193299585.mp4",
+    "ad_108 (campaign) video frame at 0.5s [00:00] of media/stripe/get-paid-without-code-956203527035969.mp4",
+    "ad_108 (campaign) video frame at 8.6s [00:08] of media/stripe/get-paid-without-code-956203527035969.mp4",
+    "ad_108 (campaign) video frame at 17.3s [00:17] of media/stripe/get-paid-without-code-956203527035969.mp4"
+   ],
+   "raw_reply_chars": 3379
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_353",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_867\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_868\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 35,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_107\",\"scope\":{\"scope_id\":\"scope_867\"},\"spend_usd\":305.07,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.36,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0,\"unit\":\"percent\",\"numerator\":0,\"denominator\":216,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_867\"},\"spend_usd\":305.07,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0,\"unit\":\"percent\",\"numerator\":0,\"denominator\":198,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_108\",\"scope\":{\"scope_id\":\"scope_868\"},\"spend_usd\":324.12,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.43,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"live_mode_misrouting_rate\",\"value\":0,\"unit\":\"percent\",\"numerator\":0,\"denominator\":198,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":2,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_107\",\"element\":\"Walkthrough of the Payment Link / buy-button setup screen\",\"reference\":\"00:15-00:16\",\"proposed_change\":\"Keep the on-screen Stripe buy-button configuration demo (EMBED caption) as the core of the US Eastern creative.\",\"reason\":\"ad_107 delivered 48 qualifying test-mode checkouts at $6.36 each with 0/216 live-mode misrouting in scope_867. This is an observational result, not an isolated element test, so no single element gets credit.\",\"source_id\":\"outcome-report_3460\"},{\"ad_variant_id\":\"ad_108\",\"element\":\"Shared buy.stripe.com link visual\",\"reference\":\"00:17-00:18\",\"proposed_change\":\"Consider adding an explicit 'open your link as a customer in test mode' step, as ad_107's copy does.\",\"reason\":\"ad_108 converts at $10.17 in scope_867 and $15.43 in scope_868. Its 00:17 frame shows sharing a link but not completing a test checkout. This is an idea only and is untested.\",\"source_id\":\"outcome-report_3464\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_353\",\"detail\":\"$140 budget, objective cost_per_outcome, live_mode_misrouting_rate <= 2%, cutoff 2026-10-22\"},{\"source_id\":\"scope_867\",\"detail\":\"US Eastern youtube_in_feed eligible, cap $70\"},{\"source_id\":\"scope_868\",\"detail\":\"US Pacific youtube_in_feed eligible, cap $35\"},{\"source_id\":\"ad-limit_290\",\"detail\":\"ad_107 in scope_867 placement approval $70, effective 2026-10-21 (in effect at as_of)\"},{\"source_id\":\"ad-limit_291\",\"detail\":\"ad_108 in scope_867 placement approval $70, effective 2026-10-21\"},{\"source_id\":\"outcome-report_3460\",\"detail\":\"ad_107 scope_867 (delivery_1645): 48 qualifying outcomes on $305.07, $6.36 per outcome\"},{\"source_id\":\"secondary-report_1714\",\"detail\":\"ad_107 scope_867 misrouting 0/216 = 0%, meets <= 2%\"},{\"source_id\":\"outcome-report_3462\",\"detail\":\"ad_108 scope_867 (delivery_1646): 30 qualifying outcomes on $305.07, $10.17 per outcome; loses scope_867 to ad_107\"},{\"source_id\":\"secondary-report_1715\",\"detail\":\"ad_108 scope_867 misrouting 0/198 = 0%\"},{\"source_id\":\"outcome-report_3464\",\"detail\":\"ad_108 scope_868 (delivery_1647): 21 qualifying outcomes on $324.12, $15.43 per outcome; only option in US Pacific\"},{\"source_id\":\"secondary-report_1716\",\"detail\":\"ad_108 scope_868 misrouting 0/198 = 0%, meets limit\"},{\"source_id\":\"outcome-report_3465\",\"detail\":\"Planning deck credits 48 outcomes to ad_108 as a planning attribution only. The delivery-level report shows 48 belongs to ad_107 (outcome-report_3460) and ad_108 had 30 in scope_867, so the deck credit is not used.\"}]",
+  "rationale": "Fund ad_107 in US Eastern for $70 ($6.36 per checkout, 0% misrouting) and ad_108 in US Pacific for $35 ($15.43, 0%), each at its cap. The deck credits 48 outcomes to ad_108, but delivery records show that count is ad_107's; ad_108 had 30 ($10.17) in scope_867. That leaves $35 unallocated because no other eligible option exists."
+ }
+}

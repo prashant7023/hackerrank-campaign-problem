@@ -1,0 +1,284 @@
+{
+ "case_id": "case_354",
+ "seconds": 15.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": [
+    "ramp.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_354"
+   },
+   "returned_ids": [
+    "scope_1251",
+    "scope_1252",
+    "scope_1253"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1251"
+   },
+   "returned_ids": [
+    "delivery_2199"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1252"
+   },
+   "returned_ids": [
+    "delivery_2196",
+    "delivery_2197"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1253"
+   },
+   "returned_ids": [
+    "delivery_2198"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2199"
+   },
+   "returned_ids": [
+    "outcome-report_4620"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2199"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2196"
+   },
+   "returned_ids": [
+    "outcome-report_4613",
+    "outcome-report_4614",
+    "outcome-report_4619"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2196"
+   },
+   "returned_ids": [
+    "secondary-report_2230"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2197"
+   },
+   "returned_ids": [
+    "outcome-report_4615",
+    "outcome-report_4616"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2197"
+   },
+   "returned_ids": [
+    "secondary-report_2231"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2198"
+   },
+   "returned_ids": [
+    "outcome-report_4617",
+    "outcome-report_4618"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2198"
+   },
+   "returned_ids": [
+    "secondary-report_2232"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1251",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1252",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1252",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1253",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2199"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2196"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2197"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2198"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_354"
+   },
+   "returned_ids": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_1252",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ],
+   "raw_reply_chars": 2541
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_354",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1252\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1252\"},\"spend_usd\":394.4,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.42,\"unit\":\"percent\",\"numerator\":28,\"denominator\":152,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1252\"},\"spend_usd\":394.4,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.16,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":15.69,\"unit\":\"percent\",\"numerator\":32,\"denominator\":204,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_354\",\"detail\":\"$130 budget, objective cost_per_outcome, qualified_demo_no_show_rate <= 20%, cutoff 2026-01-17\"},{\"source_id\":\"scope_1252\",\"detail\":\"Northeast facebook_feed desktop en-US is eligible, cap $130\"},{\"source_id\":\"scope_1251\",\"detail\":\"Northeast scope of the delivery_2199 reference extract is not eligible\"},{\"source_id\":\"scope_1253\",\"detail\":\"West Coast scope is not eligible, so ad_55's $3.87 there cannot back spend\"},{\"source_id\":\"delivery_2199\",\"detail\":\"Reference extract (ad_54, scope_1251, 2025-12-10 to 2025-12-16): $372.48 spend, 536 outbound clicks, no attended-demo outcome and no no-show rate\"},{\"source_id\":\"outcome-report_4620\",\"detail\":\"delivery_2199 reports only paid outbound clicks, a funnel stage rather than attended qualified demos\"},{\"source_id\":\"outcome-report_4619\",\"detail\":\"ad_54 in scope_1252 had 328 outbound clicks in the 2025-12-31 to 2026-01-06 window, so the click counts are not like-for-like with the attended-demo outcome\"},{\"source_id\":\"outcome-report_4614\",\"detail\":\"ad_54 scope_1252: 80 attended qualified demos on $394.40, $4.93 per outcome\"},{\"source_id\":\"secondary-report_2230\",\"detail\":\"ad_54 scope_1252 no-show rate 28/152 = 18.42%, meets the <=20% limit\"},{\"source_id\":\"outcome-report_4616\",\"detail\":\"ad_55 scope_1252: 64 attended qualified demos on $394.40, $6.16 per outcome\"},{\"source_id\":\"secondary-report_2231\",\"detail\":\"ad_55 scope_1252 no-show rate 32/204 = 15.69%, meets the limit but costs more per outcome\"},{\"source_id\":\"outcome-report_4618\",\"detail\":\"ad_55 West Coast: $3.87 per outcome, but in ineligible scope_1253 and a different region and window\"},{\"source_id\":\"secondary-report_2232\",\"detail\":\"ad_55 West Coast no-show rate 17.89%, which is benchmark context only\"}]",
+  "rationale": "The delivery_2199 reference extract is not a usable benchmark. It reports only outbound clicks (outcome-report_4620) in ineligible scope_1251, with no attended demos and no no-show rate. Fund ad_54 in scope_1252 for the full $130 at $4.93 per attended demo and an 18.42% no-show rate. ad_55 is rejected at $6.16. ad_55's $3.87 West Coast result sits in an ineligible scope. Nothing is left unallocated."
+ }
+}

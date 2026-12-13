@@ -1,0 +1,410 @@
+{
+ "case_id": "case_202",
+ "seconds": 24.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_02"
+   },
+   "returned_ids": [
+    "target.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_202"
+   },
+   "returned_ids": [
+    "scope_421",
+    "scope_422"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_421"
+   },
+   "returned_ids": [
+    "delivery_955",
+    "delivery_956"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_422"
+   },
+   "returned_ids": [
+    "delivery_957"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_02"
+   },
+   "returned_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_955"
+   },
+   "returned_ids": [
+    "outcome-report_1951",
+    "outcome-report_1952",
+    "outcome-report_1955"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_955"
+   },
+   "returned_ids": [
+    "secondary-report_1024"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_956"
+   },
+   "returned_ids": [
+    "outcome-report_1953",
+    "outcome-report_1954"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_956"
+   },
+   "returned_ids": [
+    "secondary-report_1025"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_957"
+   },
+   "returned_ids": [
+    "outcome-report_1956",
+    "outcome-report_1957"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_957"
+   },
+   "returned_ids": [
+    "secondary-report_1026"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_722"
+   },
+   "returned_ids": [
+    "outcome-report_1045",
+    "outcome-report_1046"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_722"
+   },
+   "returned_ids": [
+    "secondary-report_584"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_723"
+   },
+   "returned_ids": [
+    "outcome-report_1047",
+    "outcome-report_1048"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_723"
+   },
+   "returned_ids": [
+    "secondary-report_585"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2024"
+   },
+   "returned_ids": [
+    "outcome-report_4252",
+    "outcome-report_4253"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2024"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2290"
+   },
+   "returned_ids": [
+    "outcome-report_4809",
+    "outcome-report_4810"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2290"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_09"
+   },
+   "returned_ids": [
+    "ad_09"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_11"
+   },
+   "returned_ids": [
+    "ad_11"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_09"
+   },
+   "returned_ids": [
+    "ad_09"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_10"
+   },
+   "returned_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_10"
+   },
+   "returned_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_10"
+   },
+   "returned_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_10"
+   },
+   "returned_ids": [
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_421",
+    "ad_id": "ad_09"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_422",
+    "ad_id": "ad_09"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1124",
+    "ad_id": "ad_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1317",
+    "ad_id": "ad_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_259",
+    "ad_id": "ad_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_260",
+    "ad_id": "ad_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_421",
+    "ad_id": "ad_11"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_955"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_956"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_957"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_722"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_723"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2024"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2290"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_202"
+   },
+   "returned_ids": [
+    "ad_09 (campaign) image media/target/apple-watch-series-12-1413050974101019.jpg",
+    "ad_11 (campaign) image media/target/airpods-max-sound-waves-3648227128660176.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_09",
+   "scope_id": "scope_421",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_09 (campaign) image media/target/apple-watch-series-12-1413050974101019.jpg",
+    "ad_11 (campaign) image media/target/airpods-max-sound-waves-3648227128660176.jpg"
+   ],
+   "raw_reply_chars": 2295
+  },
+  {
+   "step": "verify",
+   "errors": [
+    "evidence_refs cites unknown or out-of-cutoff id 'outcome-report_1955'"
+   ]
+  },
+  {
+   "step": "repair",
+   "errors_after": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_202",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_421\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_09\",\"scope\":{\"scope_id\":\"scope_421\"},\"spend_usd\":590.05,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":105,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":3.85,\"unit\":\"percent\",\"numerator\":20,\"denominator\":520,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_11\",\"scope\":{\"scope_id\":\"scope_421\"},\"spend_usd\":590.05,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":75,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_fulfillment_rate\",\"value\":4.17,\"unit\":\"percent\",\"numerator\":15,\"denominator\":360,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_202\",\"detail\":\"$125 budget; objective max_confirmed_outcomes; success event net_fulfilled_featured_apple_unit; late_gift_fulfillment_rate <= 6%; cutoff 2026-12-18\"},{\"source_id\":\"scope_421\",\"detail\":\"Twin Cities instagram_feed, eligible, cap $125\"},{\"source_id\":\"scope_422\",\"detail\":\"Monterrey, MX is not eligible and is outside the brief's Twin Cities/Chicago market, so ad_09's 130 outcomes there cannot back spend\"},{\"source_id\":\"outcome-report_1951\",\"detail\":\"ad_09 scope_421: 520 featured units ordered. This is a funnel count taken before cancellations, returns and fulfillment\"},{\"source_id\":\"outcome-report_1952\",\"detail\":\"ad_09 scope_421: 105 confirmed net fulfilled featured units on $590.05 spend (0.178 per $)\"},{\"source_id\":\"secondary-report_1024\",\"detail\":\"ad_09 scope_421: late gift fulfillment 20/520 = 3.85%, meets <= 6%\"},{\"source_id\":\"outcome-report_1953\",\"detail\":\"ad_11 scope_421: 360 featured units ordered (funnel)\"},{\"source_id\":\"outcome-report_1954\",\"detail\":\"ad_11 scope_421: 75 confirmed net fulfilled units on $590.05 (0.1271 per $)\"},{\"source_id\":\"secondary-report_1025\",\"detail\":\"ad_11 scope_421: late gift fulfillment 15/360 = 4.17%, meets the limit but ranks below ad_09\"},{\"source_id\":\"secondary-report_584\",\"detail\":\"Peer Garmin ad_10 late fulfillment is 48/252. Its brand, goal and measurement differ, so it is not used as a benchmark\"}]",
+  "rationale": "The full $125 goes to ad_09 in scope_421. It produced 105 net fulfilled units on $590.05 (0.178 per $), with 3.85% late fulfillment. ad_11 trails at 0.1271 per $. Ordered units (520 and 360) are counted at checkout, before cancellations, returns and fulfillment, so only about 20% become net units. Monterrey is ineligible. Nothing is left unallocated."
+ }
+}

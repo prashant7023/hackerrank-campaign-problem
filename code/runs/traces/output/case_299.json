@@ -1,0 +1,241 @@
+{
+ "case_id": "case_299",
+ "seconds": 11.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": [
+    "cursor.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_299"
+   },
+   "returned_ids": [
+    "scope_478",
+    "scope_479"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_478"
+   },
+   "returned_ids": [
+    "delivery_1042",
+    "delivery_1043"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_479"
+   },
+   "returned_ids": [
+    "delivery_1044"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1042"
+   },
+   "returned_ids": [
+    "outcome-report_2154",
+    "outcome-report_2155"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1042"
+   },
+   "returned_ids": [
+    "secondary-report_1111"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1043"
+   },
+   "returned_ids": [
+    "outcome-report_2156",
+    "outcome-report_2157"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1043"
+   },
+   "returned_ids": [
+    "secondary-report_1112"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1044"
+   },
+   "returned_ids": [
+    "outcome-report_2158",
+    "outcome-report_2159"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1044"
+   },
+   "returned_ids": [
+    "secondary-report_1113"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad_135"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad_135"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_478",
+    "ad_id": "ad_135"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_479",
+    "ad_id": "ad_135"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_478",
+    "ad_id": "ad_136"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1042"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1043"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1044"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_299"
+   },
+   "returned_ids": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_478",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ],
+   "raw_reply_chars": 1827
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_299",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_478\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_478\"},\"spend_usd\":688.24,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":12,\"unit\":\"percent\",\"numerator\":54,\"denominator\":450,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_478\"},\"spend_usd\":688.24,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10,\"unit\":\"percent\",\"numerator\":49,\"denominator\":490,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_299\",\"detail\":\"$125 budget; objective cost_per_outcome; first_exercise_test_failure_rate <= 12%; as_of 2026-10-10\"},{\"source_id\":\"scope_478\",\"detail\":\"US Northeast LinkedIn feed, eligible, max_spend_usd $125\"},{\"source_id\":\"scope_479\",\"detail\":\"US West Coast LinkedIn feed, not eligible; ad_135 there ($4.39, 11.0%) cannot be funded\"},{\"source_id\":\"outcome-report_2155\",\"detail\":\"ad_135 in scope_478: 154 qualifying reviews on $688.24 spend, $4.47 per outcome, confirmed\"},{\"source_id\":\"secondary-report_1111\",\"detail\":\"ad_135 in scope_478: 54/450 first exercise test failures = 12.0%, meets the <=12% limit exactly\"},{\"source_id\":\"outcome-report_2157\",\"detail\":\"ad_136 in scope_478: 119 qualifying reviews on $688.24 spend, $5.78 per outcome, confirmed\"},{\"source_id\":\"secondary-report_1112\",\"detail\":\"ad_136 in scope_478: 49/490 failures = 10.0%, meets limit\"},{\"source_id\":\"outcome-report_2159\",\"detail\":\"ad_135 in scope_479: 196 reviews, $4.39 per outcome, in an ineligible scope\"},{\"source_id\":\"secondary-report_1113\",\"detail\":\"ad_135 in scope_479: 77/700 = 11.0% failure rate, in an ineligible scope\"}]",
+  "rationale": "Fund ad_135 in Northeast scope_478 with the full $125 cap. It has the lowest confirmed cost, $4.47 per review, and its failure rate of 54/450 (12.0%) meets the limit exactly. One more failure (55/450, 12.2%) would breach it, but that is analysis only. ad_136 costs more at $5.78 (10.0%). West Coast scope_479 is ineligible. Nothing is left unallocated."
+ }
+}

@@ -1,0 +1,408 @@
+{
+ "case_id": "case_377",
+ "seconds": 26.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "starbucks.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_377"
+   },
+   "returned_ids": [
+    "scope_1266",
+    "scope_1267"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1266"
+   },
+   "returned_ids": [
+    "delivery_2215",
+    "delivery_2216"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1267"
+   },
+   "returned_ids": [
+    "delivery_2217"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2215"
+   },
+   "returned_ids": [
+    "outcome-report_4654",
+    "outcome-report_4655",
+    "outcome-report_4660"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2215"
+   },
+   "returned_ids": [
+    "secondary-report_2245"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2216"
+   },
+   "returned_ids": [
+    "outcome-report_4656",
+    "outcome-report_4657"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2216"
+   },
+   "returned_ids": [
+    "secondary-report_2246"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2217"
+   },
+   "returned_ids": [
+    "outcome-report_4658",
+    "outcome-report_4659"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2217"
+   },
+   "returned_ids": [
+    "secondary-report_2247"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": [
+    "outcome-report_4661",
+    "outcome-report_4662"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "outcome-report_1049",
+    "outcome-report_1050"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "secondary-report_586"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "outcome-report_1051",
+    "outcome-report_1052"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": [
+    "outcome-report_4930",
+    "outcome-report_4931"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1266",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1267",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1266",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1265",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1360",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_261",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_262",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2215"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2216"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2217"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_377"
+   },
+   "returned_ids": [
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 6.7s [00:06] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_17 (peer) image media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_13",
+   "scope_id": "scope_1266",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 6.7s [00:06] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_17 (peer) image media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+   ],
+   "raw_reply_chars": 4303
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_377",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":320,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.42,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.52,\"unit\":\"percent\",\"numerator\":39,\"denominator\":598,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_1266\"},\"spend_usd\":1414.72,\"qualifying_outcomes\":256,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.53,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":60,\"denominator\":780,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_17\",\"scope\":{\"scope_id\":\"scope_1265\"},\"name\":\"peer_engagement_benchmark_delivery_2218\",\"value\":null,\"unit\":\"percent\",\"status\":\"unavailable\",\"note\":\"delivery_2218 counts all interactions, including reactions (1,296), over 2026-05-13 to 05-26. Starbucks tracks paid outbound clicks over 2026-05-20 to 05-26. The measures and windows differ, so no comparable engagement target can be set. delivery_2218 also has no uninstall-rate report.\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening on-screen headline\",\"reference\":\"00:00-00:03\",\"proposed_change\":\"Replace the cut-off opening line 'Coffee break? We've' with one complete line that names a concrete benefit, such as a specific drink plus the Starbucks Rewards benefit. This borrows Dunkin's priced-bundle headline style but makes no new discount claim.\",\"reason\":\"The peer image puts 'trying Dunkin's $6 Meal Deal' over the sandwich and coffee, and its copy lists 'a bacon, egg & cheese, medium coffee, and six hash browns for $6'. That names exactly what you get up front. In ad_13 the headline is still unfinished at 0.5s. This is an idea to test, not proven credit for the element.\",\"source_id\":\"ad_17\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_13 current opening (00:00-00:03)\",\"ad_13 with concrete-benefit opening headline\"],\"varied\":[\"opening on-screen headline 00:00-00:03\"],\"held_fixed\":[\"ad copy\",\"CTA Install Now\",\"scope_1266 Seattle facebook_feed iOS en-US 18+\",\"rest of video\",\"budget per arm\",\"attribution windows 24h install / 48h order\"],\"decision_rule\":\"Switch to the new opening only if its settled cost per first fulfilled attributed app order is below the current arm's (baseline $4.42 per delivery_2215) and its seven-day uninstall rate is <=10%. Outbound-click rate is a diagnostic only, not a target, because no comparable peer engagement benchmark exists.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_377\",\"detail\":\"$130 budget, objective cost_per_outcome, seven_day_uninstall_rate <= 10%, as_of 2026-06-06\"},{\"source_id\":\"scope_1266\",\"detail\":\"Seattle facebook_feed is eligible, cap $130\"},{\"source_id\":\"scope_1267\",\"detail\":\"Boston is not eligible, so ad_12's $3.47 cost per outcome there cannot be funded\"},{\"source_id\":\"outcome-report_4655\",\"detail\":\"ad_13 in scope_1266: 320 first fulfilled orders on $1,414.72 spend, $4.42 per order\"},{\"source_id\":\"secondary-report_2245\",\"detail\":\"ad_13 uninstall rate 39/598 = 6.52%, meets the 10% limit\"},{\"source_id\":\"outcome-report_4657\",\"detail\":\"ad_12 in scope_1266: $5.53 per order, worse than ad_13\"},{\"source_id\":\"secondary-report_2246\",\"detail\":\"ad_12 uninstall rate 7.69%, meets the limit\"},{\"source_id\":\"outcome-report_4660\",\"detail\":\"Starbucks engagement measure: paid outbound clicks, window 2026-05-20 to 05-26\"},{\"source_id\":\"outcome-report_4661\",\"detail\":\"delivery_2218 reference measure: all interactions including reactions, window 2026-05-13 to 05-26, so not comparable\"},{\"source_id\":\"outcome-report_4662\",\"detail\":\"Dunkin' in scope_1265: 80 orders, $6.94 per order, no uninstall report (peer ad, benchmark only)\"},{\"source_id\":\"delivery_2218\",\"detail\":\"Reference extract named in the request\"},{\"source_id\":\"ad_17\",\"detail\":\"Peer creative: '$6 Meal Deal' overlay and bundle copy that inspired the idea\"},{\"source_id\":\"ad_13\",\"detail\":\"Opening frame headline 'Coffee break? We've' at 00:00\"}]",
+  "rationale": "Fund ad_13 in Seattle with the full $130: it has the lowest settled cost, $4.42 per first fulfilled order, with a 6.52% uninstall rate. ad_12 ($5.53) is rejected, and Boston is ineligible. Dunkin' delivery_2218 cannot set an engagement target. It counts all interactions over 14 days, while Starbucks counts outbound clicks over 7 days, and it has no uninstall data. Nothing is left unallocated."
+ }
+}

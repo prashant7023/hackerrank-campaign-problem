@@ -1,0 +1,417 @@
+{
+ "case_id": "case_41",
+ "seconds": 25.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "cadbury.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_41"
+   },
+   "returned_ids": [
+    "scope_140",
+    "scope_141"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_140"
+   },
+   "returned_ids": [
+    "delivery_543",
+    "delivery_544"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_141"
+   },
+   "returned_ids": [
+    "delivery_545"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_543"
+   },
+   "returned_ids": [
+    "outcome-report_1141",
+    "outcome-report_1142"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_543"
+   },
+   "returned_ids": [
+    "secondary-report_633"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_544"
+   },
+   "returned_ids": [
+    "outcome-report_1143",
+    "outcome-report_1144"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_544"
+   },
+   "returned_ids": [
+    "secondary-report_634"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_545"
+   },
+   "returned_ids": [
+    "outcome-report_1145",
+    "outcome-report_1146"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_545"
+   },
+   "returned_ids": [
+    "secondary-report_635"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "outcome-report_1053",
+    "outcome-report_1054"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "secondary-report_588"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "outcome-report_1055",
+    "outcome-report_1056"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "secondary-report_589"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": [
+    "outcome-report_4307",
+    "outcome-report_4308"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": [
+    "outcome-report_4403",
+    "outcome-report_4404"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_147"
+   },
+   "returned_ids": [
+    "ad_147"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_140",
+    "ad_id": "ad_147"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1143",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1176",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_263",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_264",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_140",
+    "ad_id": "ad_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_141",
+    "ad_id": "ad_23"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": [
+    "ab-test_41"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_543"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_544"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_545"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_41"
+   },
+   "returned_ids": [
+    "ad_21 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_147 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_147 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_147 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 3.3s [00:03] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_147",
+   "scope_id": "scope_140",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_21 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_147 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_147 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_147 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 3.3s [00:03] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+   ],
+   "raw_reply_chars": 5057
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_41",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_147\",\"scope\":{\"scope_id\":\"scope_140\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_140\"},\"spend_usd\":665.35,\"qualifying_outcomes\":77,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":7.27,\"unit\":\"percent\",\"numerator\":56,\"denominator\":770,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_147\",\"scope\":{\"scope_id\":\"scope_140\"},\"spend_usd\":665.35,\"qualifying_outcomes\":175,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.86,\"unit\":\"percent\",\"numerator\":49,\"denominator\":714,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_147\",\"element\":\"opening copy line\",\"reference\":\"Find a participating Secret Santa poster to start your gift claim.\",\"proposed_change\":\"Keep this opening line in front of the original body copy for all Greater London Facebook feed spend.\",\"reason\":\"This line was the only element varied in ab-test_41. Its arm delivered 175 confirmed claims versus 77 at the same $665.35 spend. Cost per claim fell from $8.64 to $3.80. The rejected-area rate stayed within the limit (6.86% vs 7.27%).\",\"source_id\":\"ab-test_41\"},{\"ad_variant_id\":\"ad_23\",\"element\":\"opening copy line\",\"reference\":\"What if you could send a free gift, in secret, to someone special? Look out for a poster near you\u2026\",\"proposed_change\":\"Candidate place to repeat the edit: add the same poster-finding opening line before ad_23's existing caption, but only as a test.\",\"reason\":\"ad_23 uses the same body copy and CTA but a different video (shushing-santa 10s). It also runs in West Midlands scope_141, which is not eligible today. The London lift therefore cannot be assumed to transfer, and this placement cannot be funded now.\",\"source_id\":\"delivery_545\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_41\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening line to ad copy: 'Find a participating Secret Santa poster to start your gift claim.'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Facebook feed, Greater London)\",\"delivery dates (2026-11-23)\",\"media asset (secret-santa-jeff-6s)\",\"offer\",\"original body copy\",\"CTA label 'Learn More'\",\"total arm spend\"],\"finding\":\"Both arms spent $665.35. Arm_01 (ad_21, control) had 1003 claim starts and 77 confirmed claims, a cost of $8.64 per claim; its rejected-area rate was 56/770 = 7.27%. Arm_02 (ad_147, added opening line) had 1519 starts and 175 confirmed claims, a cost of $3.80 per claim; its rate was 49/714 = 6.86%. Both arms met the <=8% limit and both results are settled. Because only the opening line varied, the improvement can be credited to that single edit, but only for Greater London Facebook feed on the jeff-6s video. This supports funding ad_147.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_23 original caption\",\"ad_23 with poster-finding opening line\"],\"varied\":[\"added opening line 'Find a participating Secret Santa poster to start your gift claim.'\"],\"held_fixed\":[\"shushing-santa 10s video\",\"body copy\",\"CTA 'Learn More'\",\"audience\",\"platform and placement\",\"delivery dates\",\"spend per arm\"],\"decision_rule\":\"Roll out the opening line on ad_23 if the treatment arm's cost per confirmed claim is below the control's $2.69 and its rejected-area rate stays <=8%. Run this only once a West Midlands or other scope is eligible.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_41\",\"detail\":\"$135 budget, objective cost_per_outcome, rejected_eligible_area_claim_rate <= 8%, as_of 2026-12-12\"},{\"source_id\":\"scope_140\",\"detail\":\"Greater London Facebook feed, eligible, cap $135\"},{\"source_id\":\"scope_141\",\"detail\":\"West Midlands Facebook feed, not eligible; ad_23 cannot be funded there\"},{\"source_id\":\"ab-test_41\",\"detail\":\"Isolates the added opening line; all other elements held fixed\"},{\"source_id\":\"outcome-report_1144\",\"detail\":\"ad_147: 175 confirmed claims on $665.35, cost $3.80 per claim\"},{\"source_id\":\"secondary-report_634\",\"detail\":\"ad_147 rejected-area rate 49/714 = 6.86%, meets the limit\"},{\"source_id\":\"outcome-report_1142\",\"detail\":\"ad_21: 77 confirmed claims on $665.35, cost $8.64 per claim\"},{\"source_id\":\"secondary-report_633\",\"detail\":\"ad_21 rejected-area rate 56/770 = 7.27%\"},{\"source_id\":\"outcome-report_1143\",\"detail\":\"ad_147: 1519 gift claims started\"},{\"source_id\":\"outcome-report_1141\",\"detail\":\"ad_21: 1003 gift claims started\"},{\"source_id\":\"outcome-report_1146\",\"detail\":\"ad_23: 210 confirmed claims, cost $2.69 per claim, in ineligible scope_141\"},{\"source_id\":\"secondary-report_635\",\"detail\":\"ad_23 rejected-area rate 42/581 = 7.23%\"},{\"source_id\":\"delivery_726\",\"detail\":\"Lindt ad_20 measures paid fulfilled orders, a different goal; not a comparable benchmark\"}]",
+  "rationale": "The full $135 goes to ad_147 in Greater London. It costs $3.80 per confirmed claim versus ad_21's $8.64, with a 6.86% rejected-area rate. ab-test_41 isolates the added opening line, so that edit can be credited, but only for this video and placement. ad_23's West Midlands scope is ineligible, so repeating the line there is a proposed test, not spend. Nothing is unallocated."
+ }
+}

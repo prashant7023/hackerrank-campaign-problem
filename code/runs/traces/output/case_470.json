@@ -1,0 +1,321 @@
+{
+ "case_id": "case_470",
+ "seconds": 16.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned_ids": [
+    "chagee.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_470"
+   },
+   "returned_ids": [
+    "scope_564",
+    "scope_565"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_564"
+   },
+   "returned_ids": [
+    "delivery_1172",
+    "delivery_1173"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_565"
+   },
+   "returned_ids": [
+    "delivery_1174"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1172"
+   },
+   "returned_ids": [
+    "outcome-report_2448",
+    "outcome-report_2449",
+    "outcome-report_2452"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1172"
+   },
+   "returned_ids": [
+    "secondary-report_1241"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1173"
+   },
+   "returned_ids": [
+    "outcome-report_2450",
+    "outcome-report_2451"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1173"
+   },
+   "returned_ids": [
+    "secondary-report_1242"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1174"
+   },
+   "returned_ids": [
+    "outcome-report_2453",
+    "outcome-report_2454"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1174"
+   },
+   "returned_ids": [
+    "secondary-report_1243"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": [
+    "outcome-report_1081",
+    "outcome-report_1082"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": [
+    "secondary-report_602"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": [
+    "outcome-report_1083",
+    "outcome-report_1084"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": [
+    "secondary-report_603"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_102"
+   },
+   "returned_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_101"
+   },
+   "returned_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_102"
+   },
+   "returned_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_105"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_105"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_564",
+    "ad_id": "ad_101"
+   },
+   "returned_ids": [
+    "ad-limit_740",
+    "ad-limit_741"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_564",
+    "ad_id": "ad_102"
+   },
+   "returned_ids": [
+    "ad-limit_742"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_565",
+    "ad_id": "ad_102"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_277",
+    "ad_id": "ad_105"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_278",
+    "ad_id": "ad_105"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 5
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1172"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1173"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1174"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_470"
+   },
+   "returned_ids": [
+    "ad_102 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_101 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_102 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_101 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-02.jpg"
+   ],
+   "raw_reply_chars": 2930
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_470",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": 135,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"net_value\",\"value\":-1053.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.88,\"unit\":\"percent\",\"numerator\":35,\"denominator\":595,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_564\"},\"spend_usd\":988.47,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"net_value\",\"value\":-1074.87,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":6.19,\"unit\":\"percent\",\"numerator\":54,\"denominator\":873,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_564\"},\"name\":\"projected_qualifying_outcomes\",\"value\":19,\"unit\":\"orders\",\"status\":\"projected\",\"detail\":\"floor($135 x 144 / $988.47) = floor(19.67) = 19\"},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_564\"},\"name\":\"projected_reservation_net_value\",\"value\":-35.25,\"unit\":\"USD\",\"status\":\"projected\",\"detail\":\"19 x ($5.85 signed contribution - $0.60 incentive) - $135 = 99.75 - 135 = -35.25\"},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"name\":\"projected_qualifying_outcomes\",\"value\":14,\"unit\":\"orders\",\"status\":\"projected\",\"detail\":\"floor($135 x 108 / $988.47) = floor(14.75) = 14\"},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_564\"},\"name\":\"projected_reservation_net_value\",\"value\":-44,\"unit\":\"USD\",\"status\":\"projected\",\"detail\":\"14 x ($7.10 signed contribution - $0.60 incentive) - $135 = 91.00 - 135 = -44.00\"}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_470\",\"detail\":\"$135 budget, objective net_value, $0.60 per-order incentive, paid_pickup_cancellation_rate <= 8%, as_of 2026-07-24\"},{\"source_id\":\"scope_564\",\"detail\":\"Los Angeles instagram_feed is eligible, with a $135 cap\"},{\"source_id\":\"scope_565\",\"detail\":\"Ho Chi Minh City scope is not eligible, so ad_102's 243 outcomes there cannot be booked\"},{\"source_id\":\"ad-limit_740\",\"detail\":\"ad_101 full $135 booking, signed contribution $5.85 per qualifying order before incentive, effective 2026-07-23\"},{\"source_id\":\"ad-limit_742\",\"detail\":\"ad_102 full $135 booking, signed contribution $7.10 per qualifying order before incentive, effective 2026-07-23\"},{\"source_id\":\"outcome-report_2451\",\"detail\":\"ad_101 in scope_564: 144 qualifying orders on $988.47 spend\"},{\"source_id\":\"secondary-report_1242\",\"detail\":\"ad_101 cancellation rate 54/873 = 6.19%, meets the <= 8% limit\"},{\"source_id\":\"outcome-report_2452\",\"detail\":\"ad_102 in scope_564: 108 qualifying orders on $988.47 spend (signed review; excludes duplicate orders, canceled pickups and swapped drinks)\"},{\"source_id\":\"secondary-report_1241\",\"detail\":\"ad_102 cancellation rate 35/595 = 5.88%, meets the <= 8% limit\"}]",
+  "rationale": "Neither reservation is booked and all $135 stays unallocated. Both ads pass the cancellation limit (ad_101 6.19%, ad_102 5.88%), but both lose money on the signed terms. ad_101 projects 19 orders and -$35.25 net value; ad_102 projects 14 orders and -$44.00. ad_101 would need at least 26 orders to break even."
+ }
+}

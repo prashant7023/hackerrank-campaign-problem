@@ -1,0 +1,293 @@
+{
+ "case_id": "case_413",
+ "seconds": 169.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": [
+    "hersheys.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_413"
+   },
+   "returned_ids": [
+    "scope_1283",
+    "scope_1284",
+    "scope_1285"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1283"
+   },
+   "returned_ids": [
+    "delivery_2244"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1284"
+   },
+   "returned_ids": [
+    "delivery_2241",
+    "delivery_2242"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1285"
+   },
+   "returned_ids": [
+    "delivery_2243"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2244"
+   },
+   "returned_ids": [
+    "outcome-report_4715",
+    "outcome-report_4716"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2244"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2241"
+   },
+   "returned_ids": [
+    "outcome-report_4708",
+    "outcome-report_4709",
+    "outcome-report_4714"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2241"
+   },
+   "returned_ids": [
+    "secondary-report_2269"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2242"
+   },
+   "returned_ids": [
+    "outcome-report_4710",
+    "outcome-report_4711"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2242"
+   },
+   "returned_ids": [
+    "secondary-report_2270"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2243"
+   },
+   "returned_ids": [
+    "outcome-report_4712",
+    "outcome-report_4713"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2243"
+   },
+   "returned_ids": [
+    "secondary-report_2271"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_127"
+   },
+   "returned_ids": [
+    "ad_127"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_127"
+   },
+   "returned_ids": [
+    "ad_127"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_128"
+   },
+   "returned_ids": [
+    "ad_128"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_128"
+   },
+   "returned_ids": [
+    "ad_128"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1283",
+    "ad_id": "ad_127"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1284",
+    "ad_id": "ad_127"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1284",
+    "ad_id": "ad_128"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1285",
+    "ad_id": "ad_128"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2244"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2241"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2242"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2243"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_413"
+   },
+   "returned_ids": [
+    "ad_127 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 10.0s [00:10] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_128 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 2.0s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 4.0s [00:04] of media/hersheys/creme-bars-6s-1071196952278470.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_127",
+   "scope_id": "scope_1284",
+   "allocation_usd": 160.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_127 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 10.0s [00:10] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_128 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 2.0s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 4.0s [00:04] of media/hersheys/creme-bars-6s-1071196952278470.mp4"
+   ],
+   "raw_reply_chars": 2561
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_413",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1284\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_1284\"},\"spend_usd\":923.49,\"qualifying_outcomes\":198,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":8.11,\"unit\":\"percent\",\"numerator\":27,\"denominator\":333,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_1284\"},\"spend_usd\":923.49,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.81,\"unit\":\"percent\",\"numerator\":35,\"denominator\":448,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_413\",\"detail\":\"$160 budget, objective cost_per_outcome, featured_bar_substitution_rate <= 10%, cutoff 2026-05-09\"},{\"source_id\":\"scope_1284\",\"detail\":\"Northeast iOS facebook_feed is eligible, with a $160 cap; it is the only eligible scope\"},{\"source_id\":\"scope_1283\",\"detail\":\"Scope of the reference extract delivery_2244; it is not eligible for funding\"},{\"source_id\":\"scope_1285\",\"detail\":\"Midwest Android scope is not eligible, so ad_128's $3.78 cost per outcome there (delivery_2243) cannot be funded\"},{\"source_id\":\"delivery_2244\",\"detail\":\"Requested reference extract (ad_127, scope_1283). It reports no retained-order outcome and no substitution rate, only funnel counts\"},{\"source_id\":\"outcome-report_4715\",\"detail\":\"225 engaged sessions; the final day is a partial export. This is a session metric, not retained orders with a featured Creme Bar\"},{\"source_id\":\"outcome-report_4716\",\"detail\":\"6,822 landing-page sessions as the denominator; the final day is incomplete\"},{\"source_id\":\"outcome-report_4709\",\"detail\":\"ad_127 in scope_1284: 198 qualifying outcomes on $923.49 spend, $4.66 per outcome, confirmed\"},{\"source_id\":\"secondary-report_2269\",\"detail\":\"ad_127 in scope_1284: substitution rate 27/333 = 8.11%, which meets the <=10% limit\"},{\"source_id\":\"outcome-report_4711\",\"detail\":\"ad_128 in scope_1284: 162 qualifying outcomes on $923.49 spend, $5.70 per outcome, confirmed\"},{\"source_id\":\"secondary-report_2270\",\"detail\":\"ad_128 in scope_1284: substitution rate 35/448 = 7.81%, which meets the limit, but its cost per outcome is higher than ad_127's\"},{\"source_id\":\"outcome-report_4713\",\"detail\":\"ad_128 in scope_1285: 288 outcomes, $3.78 per outcome. This is the stronger-looking past report, but it comes from an ineligible Midwest scope\"}]",
+  "rationale": "The reference extract delivery_2244 is not a usable benchmark. It covers an ineligible scope, has no retained-order or substitution data, and reports only partial-day engaged sessions. The full $160 goes to ad_127 in scope_1284 ($4.66 per outcome, 8.11% substitution). ad_128 meets the limit there but costs more ($5.70). Its stronger $3.78 report comes from ineligible scope_1285. Nothing is left unallocated."
+ }
+}

@@ -1,0 +1,453 @@
+{
+ "case_id": "case_632",
+ "seconds": 26.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_17"
+   },
+   "returned_ids": [
+    "renault.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_632"
+   },
+   "returned_ids": [
+    "scope_194",
+    "scope_195"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_194"
+   },
+   "returned_ids": [
+    "delivery_625",
+    "delivery_626"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_195"
+   },
+   "returned_ids": [
+    "delivery_627"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_17"
+   },
+   "returned_ids": [
+    "ad_77",
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_625"
+   },
+   "returned_ids": [
+    "outcome-report_1305",
+    "outcome-report_1306"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_625"
+   },
+   "returned_ids": [
+    "secondary-report_718"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_626"
+   },
+   "returned_ids": [
+    "outcome-report_1307",
+    "outcome-report_1308"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_626"
+   },
+   "returned_ids": [
+    "secondary-report_719"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_627"
+   },
+   "returned_ids": [
+    "outcome-report_1309",
+    "outcome-report_1310"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_627"
+   },
+   "returned_ids": [
+    "secondary-report_720"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_730"
+   },
+   "returned_ids": [
+    "outcome-report_1061",
+    "outcome-report_1062"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_730"
+   },
+   "returned_ids": [
+    "secondary-report_592"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_731"
+   },
+   "returned_ids": [
+    "outcome-report_1063",
+    "outcome-report_1064"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_731"
+   },
+   "returned_ids": [
+    "secondary-report_593"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_732"
+   },
+   "returned_ids": [
+    "outcome-report_1065",
+    "outcome-report_1066"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_732"
+   },
+   "returned_ids": [
+    "secondary-report_594"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_733"
+   },
+   "returned_ids": [
+    "outcome-report_1067",
+    "outcome-report_1068"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_733"
+   },
+   "returned_ids": [
+    "secondary-report_595"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2211"
+   },
+   "returned_ids": [
+    "outcome-report_4646",
+    "outcome-report_4647"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2211"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_75"
+   },
+   "returned_ids": [
+    "ad_75"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_168"
+   },
+   "returned_ids": [
+    "ad_168"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_76"
+   },
+   "returned_ids": [
+    "ad_76"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_77"
+   },
+   "returned_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_77"
+   },
+   "returned_ids": [
+    "ad_77"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_78"
+   },
+   "returned_ids": [
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_78"
+   },
+   "returned_ids": [
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_78"
+   },
+   "returned_ids": [
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_194",
+    "ad_id": "ad_168"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_194",
+    "ad_id": "ad_75"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_195",
+    "ad_id": "ad_76"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_267",
+    "ad_id": "ad_77"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_268",
+    "ad_id": "ad_77"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1260",
+    "ad_id": "ad_78"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_269",
+    "ad_id": "ad_78"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_270",
+    "ad_id": "ad_78"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 8
+   },
+   "returned_ids": [
+    "ab-test_632"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_625"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_626"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_627"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_730"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_731"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_732"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_733"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2211"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_632"
+   },
+   "returned_ids": [
+    "ad_75 (campaign) image media/renault/discover-kangoo-28046608111677272.jpg",
+    "ad_168 (campaign) image media/renault/discover-kangoo-28046608111677272.jpg",
+    "ad_76 (campaign) image media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_168",
+   "scope_id": "scope_194",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_75 (campaign) image media/renault/discover-kangoo-28046608111677272.jpg",
+    "ad_168 (campaign) image media/renault/discover-kangoo-28046608111677272.jpg",
+    "ad_76 (campaign) image media/renault/kangoo-electric-test-drive-958576530566999.jpg"
+   ],
+   "raw_reply_chars": 4968
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_632",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_75\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":16.67,\"unit\":\"percent\",\"numerator\":63,\"denominator\":378,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_168\",\"scope\":{\"scope_id\":\"scope_194\"},\"spend_usd\":461.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.44,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"dealer_no_show_rate\",\"value\":17.14,\"unit\":\"percent\",\"numerator\":72,\"denominator\":420,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":18,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_168\",\"element\":\"opening copy line (direct dealer booking ask)\",\"reference\":\"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\",\"proposed_change\":\"Keep this opening line in front of the original body copy in Greater London Instagram feed. Credit the gain to this line only, and only for this scope.\",\"reason\":\"ab-test_632 held media, offer, body copy, CTA, audience, placement, dates and spend fixed, and only added this line. Cost per attended eligible test drive fell from $9.61 (48 outcomes) to $4.44 (104 outcomes). Both arms met the 18% no-show limit.\",\"source_id\":\"ab-test_632\"},{\"ad_variant_id\":\"ad_168\",\"element\":\"image headline text\",\"reference\":\"Image shows 'RENAULT KANGOO VAN' on a white van, with no 'E-Tech electric' wording\",\"proposed_change\":\"Consider testing the E-Tech electric visual (Image 3 asset, headline 'RENAULT KANGOO E-TECH ELECTRIC') against the current image, with the copy held fixed.\",\"reason\":\"The success event counts the featured E-Tech trim, but the shared image does not name it. No comparison has isolated the image yet, so this is a test idea and earns no credit.\",\"source_id\":\"delivery_626\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_632\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening line to ad copy: 'Ask a participating dealer to book a Kangoo E-Tech electric test drive.'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Instagram feed, Greater London)\",\"delivery dates (2025-08-01)\",\"media asset\",\"offer\",\"original body copy\",\"CTA label (Learn More)\",\"total arm spend ($461.32)\"],\"finding\":\"Arm B (ad_168) spent $461.32 for 104 attended eligible test drives, at $4.44 each, with a no-show rate of 17.14% (72/420). Arm A (ad_75) spent $461.32 for 48, at $9.61 each, with a no-show rate of 16.67% (63/378). Both arms met the 18% limit, and nothing is pending. The opening line is the only isolated change, so the claim is valid for scope_194 only. B's no-show rate is close to the limit. This test backs funding ad_168 in scope_194.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_76 current copy (West Midlands)\",\"ad_76 with ad_168-style dealer-booking opening line\"],\"varied\":[\"opening copy line\"],\"held_fixed\":[\"image\",\"body copy\",\"CTA\",\"audience\",\"placement\",\"dates\",\"spend per arm\"],\"decision_rule\":\"Run this only once scope_195 becomes eligible. Switch to the opening-line version if its cost per attended eligible test drive beats $3.16 and its dealer no-show rate stays <= 18%. Otherwise, do not repeat the claim outside Greater London.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_632\",\"detail\":\"$155 budget, cost_per_outcome objective, dealer_no_show_rate <= 18%, as_of 2026-04-25\"},{\"source_id\":\"scope_194\",\"detail\":\"Greater London Instagram feed iOS, eligible, cap $155\"},{\"source_id\":\"scope_195\",\"detail\":\"West Midlands Instagram feed is not eligible, so ad_76 cannot be funded\"},{\"source_id\":\"ab-test_632\",\"detail\":\"Isolates the added opening line, with all other elements held fixed\"},{\"source_id\":\"outcome-report_1308\",\"detail\":\"ad_168: 104 attended eligible test drives for $461.32 ($4.44 each)\"},{\"source_id\":\"secondary-report_719\",\"detail\":\"ad_168 no-show rate 17.14% (72/420), meets limit\"},{\"source_id\":\"outcome-report_1306\",\"detail\":\"ad_75: 48 outcomes ($9.61 each)\"},{\"source_id\":\"secondary-report_718\",\"detail\":\"ad_75 no-show rate 16.67% (63/378), meets limit\"},{\"source_id\":\"outcome-report_1310\",\"detail\":\"ad_76: $3.16 per outcome in an ineligible scope. It differs in image, copy and CTA, so it is not comparable to the edit\"},{\"source_id\":\"secondary-report_720\",\"detail\":\"ad_76 no-show rate 17.19% (55/320)\"},{\"source_id\":\"delivery_730\",\"detail\":\"ad_77 is a Ford Pro UK peer ad measuring Ranger attendance, which is a different success event. It is used neither as a benchmark nor for funding\"},{\"source_id\":\"delivery_733\",\"detail\":\"ad_78 is a peer ad measuring E-Transit enquiries, which is a different goal and not comparable\"}]",
+  "rationale": "Fund ad_168 in Greater London with the full $155 cap, since it delivered $4.44 per attended test drive and a 17.14% no-show rate. ab-test_632 credits only the added dealer-booking opening line, versus $9.61 for ad_75, and only in this scope. ad_76 ($3.16) sits in ineligible West Midlands. Peer ads are not comparable. Repeating the edit elsewhere needs a new test once a scope becomes eligible."
+ }
+}

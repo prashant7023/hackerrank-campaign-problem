@@ -1,0 +1,247 @@
+{
+ "case_id": "case_579",
+ "seconds": 29.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": [
+    "postman.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_579"
+   },
+   "returned_ids": [
+    "scope_1342",
+    "scope_1343"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1342"
+   },
+   "returned_ids": [
+    "delivery_2322",
+    "delivery_2323"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1343"
+   },
+   "returned_ids": [
+    "delivery_2324"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2322"
+   },
+   "returned_ids": [
+    "outcome-report_4876",
+    "outcome-report_4877",
+    "outcome-report_5256"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2322"
+   },
+   "returned_ids": [
+    "secondary-report_2338"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2323"
+   },
+   "returned_ids": [
+    "outcome-report_4878",
+    "outcome-report_4879",
+    "outcome-report_5257"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2323"
+   },
+   "returned_ids": [
+    "secondary-report_2339"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2324"
+   },
+   "returned_ids": [
+    "outcome-report_4880",
+    "outcome-report_4881"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2324"
+   },
+   "returned_ids": [
+    "secondary-report_2340"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_211"
+   },
+   "returned_ids": [
+    "ad_211"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_210"
+   },
+   "returned_ids": [
+    "ad_210"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_26"
+   },
+   "returned_ids": [
+    "ad_26"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1342",
+    "ad_id": "ad_210"
+   },
+   "returned_ids": [
+    "ad-limit_883",
+    "ad-limit_884",
+    "ad-limit_886"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1342",
+    "ad_id": "ad_211"
+   },
+   "returned_ids": [
+    "ad-limit_881",
+    "ad-limit_882",
+    "ad-limit_885"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1343",
+    "ad_id": "ad_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_579"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2322"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2323"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2324"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_579"
+   },
+   "returned_ids": [
+    "ad_211 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_210 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_26 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_210",
+   "scope_id": "scope_1342",
+   "allocation_usd": 140.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_211 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_210 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_26 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ],
+   "raw_reply_chars": 6583
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_579",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1342\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_211\",\"scope\":{\"scope_id\":\"scope_1342\"},\"spend_usd\":558.46,\"qualifying_outcomes\":68,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"numerator\":20,\"denominator\":360,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_210\",\"scope\":{\"scope_id\":\"scope_1342\"},\"spend_usd\":558.46,\"qualifying_outcomes\":92,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.88,\"unit\":\"percent\",\"numerator\":17,\"denominator\":289,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_211\",\"element\":\"Guide cover edition label\",\"reference\":\"Image 1 cover title: 'API Platform Engineering: From API Sprawl to Governed by Default' (general edition, no Financial Services label)\",\"proposed_change\":\"Do not serve ad_211 in this placement. If it is reused, swap in the cleared financial-services cover and PDF.\",\"reason\":\"The governing signed handoff clears only the financial-services PDF and its matching cover, with the edition name visible in the delivered artwork. ad_211's served cover is the general edition, so it breaks that condition. The earlier general-edition spec (ad-limit_881) was superseded.\",\"source_id\":\"ad-limit_885\"},{\"ad_variant_id\":\"ad_210\",\"element\":\"Guide cover edition label\",\"reference\":\"Image 2 cover title: 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'\",\"proposed_change\":\"Keep this cover as served. It is the rollout-ready creative.\",\"reason\":\"The visible edition name matches the only sponsor-cleared PDF in the signed handoff.\",\"source_id\":\"ad-limit_886\"},{\"ad_variant_id\":\"ad_210\",\"element\":\"Ad copy line\",\"reference\":\"copy line: 'Download the assigned Postman guide to managing API sprawl.'\",\"proposed_change\":\"In the proposed test only, try a line that names the financial-services edition. Keep the cover, CTA 'Download', destination and audience unchanged.\",\"reason\":\"The copy does not name the edition that the cover and destination deliver. Naming it could improve message match for the audience, but this is untested.\",\"source_id\":\"ab-test_579\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_579\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"advertised PDF edition and cover (general edition in ad_211 vs 'for Financial Services' edition in ad_210)\",\"destination chosen for the edition in the delivered asset\",\"minor line-wrap of the subhead 'Platform engineering tips for a growing API footprint.'\"],\"held_fixed\":[\"eligible randomized audience in scope_1342\",\"placement linkedin_feed\",\"delivery dates\",\"qualifying cohort\",\"headline 'A faster way to tame API sprawl.'\",\"CTA 'Read the guide' in the image / 'Download' button\",\"ad copy 'Download the assigned Postman guide to managing API sprawl.'\"],\"finding\":\"arm_01 (ad_211, general edition) spent $558.46 for 68 confirmed downloads, $8.21 per outcome, with a failed delivery rate of 5.56% (20/360). arm_02 (ad_210, financial-services edition) spent $558.46 for 92 confirmed downloads, $6.07 per outcome, with a failed delivery rate of 5.88% (17/289). Both arms meet the 8% limit and nothing is pending. The test was planned as a presentation test, but it actually changed the guide edition and the destination together. Neither the cover alone nor the destination alone can be credited. ad_210 wins on cost per outcome and is the only arm the signed handoff allows. The plan stays as ad_210 at $140.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy: 'Download the assigned Postman guide to managing API sprawl.'\",\"Audience-message copy naming the edition, e.g. 'Download Postman's Platform Engineering for Financial Services guide to taming API sprawl.'\"],\"varied\":[\"ad copy message line only\"],\"held_fixed\":[\"ad_210 financial-services cover image and visible edition name\",\"audience: US engineering managers planning an API governance review (scope_1342)\",\"placement linkedin_feed, mobile iOS, en-US\",\"offer: financial-services PDF\",\"destination for that edition\",\"CTA 'Download'\",\"randomized assignment, 48h qualifying window, first-download dedup\"],\"decision_rule\":\"Switch to the edition-named copy only if its cost per unique confirmed intended guide download is lower than the current copy's and its failed_guide_delivery_rate stays at or below 8%, with both results settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_579\",\"detail\":\"$140 budget, objective cost_per_outcome, failed_guide_delivery_rate <= 8%, as_of 2026-02-20\"},{\"source_id\":\"scope_1342\",\"detail\":\"US linkedin_feed is eligible, cap $140\"},{\"source_id\":\"scope_1343\",\"detail\":\"Canada is not eligible, so ad_26 cannot be funded despite its $3.73 cost per outcome\"},{\"source_id\":\"ad-limit_886\",\"detail\":\"Governing signed handoff for ad_210: only the financial-services PDF and matching cover are cleared, edition name visible; cap $140\"},{\"source_id\":\"ad-limit_885\",\"detail\":\"Governing signed handoff for ad_211: same condition; ad_211's general-edition cover fails it\"},{\"source_id\":\"ad-limit_881\",\"detail\":\"Superseded preliminary general-edition spec; not governing\"},{\"source_id\":\"ad-limit_883\",\"detail\":\"Superseded preliminary general-edition spec for ad_210; not governing\"},{\"source_id\":\"outcome-report_5257\",\"detail\":\"ad_210: 92 confirmed downloads on $558.46, $6.07 per outcome\"},{\"source_id\":\"secondary-report_2339\",\"detail\":\"ad_210 failed delivery rate 17/289 = 5.88%, meets the limit\"},{\"source_id\":\"outcome-report_5256\",\"detail\":\"ad_211: 68 confirmed downloads on $558.46, $8.21 per outcome\"},{\"source_id\":\"secondary-report_2338\",\"detail\":\"ad_211 failed delivery rate 20/360 = 5.56%, meets the limit\"},{\"source_id\":\"ab-test_579\",\"detail\":\"Randomized pilot; edition and destination changed together, so the presentation change is not isolated\"},{\"source_id\":\"delivery_2323\",\"detail\":\"ad_210 delivery in scope_1342\"},{\"source_id\":\"delivery_2322\",\"detail\":\"ad_211 delivery in scope_1342\"}]",
+  "rationale": "Fund ad_210 at $140 in the US scope. Its cost is $6.07 per confirmed download, with a 5.88% failure rate (limit 8%), and its cover names the financial-services edition the signed handoff requires. ad_211 is rejected because its general-edition cover breaks ad-limit_885, and it also costs more ($8.21). Canada is ineligible. Nothing is left unallocated, and the copy test is for later."
+ }
+}

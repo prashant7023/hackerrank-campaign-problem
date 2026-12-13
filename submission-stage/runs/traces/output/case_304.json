@@ -1,0 +1,243 @@
+{
+ "case_id": "case_304",
+ "seconds": 22.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": [
+    "bose.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_304"
+   },
+   "returned_ids": [
+    "scope_1227",
+    "scope_1228"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1227"
+   },
+   "returned_ids": [
+    "delivery_2163",
+    "delivery_2164"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1228"
+   },
+   "returned_ids": [
+    "delivery_2165"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2163"
+   },
+   "returned_ids": [
+    "outcome-report_4543",
+    "outcome-report_4544"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2163"
+   },
+   "returned_ids": [
+    "secondary-report_2203"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2164"
+   },
+   "returned_ids": [
+    "outcome-report_4545",
+    "outcome-report_4546"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2164"
+   },
+   "returned_ids": [
+    "secondary-report_2204"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2165"
+   },
+   "returned_ids": [
+    "outcome-report_4547",
+    "outcome-report_4548"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2165"
+   },
+   "returned_ids": [
+    "secondary-report_2205"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_126"
+   },
+   "returned_ids": [
+    "ad_126"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1227",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1227",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1228",
+    "ad_id": "ad_126"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2163"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2164"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2165"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_304"
+   },
+   "returned_ids": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_1227",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ],
+   "raw_reply_chars": 4412
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_304",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1227\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1227\"},\"spend_usd\":395.22,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"net_value\",\"value\":3132.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5,\"unit\":\"percent\",\"numerator\":18,\"denominator\":360,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1227\"},\"spend_usd\":395.22,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"net_value\",\"value\":3132.78,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.84,\"unit\":\"percent\",\"numerator\":15,\"denominator\":310,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_124\",\"element\":\"Opening collection end-card\",\"reference\":\"00:00-00:01\",\"proposed_change\":\"Keep the QuietComfort Coastal headphones as the dominant product, with the 'COASTAL LIMITED-EDITION COLLECTION' title and Bose logo visible in the opening frame.\",\"reason\":\"Placement approval depends on the shipped creative showing QuietComfort Coastal Collection headphones. This frame also shows earbuds, so the headphones should stay the clear hero.\",\"source_id\":\"outcome-report_4546\"},{\"ad_variant_id\":\"ad_124\",\"element\":\"Headphone product shots\",\"reference\":\"00:04-00:05 and 00:08-00:09\",\"proposed_change\":\"Do not cut the worn-headphones shot (00:04) or the QuietComfort headphones-on-denim close-up (00:08). They are the clearest proof of the QuietComfort Coastal product.\",\"reason\":\"These shots satisfy the headphones creative condition and match the copy line 'QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection.'\",\"source_id\":\"secondary-report_2204\"},{\"ad_variant_id\":\"ad_124\",\"element\":\"Ad copy\",\"reference\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"proposed_change\":\"Remove the duplicated 'Limited-edition Coastal Collection' line. Keep the 'QuietComfort Headphones (2nd Gen)' product name first.\",\"reason\":\"The repeated line adds no information. The product name is what placement review checks.\",\"source_id\":\"outcome-report_4546\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_124 as is (collection message first)\",\"ad_124 with live QuietComfort Coastal SKU availability shown before the collection message\"],\"varied\":[\"order of on-screen/copy message: SKU availability before collection message\"],\"held_fixed\":[\"QuietComfort Coastal headphones video\",\"CTA 'Check availability'\",\"scope_1227 New York facebook_feed mobile iOS en-US 55+\",\"7-day return window\",\"outcome definition: paid, fulfilled, retained Coastal order\"],\"decision_rule\":\"Switch to the availability-first version only if, once settled, its net value per ad dollar beats ad_124's 7.9267 and its coastal_collection_return_rate stays <= 8%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_304\",\"detail\":\"$155 budget, objective net_value, $42 per retained Coastal order, coastal_collection_return_rate <= 8%, as_of 2026-06-19\"},{\"source_id\":\"scope_1227\",\"detail\":\"New York facebook_feed eligible, cap $155\"},{\"source_id\":\"scope_1228\",\"detail\":\"Massachusetts not eligible, so ad_126 (net value $4613.28) cannot be funded\"},{\"source_id\":\"outcome-report_4546\",\"detail\":\"ad_124: 84 retained orders on $395.22 spend, net value $3132.78 (7.9267 per dollar)\"},{\"source_id\":\"secondary-report_2204\",\"detail\":\"ad_124 return rate 15/310 = 4.84%, meets the 8% limit\"},{\"source_id\":\"outcome-report_4544\",\"detail\":\"ad_123: 84 orders, net value $3132.78, but its creative is Sport Open Earbuds and fails the headphones condition\"},{\"source_id\":\"secondary-report_2203\",\"detail\":\"ad_123 return rate 18/360 = 5.0%\"}]",
+  "rationale": "Fund ad_124 at $155 in New York (scope_1227). It is the only eligible QuietComfort Coastal headphones creative: net value $3132.78 (7.93 per dollar), return rate 4.84% against an 8% limit. ad_123 is rejected because it shows Sport Open Earbuds; ad_126 is rejected because its scope is ineligible. No test isolates availability-first messaging, so that is proposed for later. Nothing is left unallocated."
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "case_id": "case_339",
+ "seconds": 13.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned_ids": [
+    "barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_339"
+   },
+   "returned_ids": [
+    "scope_498",
+    "scope_499"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_498"
+   },
+   "returned_ids": [
+    "delivery_1072",
+    "delivery_1073"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_499"
+   },
+   "returned_ids": [
+    "delivery_1074"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1072"
+   },
+   "returned_ids": [
+    "outcome-report_2222",
+    "outcome-report_2223",
+    "outcome-report_2226"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1072"
+   },
+   "returned_ids": [
+    "secondary-report_1141"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1073"
+   },
+   "returned_ids": [
+    "outcome-report_2224",
+    "outcome-report_2225"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1073"
+   },
+   "returned_ids": [
+    "secondary-report_1142"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1074"
+   },
+   "returned_ids": [
+    "outcome-report_2227",
+    "outcome-report_2228"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1074"
+   },
+   "returned_ids": [
+    "secondary-report_1143"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_50"
+   },
+   "returned_ids": [
+    "ad_50"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_51"
+   },
+   "returned_ids": [
+    "ad_51"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_50"
+   },
+   "returned_ids": [
+    "ad_50"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_498",
+    "ad_id": "ad_50"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_499",
+    "ad_id": "ad_50"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_498",
+    "ad_id": "ad_51"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1072"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1073"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1074"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_339"
+   },
+   "returned_ids": [
+    "ad_50 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 5.0s [00:05] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_51 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 20.0s [00:20] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope_id": "scope_498",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_50 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 5.0s [00:05] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_51 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 20.0s [00:20] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+   ],
+   "raw_reply_chars": 2018
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_339",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_498\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_498\"},\"spend_usd\":1368.15,\"qualifying_outcomes\":390,\"primary\":{\"name\":\"net_value\",\"value\":8771.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.34,\"unit\":\"percent\",\"numerator\":91,\"denominator\":1703,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_498\"},\"spend_usd\":1368.15,\"qualifying_outcomes\":300,\"primary\":{\"name\":\"net_value\",\"value\":6431.85,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.33,\"unit\":\"percent\",\"numerator\":60,\"denominator\":1125,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_339\",\"detail\":\"$125 budget, objective net_value at $26 per retained eligible playset order, late_gift_delivery_rate <= 8%, cutoff 2026-12-18\"},{\"source_id\":\"scope_498\",\"detail\":\"US Northeast instagram_feed is eligible, with a $125 cap\"},{\"source_id\":\"scope_499\",\"detail\":\"Toronto instagram_feed is not eligible, so it cannot be funded despite 465 retained orders\"},{\"source_id\":\"outcome-report_2222\",\"detail\":\"ad_50 Northeast: 1,703 playset orders placed (funnel stage, not the success event)\"},{\"source_id\":\"outcome-report_2223\",\"detail\":\"ad_50 Northeast: 390 retained eligible playset orders on $1,368.15 spend; net value $8,771.85 ($6.41 per dollar)\"},{\"source_id\":\"secondary-report_1141\",\"detail\":\"ad_50 Northeast late gift delivery is 91/1,703 = 5.34%, which meets the 8% limit\"},{\"source_id\":\"outcome-report_2224\",\"detail\":\"ad_51 Northeast: 1,125 playset orders placed\"},{\"source_id\":\"outcome-report_2225\",\"detail\":\"ad_51 Northeast: 300 retained orders on $1,368.15 spend; net value $6,431.85 ($4.70 per dollar)\"},{\"source_id\":\"secondary-report_1142\",\"detail\":\"ad_51 Northeast late gift delivery is 60/1,125 = 5.33%, which meets the limit\"},{\"source_id\":\"delivery_1072\",\"detail\":\"outcome-report_2226 for ad_50 is not yet published as of 2026-12-18, so it cannot change today's decision\"}]",
+  "rationale": "Placed orders count every checkout, but only paid, fulfilled orders kept past the return window count. That is 390 of 1,703 for ad_50 and 300 of 1,125 for ad_51. Fund ad_50 in Northeast with the full $125: $6.41 net value per dollar versus $4.70 for ad_51, and 5.34% late delivery is under the 8% limit. Toronto is ineligible. Nothing is unallocated."
+ }
+}

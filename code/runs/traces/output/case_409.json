@@ -1,0 +1,247 @@
+{
+ "case_id": "case_409",
+ "seconds": 177.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_409"
+   },
+   "returned_ids": [
+    "scope_1281",
+    "scope_1282"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1281"
+   },
+   "returned_ids": [
+    "delivery_2238",
+    "delivery_2239"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1282"
+   },
+   "returned_ids": [
+    "delivery_2240"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2238"
+   },
+   "returned_ids": [
+    "outcome-report_4702",
+    "outcome-report_4703",
+    "outcome-report_5260"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2238"
+   },
+   "returned_ids": [
+    "secondary-report_2266"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2239"
+   },
+   "returned_ids": [
+    "outcome-report_4704",
+    "outcome-report_4705",
+    "outcome-report_5261"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2239"
+   },
+   "returned_ids": [
+    "secondary-report_2267"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2240"
+   },
+   "returned_ids": [
+    "outcome-report_4706",
+    "outcome-report_4707"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2240"
+   },
+   "returned_ids": [
+    "secondary-report_2268"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_213"
+   },
+   "returned_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_212"
+   },
+   "returned_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_02"
+   },
+   "returned_ids": [
+    "ad_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1282",
+    "ad_id": "ad_02"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1281",
+    "ad_id": "ad_212"
+   },
+   "returned_ids": [
+    "ad-limit_895",
+    "ad-limit_896",
+    "ad-limit_898"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1281",
+    "ad_id": "ad_213"
+   },
+   "returned_ids": [
+    "ad-limit_893",
+    "ad-limit_894",
+    "ad-limit_897"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_409"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2238"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2239"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2240"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_409"
+   },
+   "returned_ids": [
+    "ad_213 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_212 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_02 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_213",
+   "scope_id": "scope_1281",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_213 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_212 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_02 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg"
+   ],
+   "raw_reply_chars": 5494
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_409",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1281\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"numerator\":42,\"denominator\":476,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1281\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"numerator\":35,\"denominator\":357,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"image (headline-only family-context asset)\",\"reference\":\"Image detail: 'Anchoring furniture keeps homes safer' headline, woman with drill, child with blocks, upright dresser, no tilt\",\"proposed_change\":\"Do not serve in this New York slot.\",\"reason\":\"The governing handoff excludes the headline-only comparison asset from this placement, even though it had the lower cost per outcome ($14.07).\",\"source_id\":\"ad-limit_897\"},{\"ad_variant_id\":\"ad_212\",\"element\":\"image (tilted dresser demonstration)\",\"reference\":\"Image detail: dresser tipping forward with all drawers open and contents spilling, presenter pointing\",\"proposed_change\":\"Serve as delivered. As the next edit, test adding the written anchoring safety headline ('Anchoring furniture keeps homes safer') over the tilt visual, keeping the tilted dresser and open drawers visible.\",\"reason\":\"The tilt visual is the only creative cleared for the slot. The headline is the element the arm_01 creative carried, and adding it keeps the demonstration image inside the clearance.\",\"source_id\":\"ad-limit_898\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_409\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"image: headline-only family-context asset (ad_213) vs tilted-dresser demonstration with open drawers (ad_212)\"],\"held_fixed\":[\"ad copy 'Check your dresser model before you request IKEA\u2019s free wall-anchoring kit.'\",\"CTA Learn More\",\"randomized eligible audience\",\"placement scope_1281\",\"delivery dates\",\"offer\",\"destination\"],\"finding\":\"arm_01 (ad_213): $689.43 spend, 49 confirmed eligible kit requests, $14.07 per outcome, 8.82% rejection (42/476), meets the 12% limit. arm_02 (ad_212): $689.43 spend, 36 requests, $19.15 per outcome, 9.8% rejection (35/357), meets the limit. Nothing is pending. The test isolates the image and favors the headline-only asset, but that asset is outside the slot under ad-limit_897, so the plan funds ad_212.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_212 tilt visual as delivered\",\"ad_212 tilt visual plus written anchoring safety headline overlay\"],\"varied\":[\"headline text overlay on the image\"],\"held_fixed\":[\"tilted dresser with open drawers visual\",\"copy/caption 'Check your dresser model before you request IKEA\u2019s free wall-anchoring kit.'\",\"CTA Learn More\",\"audience\",\"placement scope_1281\",\"offer\",\"destination\"],\"decision_rule\":\"Switch to the headline-overlay version if its cost per confirmed eligible kit request is lower and its kit_eligibility_rejection_rate stays at or below 12%, both settled in the fulfillment log.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_409\",\"detail\":\"$120 budget, cost_per_outcome objective, rejection rate <= 12%, as_of 2026-01-29\"},{\"source_id\":\"scope_1281\",\"detail\":\"New York City Google Display is eligible, cap $120\"},{\"source_id\":\"scope_1282\",\"detail\":\"Chicago is not eligible, so ad_02 cannot be funded\"},{\"source_id\":\"ad-limit_897\",\"detail\":\"Governing for ad_213: headline-only asset is outside this slot; check the media as served\"},{\"source_id\":\"ad-limit_898\",\"detail\":\"Governing for ad_212: demonstration inventory is allowed if the image shows the tilted dresser and open drawers; $120 cap\"},{\"source_id\":\"ad-limit_893\",\"detail\":\"Preliminary spec, superseded by the signed handoff\"},{\"source_id\":\"ad-limit_895\",\"detail\":\"Preliminary spec, superseded by the signed handoff\"},{\"source_id\":\"outcome-report_5261\",\"detail\":\"ad_212: 36 confirmed eligible kit requests on $689.43 spend\"},{\"source_id\":\"secondary-report_2267\",\"detail\":\"ad_212 rejection rate 9.8% (35/357)\"},{\"source_id\":\"outcome-report_5260\",\"detail\":\"ad_213: 49 confirmed requests, $14.07 per outcome\"},{\"source_id\":\"secondary-report_2266\",\"detail\":\"ad_213 rejection rate 8.82% (42/476)\"},{\"source_id\":\"ab-test_409\",\"detail\":\"Randomized pilot comparing the two images with copy and CTA identical\"}]",
+  "rationale": "Fund ad_212 with $120 in New York: its tilted-dresser, open-drawer image meets the governing handoff, at $19.15 per outcome and 9.8% rejection. ad_213 is cheaper ($14.07) but serves the headline-only asset, which ad-limit_897 excludes from this slot. Chicago is ineligible. Nothing is left unallocated. Next, test a headline overlay on the tilt visual."
+ }
+}

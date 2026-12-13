@@ -1,0 +1,416 @@
+{
+ "case_id": "case_520",
+ "seconds": 16.8,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "starbucks.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_520"
+   },
+   "returned_ids": [
+    "scope_596",
+    "scope_597"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_596"
+   },
+   "returned_ids": [
+    "delivery_1221",
+    "delivery_1222"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_597"
+   },
+   "returned_ids": [
+    "delivery_1223"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1221"
+   },
+   "returned_ids": [
+    "outcome-report_2554",
+    "outcome-report_2555",
+    "outcome-report_2558"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1221"
+   },
+   "returned_ids": [
+    "secondary-report_1290"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1222"
+   },
+   "returned_ids": [
+    "outcome-report_2556",
+    "outcome-report_2557"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1222"
+   },
+   "returned_ids": [
+    "secondary-report_1291"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1223"
+   },
+   "returned_ids": [
+    "outcome-report_2559",
+    "outcome-report_2560"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1223"
+   },
+   "returned_ids": [
+    "secondary-report_1292"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "outcome-report_1049",
+    "outcome-report_1050"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "secondary-report_586"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "outcome-report_1051",
+    "outcome-report_1052"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": [
+    "outcome-report_4661",
+    "outcome-report_4662"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": [
+    "outcome-report_4930",
+    "outcome-report_4931"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_596",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad-limit_722",
+    "ad-limit_723"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_596",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad-limit_724"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_597",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1265",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1360",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_261",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_262",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1221"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1222"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1223"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_520"
+   },
+   "returned_ids": [
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 6.7s [00:06] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_12",
+   "scope_id": "scope_596",
+   "allocation_usd": 60.0
+  },
+  {
+   "ad_variant_id": "ad_13",
+   "scope_id": "scope_596",
+   "allocation_usd": 70.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 6.7s [00:06] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ],
+   "raw_reply_chars": 2929
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_520",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_596\"},\"allocation_usd\":123}]",
+  "unallocated_budget_usd": 7,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":811.3,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":91,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.89,\"unit\":\"percent\",\"numerator\":63,\"denominator\":798,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":811.3,\"qualifying_outcomes\":119,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":119,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.14,\"unit\":\"percent\",\"numerator\":35,\"denominator\":490,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"name\":\"projected_qualifying_outcomes\",\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":123,\"value\":13,\"unit\":\"count\",\"status\":\"projected\",\"basis\":\"123 / 811.30 x 91 (delivery_1221) = 13.80, rounded down\",\"source_ids\":[\"ad-limit_724\",\"outcome-report_2558\"]},{\"name\":\"projected_qualifying_outcomes\",\"ad_variant_id\":\"ad_12\",\"scope\":{\"scope_id\":\"scope_596\"},\"spend_usd\":60,\"value\":8,\"unit\":\"count\",\"status\":\"projected\",\"basis\":\"60 / 811.30 x 119 (delivery_1222) = 8.80, rounded down\",\"source_ids\":[\"ad-limit_722\",\"outcome-report_2557\"]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_520\",\"detail\":\"$130 budget, objective max_confirmed_outcomes, seven_day_uninstall_rate <= 10%, cutoff 2026-06-04\"},{\"source_id\":\"scope_596\",\"detail\":\"Seattle facebook_feed is eligible and has no scope cap\"},{\"source_id\":\"scope_597\",\"detail\":\"Vancouver is not eligible, so ad_13's 196 outcomes there cannot be funded\"},{\"source_id\":\"ad-limit_724\",\"detail\":\"Signed indivisible $123 block for ad_13 in effect 2026-06-03; no partial placement\"},{\"source_id\":\"ad-limit_722\",\"detail\":\"Signed indivisible $60 block for ad_12 governs; it supersedes provisional quote ad-limit_723 ($66)\"},{\"source_id\":\"ad-limit_723\",\"detail\":\"Superseded provisional $66 quote, not used\"},{\"source_id\":\"outcome-report_2558\",\"detail\":\"ad_13 Seattle: 91 qualifying outcomes on $811.30 spend (signed review)\"},{\"source_id\":\"secondary-report_1290\",\"detail\":\"ad_13 Seattle seven-day uninstall rate 63/798 = 7.89%, meets the <= 10% limit\"},{\"source_id\":\"outcome-report_2557\",\"detail\":\"ad_12 Seattle: 119 qualifying outcomes on $811.30 spend\"},{\"source_id\":\"secondary-report_1291\",\"detail\":\"ad_12 Seattle seven-day uninstall rate 35/490 = 7.14%, meets the <= 10% limit\"}]",
+  "rationale": "Book ad_13's complete $123 Seattle block (ad-limit_724), projecting 13 first fulfilled orders, with a settled 7.89% uninstall rate (limit 10%). ad_12's $60 block projects only 8 orders despite its 7.14% uninstall rate. Only one block is allowed, so the default split was rejected. Vancouver and the peer ads are ineligible. $7 stays unallocated."
+ }
+}

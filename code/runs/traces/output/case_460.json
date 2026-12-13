@@ -1,0 +1,378 @@
+{
+ "case_id": "case_460",
+ "seconds": 14.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": [
+    "bose.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_460"
+   },
+   "returned_ids": [
+    "scope_935",
+    "scope_936",
+    "scope_937"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_935"
+   },
+   "returned_ids": [
+    "delivery_1745",
+    "delivery_1746"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_936"
+   },
+   "returned_ids": [
+    "delivery_1747",
+    "delivery_1748"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_937"
+   },
+   "returned_ids": [
+    "delivery_1749",
+    "delivery_1750"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1745"
+   },
+   "returned_ids": [
+    "outcome-report_3667",
+    "outcome-report_3668"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1745"
+   },
+   "returned_ids": [
+    "secondary-report_1814"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1746"
+   },
+   "returned_ids": [
+    "outcome-report_3669",
+    "outcome-report_3670"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1746"
+   },
+   "returned_ids": [
+    "secondary-report_1815"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1747"
+   },
+   "returned_ids": [
+    "outcome-report_3671",
+    "outcome-report_3672"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1747"
+   },
+   "returned_ids": [
+    "secondary-report_1816"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1748"
+   },
+   "returned_ids": [
+    "outcome-report_3673",
+    "outcome-report_3674"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1748"
+   },
+   "returned_ids": [
+    "secondary-report_1817"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1749"
+   },
+   "returned_ids": [
+    "outcome-report_3675",
+    "outcome-report_3676"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1749"
+   },
+   "returned_ids": [
+    "secondary-report_1818"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1750"
+   },
+   "returned_ids": [
+    "outcome-report_3677",
+    "outcome-report_3678"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1750"
+   },
+   "returned_ids": [
+    "secondary-report_1819"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_935",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_936",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_937",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_935",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_936",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_937",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 6
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1745"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1746"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1747"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1748"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1749"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1750"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_460"
+   },
+   "returned_ids": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_935",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ],
+   "raw_reply_chars": 2658
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_460",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_935\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":286,\"primary\":{\"name\":\"net_value\",\"value\":10758.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.77,\"unit\":\"percent\",\"numerator\":63,\"denominator\":1092,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_935\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"net_value\",\"value\":6390.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.41,\"unit\":\"percent\",\"numerator\":36,\"denominator\":816,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_936\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":169,\"primary\":{\"name\":\"net_value\",\"value\":5844.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.76,\"unit\":\"percent\",\"numerator\":48,\"denominator\":834,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_936\"},\"spend_usd\":1253.98,\"qualifying_outcomes\":338,\"primary\":{\"name\":\"net_value\",\"value\":12942.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5,\"unit\":\"percent\",\"numerator\":24,\"denominator\":480,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_124\",\"element\":\"ad copy\",\"reference\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"proposed_change\":\"Remove the repeated 'Limited-edition Coastal Collection' line. Use the freed space for a single scarcity or availability line that matches the 'Check availability' CTA.\",\"reason\":\"The duplicated line looks like a copy error. Fixing it costs nothing. No test in the pack isolates copy, so no performance credit is claimed for it.\",\"source_id\":\"ad_124\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_460\",\"detail\":\"$155 budget, objective net_value at $42 per retained eligible Coastal order, coastal_collection_return_rate <= 8%, as_of 2026-06-20\"},{\"source_id\":\"scope_935\",\"detail\":\"New York Facebook feed, mobile iOS: eligible, cap $155, the only scope with fundable room\"},{\"source_id\":\"scope_936\",\"detail\":\"New York Facebook feed, desktop web: eligible but cap $0, so it cannot be funded\"},{\"source_id\":\"scope_937\",\"detail\":\"Massachusetts Android: not eligible\"},{\"source_id\":\"outcome-report_3668\",\"detail\":\"ad_123 in scope_935: 286 retained orders on $1,253.98, net value $10,758.02 (8.58 per $)\"},{\"source_id\":\"secondary-report_1814\",\"detail\":\"ad_123 in scope_935: return rate 63/1092 = 5.77%, within the 8% limit\"},{\"source_id\":\"outcome-report_3670\",\"detail\":\"ad_124 in scope_935: 182 retained orders, net value $6,390.02 (5.10 per $)\"},{\"source_id\":\"secondary-report_1815\",\"detail\":\"ad_124 in scope_935: return rate 36/816 = 4.41%, within the 8% limit\"},{\"source_id\":\"outcome-report_3674\",\"detail\":\"ad_124 in scope_936 (desktop): 338 orders, 10.32 per $, the best of any pair but capped at $0\"},{\"source_id\":\"secondary-report_1817\",\"detail\":\"ad_124 in scope_936: return rate 24/480 = 5.0%\"},{\"source_id\":\"outcome-report_3672\",\"detail\":\"ad_123 in scope_936 (desktop): 169 orders, 4.66 per $\"}]",
+  "rationale": "Fund ad_123 (Sport Open Earbuds image) at $155 in New York mobile iOS. It returns $8.58 net value per dollar against $5.10 for ad_124, with a 5.77% return rate. The device breakdown matters because the ad ranking flips on desktop, where ad_124 returns $10.32 per dollar. That scope is capped at $0 and Massachusetts is ineligible, so nothing changes until the desktop cap opens."
+ }
+}

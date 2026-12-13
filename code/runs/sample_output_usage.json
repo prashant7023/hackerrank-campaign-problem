@@ -1,0 +1,21 @@
+{
+ "requests": 37,
+ "written": 37,
+ "failures": {},
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "backend": "claude_cli",
+ "usage": {
+  "claude-opus-5-5": {
+   "calls": 37,
+   "cache_hits": 0,
+   "input_tokens": 74,
+   "output_tokens": 80509,
+   "cache_write_tokens": 663838,
+   "cache_read_tokens": 84354
+  }
+ },
+ "est_cost_usd": {
+  "claude-opus-5-5": 4.9465
+ }
+}

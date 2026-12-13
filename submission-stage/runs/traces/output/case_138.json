@@ -1,0 +1,420 @@
+{
+ "case_id": "case_138",
+ "seconds": 18.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "cadbury.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_138"
+   },
+   "returned_ids": [
+    "scope_295",
+    "scope_296"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_295"
+   },
+   "returned_ids": [
+    "delivery_762",
+    "delivery_764"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_296"
+   },
+   "returned_ids": [
+    "delivery_763"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_762"
+   },
+   "returned_ids": [
+    "outcome-report_1524",
+    "outcome-report_1523"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_762"
+   },
+   "returned_ids": [
+    "secondary-report_831"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_764"
+   },
+   "returned_ids": [
+    "outcome-report_1528",
+    "outcome-report_1527"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_764"
+   },
+   "returned_ids": [
+    "secondary-report_833"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_763"
+   },
+   "returned_ids": [
+    "outcome-report_1526",
+    "outcome-report_1525"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_763"
+   },
+   "returned_ids": [
+    "secondary-report_832"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "outcome-report_1053",
+    "outcome-report_1054"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "secondary-report_588"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "outcome-report_1055",
+    "outcome-report_1056"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "secondary-report_589"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": [
+    "outcome-report_4307",
+    "outcome-report_4308"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": [
+    "outcome-report_4403",
+    "outcome-report_4404"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1143",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1176",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_263",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_264",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_295",
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad-limit_21",
+    "ad-limit_22",
+    "ad-limit_23"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_295",
+    "ad_id": "ad_23"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_296",
+    "ad_id": "ad_23"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_762"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_764"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_763"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_138"
+   },
+   "returned_ids": [
+    "ad_21 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 3.3s [00:03] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 6.7s [00:06] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_21",
+   "scope_id": "scope_295",
+   "allocation_usd": 58.0
+  },
+  {
+   "ad_variant_id": "ad_23",
+   "scope_id": "scope_296",
+   "allocation_usd": 77.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_21 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 3.3s [00:03] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 6.7s [00:06] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+   ],
+   "raw_reply_chars": 3462
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_138",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"allocation_usd\":58},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"allocation_usd\":77}]",
+  "unallocated_budget_usd": 46,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.88,\"unit\":\"percent\",\"numerator\":3,\"denominator\":51,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_296\"},\"spend_usd\":112,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.22,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":6.25,\"unit\":\"percent\",\"numerator\":3,\"denominator\":48,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_295\"},\"spend_usd\":112,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.61,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":10.17,\"unit\":\"percent\",\"numerator\":6,\"denominator\":59,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"earlier poster-finding prompt overlay\",\"reference\":\"00:02-00:04\",\"proposed_change\":\"Test an overlay that tells viewers to find a participating poster. It would sit beside the 'Send a free gift secretly' card held at 00:02-00:04. Today that prompt appears only in the ad copy line 'Look out for a poster near you\u2026'.\",\"reason\":\"No frame of the booth cut tells viewers how to take part. The request asks to try an earlier poster prompt. This is untested, so it is a test idea only and earns no credit yet.\",\"source_id\":\"ad-limit_22\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_21 booth cut (current)\",\"ad_21 booth cut + early poster prompt overlay\"],\"varied\":[\"poster-finding prompt overlay shown early in the video\"],\"held_fixed\":[\"scope_295 Greater London facebook_feed iOS en-GB 18+\",\"ad copy\",\"Learn More CTA\",\"booth footage\",\"$23 media per arm\",\"19 unique eligible people per arm\"],\"decision_rule\":\"Switch London to the overlay cut if its cost per confirmed eligible gift claim is lower than the booth cut's and its rejected_eligible_area_claim_rate is <= 8%.\",\"estimated_cost_usd\":46,\"available_for_test_usd\":46,\"fits_budget\":true,\"fits_deadline\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_138\",\"detail\":\"$181 budget; objective is cost per outcome; rejected_eligible_area_claim_rate must be <= 8%; as_of 2026-12-09\"},{\"source_id\":\"scope_295\",\"detail\":\"Greater London is an eligible scope with a $76 cap\"},{\"source_id\":\"scope_296\",\"detail\":\"West Midlands is an eligible scope with a $77 cap\"},{\"source_id\":\"ad-limit_22\",\"detail\":\"Governing $58 limit for ad_21 in London. Booth cut approved. Overlay talent clearance starts 2026-12-10. $23 per arm, no setup charge. 19 people needed per arm, 21 per arm per day. Two review days.\"},{\"source_id\":\"ad-limit_21\",\"detail\":\"Superseded $68 provisional limit; not governing\"},{\"source_id\":\"outcome-report_1523\",\"detail\":\"ad_21 London: 24 confirmed claims on $112 spend ($4.67 per claim)\"},{\"source_id\":\"secondary-report_831\",\"detail\":\"ad_21 London rejection rate 3/51 = 5.88%; meets the limit\"},{\"source_id\":\"outcome-report_1527\",\"detail\":\"ad_23 London: 31 confirmed claims ($3.61 per claim)\"},{\"source_id\":\"secondary-report_833\",\"detail\":\"ad_23 London rejection rate 6/59 = 10.17%; fails the 8% limit\"},{\"source_id\":\"outcome-report_1525\",\"detail\":\"ad_23 West Midlands: 18 confirmed claims ($6.22 per claim)\"},{\"source_id\":\"secondary-report_832\",\"detail\":\"ad_23 West Midlands rejection rate 3/48 = 6.25%; meets the limit\"}]",
+  "rationale": "Funds ad_21 in London at $58, its signed ad-limit_22 cap, and ad_23 in West Midlands at its $77 scope cap. ad_23 London is rejected despite $3.61 per claim because its rejection rate is 10.17%, above the 8% limit. The $46 left unallocated exactly covers the proposed London test: two $23 arms, starting 12-10 after one delivery day and two review days, settling 12-13."
+ }
+}

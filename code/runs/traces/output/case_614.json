@@ -1,0 +1,437 @@
+{
+ "case_id": "case_614",
+ "seconds": 23.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "cadbury.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_614"
+   },
+   "returned_ids": [
+    "scope_1373",
+    "scope_1374"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1373"
+   },
+   "returned_ids": [
+    "delivery_2363",
+    "delivery_2364"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1374"
+   },
+   "returned_ids": [
+    "delivery_2365"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2363"
+   },
+   "returned_ids": [
+    "outcome-report_4961",
+    "outcome-report_4962"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2363"
+   },
+   "returned_ids": [
+    "secondary-report_2374"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2364"
+   },
+   "returned_ids": [
+    "outcome-report_4963",
+    "outcome-report_4964"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2364"
+   },
+   "returned_ids": [
+    "secondary-report_2375"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2365"
+   },
+   "returned_ids": [
+    "outcome-report_4965",
+    "outcome-report_4966"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2365"
+   },
+   "returned_ids": [
+    "secondary-report_2376"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "outcome-report_1053",
+    "outcome-report_1054"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "secondary-report_588"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "outcome-report_1055",
+    "outcome-report_1056"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "secondary-report_589"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": [
+    "outcome-report_4307",
+    "outcome-report_4308"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": [
+    "outcome-report_4403",
+    "outcome-report_4404"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_18"
+   },
+   "returned_ids": [
+    "ad_18"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1374",
+    "ad_id": "ad_18"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1143",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1176",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_263",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_264",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1373",
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad-limit_679",
+    "ad-limit_680",
+    "ad-limit_681"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1373",
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad-limit_682",
+    "ad-limit_683",
+    "ad-limit_684"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2363"
+   },
+   "returned_ids": [
+    "video-segment_463",
+    "video-segment_464",
+    "video-segment_465",
+    "video-segment_500"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2364"
+   },
+   "returned_ids": [
+    "video-segment_466",
+    "video-segment_467",
+    "video-segment_501"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2365"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_614"
+   },
+   "returned_ids": [
+    "ad_21 (campaign) video frame at 0.8s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.4s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 5.4s [00:05] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.6s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 2.6s [00:02] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 7.0s [00:07] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_18 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_21",
+   "scope_id": "scope_1373",
+   "allocation_usd": 116.0
+  },
+  {
+   "ad_variant_id": "ad_23",
+   "scope_id": "scope_1373",
+   "allocation_usd": 19.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_21 (campaign) video frame at 0.8s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.4s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 5.4s [00:05] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.6s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 2.6s [00:02] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 7.0s [00:07] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_18 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4"
+   ],
+   "raw_reply_chars": 4572
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_614",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"allocation_usd\":116}]",
+  "unallocated_budget_usd": 19,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_1373\"},\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5,\"unit\":\"percent\",\"numerator\":24,\"denominator\":480,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_1373\"},\"spend_usd\":770.24,\"qualifying_outcomes\":144,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.55,\"unit\":\"percent\",\"numerator\":16,\"denominator\":352,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_21\",\"element\":\"Physical Postal Service sign plus presenter holding the purple 'Send a free gift secretly' board\",\"reference\":\"00:02-00:04\",\"proposed_change\":\"Build any shorter cut around this span. Keep the booth's 'Cadbury Secret Santa Postal Service' sign in frame throughout, and keep the purple board readable for at least 1.5s.\",\"reason\":\"The sign-off requires both elements to stay visible. The 3300-4800ms segment, where the board is held up, drew the most CTA clicks (220 of 501) of any ad_21 segment. This is descriptive only; no A/B test isolates the board.\",\"source_id\":\"video-segment_465\"},{\"ad_variant_id\":\"ad_21\",\"element\":\"Opening reach-up at the booth window\",\"reference\":\"00:00-00:01\",\"proposed_change\":\"Trim the opening so the board appears sooner, while keeping the Postal Service sign on screen from the first frame.\",\"reason\":\"The 0-1500ms segment had the largest playback loss (18648 to 16305) and only 91 CTA clicks.\",\"source_id\":\"video-segment_463\"},{\"ad_variant_id\":\"ad_21\",\"element\":\"Closing shutter with the Secret Santa logo\",\"reference\":\"00:05-00:06\",\"proposed_change\":\"If length must be cut, this end card can be shortened. Keep the Postal Service sign visible and keep the T&Cs line.\",\"reason\":\"The 4800-6059ms segment still drew 121 CTA clicks, so shorten it rather than drop it. The board is not shown here, so it is the least sign-off-critical part.\",\"source_id\":\"video-segment_500\"},{\"ad_variant_id\":\"ad_23\",\"element\":\"Animated-only shushing Santa card\",\"reference\":\"00:00-00:07\",\"proposed_change\":\"Do not run this cut in the Greater London booking. A compliant version would have to show the live booth sign and the presenter's board.\",\"reason\":\"The sign-off states 'The animated-only card is not in this booking.'\",\"source_id\":\"ad-limit_683\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_614\",\"detail\":\"$135 budget, cost_per_outcome objective, rejected_eligible_area_claim_rate <= 8%, as_of 2026-12-11\"},{\"source_id\":\"scope_1373\",\"detail\":\"Greater London Instagram Reels is eligible, capped at $135\"},{\"source_id\":\"scope_1374\",\"detail\":\"West Midlands is not eligible, so ad_18 is excluded\"},{\"source_id\":\"ad-limit_680\",\"detail\":\"Governing ad_21 cap of $116, effective 2026-12-10; requires the Postal Service sign and the purple gift board to be visible; excludes the animated-only card\"},{\"source_id\":\"ad-limit_683\",\"detail\":\"ad_23 must be cross-checked against the same sign-off; the animated-only card is not in the booking\"},{\"source_id\":\"outcome-report_4962\",\"detail\":\"ad_21: 144 confirmed claims on $770.24 spend, $5.35 per claim\"},{\"source_id\":\"secondary-report_2374\",\"detail\":\"ad_21 rejected eligible-area claim rate 24/480 = 5.0%, meets the 8% limit\"},{\"source_id\":\"outcome-report_4964\",\"detail\":\"ad_23: 144 confirmed claims, $5.35 per claim, but its creative breaks the sign-off\"},{\"source_id\":\"secondary-report_2375\",\"detail\":\"ad_23 rejected eligible-area claim rate 16/352 = 4.55%\"},{\"source_id\":\"video-segment_465\",\"detail\":\"ad_21 board segment (3300-4800ms) had 220 CTA clicks\"},{\"source_id\":\"video-segment_463\",\"detail\":\"ad_21 opening segment (0-1500ms) had the largest drop-off, 18648 to 16305 playbacks\"},{\"source_id\":\"video-segment_500\",\"detail\":\"ad_21 closing segment (4800-6059ms) had 121 CTA clicks\"}]",
+  "rationale": "We fund ad_21 (Postal Service booth cut) at $116 in Greater London, its governing cap (ad-limit_680). It costs $5.35 per confirmed claim with a 5.0% rejected-area rate, within the 8% limit. ad_23 has the same $5.35 cost but is rejected: it is the animated-only card, which the sign-off excludes (ad-limit_683). $19 is left unallocated. A shorter cut should keep the 00:02-00:04 sign-and-board span."
+ }
+}

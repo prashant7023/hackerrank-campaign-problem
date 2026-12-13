@@ -1,0 +1,277 @@
+{
+ "case_id": "case_457",
+ "seconds": 36.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned_ids": [
+    "amul.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_457"
+   },
+   "returned_ids": [
+    "scope_189",
+    "scope_190"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_189"
+   },
+   "returned_ids": [
+    "delivery_617",
+    "delivery_618",
+    "delivery_619"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_190"
+   },
+   "returned_ids": [
+    "delivery_620"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_617"
+   },
+   "returned_ids": [
+    "outcome-report_1289",
+    "outcome-report_1290"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_617"
+   },
+   "returned_ids": [
+    "secondary-report_710"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_618"
+   },
+   "returned_ids": [
+    "outcome-report_1291",
+    "outcome-report_1292"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_618"
+   },
+   "returned_ids": [
+    "secondary-report_711"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_619"
+   },
+   "returned_ids": [
+    "outcome-report_1293",
+    "outcome-report_1294"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_619"
+   },
+   "returned_ids": [
+    "secondary-report_712"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_620"
+   },
+   "returned_ids": [
+    "outcome-report_1295",
+    "outcome-report_1296"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_620"
+   },
+   "returned_ids": [
+    "secondary-report_713"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_71"
+   },
+   "returned_ids": [
+    "ad_71"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_167"
+   },
+   "returned_ids": [
+    "ad_167"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_167"
+   },
+   "returned_ids": [
+    "ad_167"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_72"
+   },
+   "returned_ids": [
+    "ad_72"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_189",
+    "ad_id": "ad_167"
+   },
+   "returned_ids": [
+    "ad-limit_706"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_189",
+    "ad_id": "ad_71"
+   },
+   "returned_ids": [
+    "ad-limit_705"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_190",
+    "ad_id": "ad_72"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": [
+    "ab-test_457"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_617"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_618"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_619"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_620"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_457"
+   },
+   "returned_ids": [
+    "ad_71 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_167 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_72 (campaign) image media/amul/parbhani-parlour-1705825387657865.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_167",
+   "scope_id": "scope_189",
+   "allocation_usd": 150.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_71 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_167 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "ad_72 (campaign) image media/amul/parbhani-parlour-1705825387657865.jpg"
+   ],
+   "raw_reply_chars": 5750
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_457",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_189\"},\"spend_usd\":352.23,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":9.17,\"unit\":\"percent\",\"numerator\":30,\"denominator\":327,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_167\",\"scope\":{\"scope_id\":\"scope_189\"},\"spend_usd\":352.23,\"qualifying_outcomes\":81,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.35,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8.41,\"unit\":\"percent\",\"numerator\":27,\"denominator\":321,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_167\",\"element\":\"storefront image render\",\"reference\":\"image detail: lower band address line 'PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136' (about 81-86% of image height)\",\"proposed_change\":\"Display only the top 76% of the image height. That keeps the Amul storefront photo and the 'YOUR FAVOURITE FLAVOURS, NOW CLOSER TO YOU.' headline and cuts off the Sambhajinagar address.\",\"reason\":\"The signed clearance allows only the top-76% render for the next Nashik placement. It also excludes artwork showing another store's address. The full image names a Sambhajinagar store, not Panchvati, Nashik.\",\"source_id\":\"ad-limit_706\"},{\"ad_variant_id\":\"ad_167\",\"element\":\"caption and CTA\",\"reference\":\"Visit the Panchvati parlour in Nashik for this campaign.\\nIn Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter. / CTA 'Learn more'\",\"proposed_change\":\"Run the supplied two-line Nashik caption and the 'Learn more' CTA exactly as supplied, with no edits. If ad_71's caption were funded instead, the same rule applies: its supplied caption 'In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.' and 'Learn more' run unchanged over the same top-76% crop.\",\"reason\":\"Clearance requires the supplied Nashik caption and CTA to stay unchanged.\",\"source_id\":\"ad-limit_705\"},{\"ad_variant_id\":\"ad_167\",\"element\":\"opening line\",\"reference\":\"Visit the Panchvati parlour in Nashik for this campaign.\",\"proposed_change\":\"Reuse the opening line as the lead sentence for the next Nashik slot.\",\"reason\":\"ab-test_457 isolates this sentence: offer, CTA, media, body copy, market, channel, dates and the exclusive roster were all held fixed. The treatment arm reached $4.35 per verified purchase against the control's $7.34, at equal spend and with both invalid-code rates under 10%.\",\"source_id\":\"ab-test_457\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_457\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"caption opening sentence: arm_02 adds 'Visit the Panchvati parlour in Nashik for this campaign.' before the original first sentence\"],\"held_fixed\":[\"offer and CTA\",\"same media (full uncropped image)\",\"original body copy\",\"market Nashik / scope_189\",\"channel facebook_feed\",\"delivery dates 2026-03-21\",\"mutually exclusive assignment roster\",\"matched audit window\"],\"finding\":\"The assignment audit is clean: one eligible assignment per subject, and the second treatment batch (delivery_619) was preassigned on the same roster with disjoint subjects. Event keys are distinct across the experiment, so counting one paid receipt-verified purchase per eligible code allows pooling delivery_618 and delivery_619. arm_02 (ad_167): $352.23 spend, 81 verified purchases, $4.35 each, invalid codes 27/321 = 8.41%, meets the limit. arm_01 (ad_71): $352.23 spend, 48 purchases, $7.34 each, invalid codes 30/327 = 9.17%, meets the limit. Nothing is pending. The improvement can be credited to the new opening line, but only as tested on the full uncropped image. Note the batches differ: delivery_618 cost $8.81 per purchase (24/$211.32) and delivery_619 cost $2.47 (57/$140.91). The cleared top-76% crop is untested for both arms. This supports funding ad_167 and does not change the default plan.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_457\",\"detail\":\"$150 budget, cost_per_outcome objective, invalid_campaign_code_rate <= 10%, as_of 2026-05-22, deadline 2026-05-24\"},{\"source_id\":\"scope_189\",\"detail\":\"Nashik facebook_feed scope is eligible, cap $150\"},{\"source_id\":\"scope_190\",\"detail\":\"Parbhani scope is not eligible, so ad_72 cannot be funded\"},{\"source_id\":\"ad-limit_706\",\"detail\":\"ad_167 cap $150, effective 2026-05-21. Only the top-76% render is cleared, caption and CTA unchanged, other-store address excluded, historical arms used the full image\"},{\"source_id\":\"ad-limit_705\",\"detail\":\"ad_71 has the same $150 cap and render clearance\"},{\"source_id\":\"outcome-report_1292\",\"detail\":\"delivery_618: 24 verified purchases\"},{\"source_id\":\"outcome-report_1294\",\"detail\":\"delivery_619: 57 verified purchases\"},{\"source_id\":\"secondary-report_711\",\"detail\":\"delivery_618: 15/180 invalid codes\"},{\"source_id\":\"secondary-report_712\",\"detail\":\"delivery_619: 12/141 invalid codes\"},{\"source_id\":\"outcome-report_1290\",\"detail\":\"ad_71: 48 verified purchases on $352.23\"},{\"source_id\":\"secondary-report_710\",\"detail\":\"ad_71: 30/327 invalid codes = 9.17%\"},{\"source_id\":\"outcome-report_1296\",\"detail\":\"ad_72 in Parbhani: 128 purchases at $2.99 each, but the scope is ineligible\"},{\"source_id\":\"ab-test_457\",\"detail\":\"Clean roster audit; the opening-line test isolates the caption sentence\"}]",
+  "rationale": "Fund ad_167 in Nashik at $150, its full cap. It has the lowest settled cost at $4.35 per verified purchase versus $7.34 for ad_71, and its invalid-code rate is 8.41%, within the limit. The clean audit lets the gain be credited to the new opening line. The booking must use the cleared top-76% crop, which removes the Sambhajinagar address, with caption and CTA unchanged; that crop is untested. ad_72's Parbhani scope is ineligible. $0 is left unallocated."
+ }
+}

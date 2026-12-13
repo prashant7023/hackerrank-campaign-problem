@@ -1,0 +1,200 @@
+{
+ "case_id": "case_495",
+ "seconds": 18.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": [
+    "linkedin.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_495"
+   },
+   "returned_ids": [
+    "scope_1433",
+    "scope_1434"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1433"
+   },
+   "returned_ids": [
+    "delivery_2441"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1434"
+   },
+   "returned_ids": [
+    "delivery_2442"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2441"
+   },
+   "returned_ids": [
+    "outcome-report_5117",
+    "outcome-report_5118"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2441"
+   },
+   "returned_ids": [
+    "secondary-report_2452"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2442"
+   },
+   "returned_ids": [
+    "outcome-report_5119",
+    "outcome-report_5120"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2442"
+   },
+   "returned_ids": [
+    "secondary-report_2453"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1433",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad-limit_589",
+    "ad-limit_590",
+    "ad-limit_592"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1434",
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad-limit_591"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2441"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2442"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_495"
+   },
+   "returned_ids": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_1433",
+   "allocation_usd": 70.0
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_1434",
+   "allocation_usd": 50.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ],
+   "raw_reply_chars": 3878
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_495",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1433\"},\"allocation_usd\":70},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1434\"},\"allocation_usd\":50}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1433\"},\"spend_usd\":546,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"numerator\":20,\"denominator\":240,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1434\"},\"spend_usd\":546,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":6.94,\"unit\":\"percent\",\"numerator\":20,\"denominator\":288,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"order of the draft-to-publish step and the benefit headline\",\"reference\":\"copy line: 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.'; image overlay 'Cut the bull$pend.'\",\"proposed_change\":\"Keep the current copy and image for rollout. Use this ad as the base for the proposed order test. One arm leads with the draft-to-published step. The other leads with the 'Cut the bull$pend' benefit.\",\"reason\":\"ad_131 has the lowest confirmed cost per verified first publish, at $6.50. No completed test isolates step-first versus benefit-first ordering, so neither order gets credit yet.\",\"source_id\":\"outcome-report_5118\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Step-first: draft-to-published step before benefit\",\"Benefit-first: 'Cut the bull$pend' benefit before step\"],\"varied\":[\"order of the draft-to-publish step versus the high-level benefit in the copy and overlay\"],\"held_fixed\":[\"ad_131 base image\",\"CTA\",\"scope_1433 Texas linkedin_feed desktop en-US audience\",\"success event verified_first_sandbox_campaign_published, counting each organization once\",\"3-day failure-rate window\",\"flight dates and budget per arm\"],\"decision_rule\":\"Switch to benefit-first only if it has a lower settled cost per verified first sandbox publish than step-first. Its first_sandbox_publish_failure_rate must also stay at or below 10%. Otherwise keep step-first. The test runs later, once it is approved, and does not reduce today's allocation.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_495\",\"detail\":\"Budget is $120, the objective is cost_per_outcome, the failure-rate limit is <= 10%, as_of is 2026-08-25 and the deadline is 2026-08-28.\"},{\"source_id\":\"scope_1433\",\"detail\":\"Texas linkedin_feed is eligible, with a scope cap of $105.\"},{\"source_id\":\"scope_1434\",\"detail\":\"New York linkedin_feed is eligible, with a scope cap of $85.\"},{\"source_id\":\"ad-limit_590\",\"detail\":\"ad_131 has a governing signed clearance of $70, effective 2026-08-24.\"},{\"source_id\":\"ad-limit_589\",\"detail\":\"The earlier $82 limit for ad_131 is superseded.\"},{\"source_id\":\"ad-limit_592\",\"detail\":\"The $120 limit for ad_131 takes effect 2026-08-29, after as_of, so it cannot back today's booking.\"},{\"source_id\":\"ad-limit_591\",\"detail\":\"ad_132 has a governing signed clearance of $50, effective 2026-08-24.\"},{\"source_id\":\"outcome-report_5118\",\"detail\":\"ad_131 had 84 verified first publishes on $546 of spend, a cost of $6.50 per outcome.\"},{\"source_id\":\"secondary-report_2452\",\"detail\":\"ad_131's publish failure rate is 20/240 = 8.33%, which meets the 10% limit.\"},{\"source_id\":\"outcome-report_5120\",\"detail\":\"ad_132 had 60 verified first publishes on $546 of spend, a cost of $9.10 per outcome.\"},{\"source_id\":\"secondary-report_2453\",\"detail\":\"ad_132's publish failure rate is 20/288 = 6.94%, which meets the 10% limit.\"}]",
+  "rationale": "Fund ad_131 in Texas at $70 and ad_132 in New York at $50. Each is at its signed clearance, and the combined $120 fits the current shared cap; the superseded cap was $128. Both have settled evidence: $6.50 and $9.10 per verified publish, with failure rates of 8.33% and 6.94% against the 10% limit. Nothing is left unallocated. The step-first versus benefit-first test is untested, pending approval, and does not change today's spend."
+ }
+}

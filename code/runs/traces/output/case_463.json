@@ -1,0 +1,413 @@
+{
+ "case_id": "case_463",
+ "seconds": 15.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned_ids": [
+    "nike.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_463"
+   },
+   "returned_ids": [
+    "scope_940",
+    "scope_941"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_940"
+   },
+   "returned_ids": [
+    "delivery_1753",
+    "delivery_1754"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_941"
+   },
+   "returned_ids": [
+    "delivery_1755"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1753"
+   },
+   "returned_ids": [
+    "outcome-report_3683",
+    "outcome-report_3684"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1753"
+   },
+   "returned_ids": [
+    "secondary-report_1822"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1754"
+   },
+   "returned_ids": [
+    "outcome-report_3685",
+    "outcome-report_3686",
+    "outcome-report_3689"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1754"
+   },
+   "returned_ids": [
+    "secondary-report_1823"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1755"
+   },
+   "returned_ids": [
+    "outcome-report_3687",
+    "outcome-report_3688"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1755"
+   },
+   "returned_ids": [
+    "secondary-report_1824"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": [
+    "outcome-report_1077",
+    "outcome-report_1078"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": [
+    "secondary-report_600"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": [
+    "outcome-report_1079",
+    "outcome-report_1080"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": [
+    "secondary-report_601"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": [
+    "outcome-report_4154",
+    "outcome-report_4155"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": [
+    "outcome-report_4676",
+    "outcome-report_4677"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_92"
+   },
+   "returned_ids": [
+    "ad_92"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_93"
+   },
+   "returned_ids": [
+    "ad_93"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_93"
+   },
+   "returned_ids": [
+    "ad_93"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_940",
+    "ad_id": "ad_92"
+   },
+   "returned_ids": [
+    "ad-limit_358"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_940",
+    "ad_id": "ad_93"
+   },
+   "returned_ids": [
+    "ad-limit_359"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_941",
+    "ad_id": "ad_93"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1091",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1270",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_275",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_276",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1753"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1754"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1755"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_463"
+   },
+   "returned_ids": [
+    "ad_92 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_93 (campaign) image media/nike/air-monarch-work-3422506447952881.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope_id": "scope_940",
+   "allocation_usd": 62.0
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope_id": "scope_941",
+   "allocation_usd": 35.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_92 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_93 (campaign) image media/nike/air-monarch-work-3422506447952881.jpg"
+   ],
+   "raw_reply_chars": 2966
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_463",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_940\"},\"allocation_usd\":62},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_941\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 28,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_940\"},\"spend_usd\":662.3,\"qualifying_outcomes\":200,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"numerator\":16,\"denominator\":240,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_940\"},\"spend_usd\":662.3,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.5,\"unit\":\"percent\",\"numerator\":33,\"denominator\":440,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_941\"},\"spend_usd\":703.7,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":4.76,\"unit\":\"percent\",\"numerator\":9,\"denominator\":189,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"white/navy colorway image with 'on and off the field' copy\",\"reference\":\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\",\"proposed_change\":\"Keep ad_92 as the California creative. Do not credit the deck's 200 outcomes to ad_93.\",\"reason\":\"Delivery records show ad_92 had 200 retained orders at $3.31 with a 6.67% return rate in scope_940. ad_93 had 140 orders at $4.73 in the same scope. The deck's ad_93 figure is a planning attribution only. Image, copy and CTA all differ between the two ads, so no single element can be credited.\",\"source_id\":\"outcome-report_3684\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_463\",\"detail\":\"$125 budget, cost_per_outcome objective, return rate must be <= 10%, as_of 2026-09-24\"},{\"source_id\":\"scope_940\",\"detail\":\"California facebook_feed scope is eligible, cap $62\"},{\"source_id\":\"scope_941\",\"detail\":\"New York facebook_feed scope is eligible, cap $35\"},{\"source_id\":\"ad-limit_358\",\"detail\":\"ad_92 in scope_940 is approved up to $62, effective 2026-09-23 (before as_of)\"},{\"source_id\":\"ad-limit_359\",\"detail\":\"ad_93 in scope_940 is approved up to $62, effective 2026-09-23 (before as_of)\"},{\"source_id\":\"outcome-report_3684\",\"detail\":\"ad_92 in scope_940: 200 retained orders on $662.30 spend, $3.31 per order\"},{\"source_id\":\"secondary-report_1822\",\"detail\":\"ad_92 in scope_940: 16 returns out of 240 orders = 6.67%, meets the limit\"},{\"source_id\":\"outcome-report_3686\",\"detail\":\"ad_93 in scope_940: 140 retained orders, $4.73 per order, more expensive than ad_92\"},{\"source_id\":\"secondary-report_1823\",\"detail\":\"ad_93 in scope_940: 33 returns out of 440 orders = 7.5%, meets the limit\"},{\"source_id\":\"outcome-report_3688\",\"detail\":\"ad_93 in scope_941: 110 retained orders, $6.40 per order; the only option in New York\"},{\"source_id\":\"secondary-report_1824\",\"detail\":\"ad_93 in scope_941: 9 returns out of 189 orders = 4.76%, meets the limit\"},{\"source_id\":\"outcome-report_3689\",\"detail\":\"The deck's 200 outcomes for ad_93 are a planning attribution across two deliveries, not a delivery-level result\"}]",
+  "rationale": "Fund ad_92 in California for $62 at $3.31 per retained order with a 6.67% return rate, beating ad_93's $4.73. Fund ad_93 in New York for $35 at $6.40 with a 4.76% return rate. The deck's 200-outcome credit to ad_93 is planning attribution and does not match delivery records. Peer ad_95 is ineligible. $28 is left unallocated because both scopes are at their caps."
+ }
+}

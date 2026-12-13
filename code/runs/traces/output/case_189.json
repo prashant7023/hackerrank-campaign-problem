@@ -1,0 +1,246 @@
+{
+ "case_id": "case_189",
+ "seconds": 13.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_189"
+   },
+   "returned_ids": [
+    "scope_415",
+    "scope_416"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_415"
+   },
+   "returned_ids": [
+    "delivery_946",
+    "delivery_947"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_416"
+   },
+   "returned_ids": [
+    "delivery_948"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_946"
+   },
+   "returned_ids": [
+    "outcome-report_1930",
+    "outcome-report_1931",
+    "outcome-report_1934"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_946"
+   },
+   "returned_ids": [
+    "secondary-report_1015",
+    "secondary-report_2516"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_947"
+   },
+   "returned_ids": [
+    "outcome-report_1932",
+    "outcome-report_1933"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_947"
+   },
+   "returned_ids": [
+    "secondary-report_1016",
+    "secondary-report_2517",
+    "secondary-report_2518",
+    "secondary-report_2519"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_948"
+   },
+   "returned_ids": [
+    "outcome-report_1935",
+    "outcome-report_1936"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_948"
+   },
+   "returned_ids": [
+    "secondary-report_1017"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad_140"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_415",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_416",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_415",
+    "ad_id": "ad_140"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_946"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_947"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_948"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_189"
+   },
+   "returned_ids": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_415",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ],
+   "raw_reply_chars": 2165
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_189",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.66,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":83.33,\"unit\":\"percent\",\"numerator\":50,\"denominator\":60,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_415\"},\"spend_usd\":559.38,\"qualifying_outcomes\":108,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\">=\",\"limit\":82,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_189\",\"detail\":\"$130 budget, objective cost_per_outcome, correct_practice_org_share_of_workflow_starts >= 82%, cutoff 2026-11-13, decision deadline 2026-11-16\"},{\"source_id\":\"scope_415\",\"detail\":\"US Northeast youtube_in_feed is eligible, cap $130\"},{\"source_id\":\"scope_416\",\"detail\":\"Warsaw scope is not eligible, so ad_139's $3.21 cost per outcome there cannot be funded\"},{\"source_id\":\"outcome-report_1934\",\"detail\":\"ad_139 Northeast: 84 qualifying first verified assigned workflows on $559.38 spend, $6.66 per outcome. This signed review excludes wrong workflow, failed verification and duplicate maintainers\"},{\"source_id\":\"secondary-report_2516\",\"detail\":\"Latest published practice-organization audit for ad_139: 50 of 60 audited first workflow starts were in the assigned practice organization, 83.33%, meeting the 82% limit\"},{\"source_id\":\"outcome-report_1933\",\"detail\":\"ad_140 Northeast: 108 outcomes on $559.38 spend, $5.18 per outcome\"},{\"source_id\":\"secondary-report_2517\",\"detail\":\"ad_140 audit is pending: numerator unpublished, denominator 98, settles 2026-11-18, after the 2026-11-16 deadline. ad_140 is deferred under the request's rule\"},{\"source_id\":\"outcome-report_1930\",\"detail\":\"ad_139 had 618 attributed new Copilot app installs, the base for the audited starts\"},{\"source_id\":\"secondary-report_1015\",\"detail\":\"ad_139 workflow verification failure rate was 60 of 618 installs, which supports the audit counting starts that never verify\"}]",
+  "rationale": "We fund ad_139 in the Northeast at the full $130 cap. Its latest audit shows 83.33% correct practice-org starts (50/60), above the 82% limit, at $6.66 per verified first workflow. ad_140 is cheaper at $5.18 but its audit is pending until 2026-11-18, after the deadline, so it is deferred. Warsaw is ineligible. Nothing is left unallocated."
+ }
+}

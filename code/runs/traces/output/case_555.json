@@ -1,0 +1,183 @@
+{
+ "case_id": "case_555",
+ "seconds": 12.8,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": [
+    "draftkings.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_555"
+   },
+   "returned_ids": [
+    "scope_619"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_619"
+   },
+   "returned_ids": [
+    "delivery_1257",
+    "delivery_1258"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1257"
+   },
+   "returned_ids": [
+    "outcome-report_2636",
+    "outcome-report_2639",
+    "outcome-report_2640"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1257"
+   },
+   "returned_ids": [
+    "secondary-report_1326"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1258"
+   },
+   "returned_ids": [
+    "outcome-report_2637",
+    "outcome-report_2638"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1258"
+   },
+   "returned_ids": [
+    "secondary-report_1327"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_63"
+   },
+   "returned_ids": [
+    "ad_63"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_64"
+   },
+   "returned_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_619",
+    "ad_id": "ad_63"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_619",
+    "ad_id": "ad_64"
+   },
+   "returned_ids": [
+    "ad-limit_120"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1257"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1258"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_555"
+   },
+   "returned_ids": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_64",
+   "scope_id": "scope_619",
+   "allocation_usd": 70.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ],
+   "raw_reply_chars": 2062
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_555",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_619\"},\"allocation_usd\":70}]",
+  "unallocated_budget_usd": 70,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_619\"},\"spend_usd\":110.92,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.31,\"unit\":\"percent\",\"numerator\":3,\"denominator\":130,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_619\"},\"spend_usd\":110.92,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2,\"unit\":\"percent\",\"numerator\":2,\"denominator\":100,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_555\",\"detail\":\"$140 budget, objective cost_per_outcome, eligible attributed first app open, install_eligibility_rejection_rate <= 5%, as_of 2026-09-15, decision deadline 2026-09-17\"},{\"source_id\":\"scope_619\",\"detail\":\"Designated area A facebook_feed iOS en-US 18+ is an eligible case scope with a $140 cap\"},{\"source_id\":\"outcome-report_2638\",\"detail\":\"ad_64 has 12 confirmed eligible first app opens on $110.92 spend, a cost per outcome of $9.24. That meets the 10-outcome minimum\"},{\"source_id\":\"outcome-report_2637\",\"detail\":\"ad_64 drove 100 eligible app installs\"},{\"source_id\":\"secondary-report_1327\",\"detail\":\"ad_64 install eligibility rejection rate is 2/100 = 2.0%, which meets the <= 5% limit\"},{\"source_id\":\"ad-limit_120\",\"detail\":\"ad_64's governing approved ceiling is $70, effective 2026-09-14 and in effect at as_of\"},{\"source_id\":\"outcome-report_2639\",\"detail\":\"ad_63's first-app-open count is still pending qualification review. It settles 2026-09-18, after the 2026-09-17 deadline\"},{\"source_id\":\"secondary-report_1326\",\"detail\":\"ad_63 install eligibility rejection rate is 3/130 = 2.31%, which meets the limit, but its primary result is unsettled\"},{\"source_id\":\"outcome-report_2636\",\"detail\":\"ad_63 drove 130 eligible app installs, but these do not count as qualifying first app opens\"}]",
+  "rationale": "Fund ad_64 in scope_619 at $70, its ad-limit_120 ceiling: it has 12 confirmed first app opens at $9.24 each and a 2.0% rejection rate. ad_63 is rejected for today because its first-app-open count settles 2026-09-18, after the deadline. Its 130 installs and 2.31% rejection rate cannot back spend. $70 stays unallocated until ad_63 settles with at least 10 outcomes or ad_64's limit is raised."
+ }
+}

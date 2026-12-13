@@ -1,0 +1,243 @@
+{
+ "case_id": "case_441",
+ "seconds": 14.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": [
+    "nvidia.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_441"
+   },
+   "returned_ids": [
+    "scope_921",
+    "scope_922"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_921"
+   },
+   "returned_ids": [
+    "delivery_1722",
+    "delivery_1723"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_922"
+   },
+   "returned_ids": [
+    "delivery_1724"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1722"
+   },
+   "returned_ids": [
+    "outcome-report_3618",
+    "outcome-report_3619",
+    "outcome-report_3624"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1722"
+   },
+   "returned_ids": [
+    "secondary-report_1791"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1723"
+   },
+   "returned_ids": [
+    "outcome-report_3620",
+    "outcome-report_3621"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1723"
+   },
+   "returned_ids": [
+    "secondary-report_1792"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1724"
+   },
+   "returned_ids": [
+    "outcome-report_3622",
+    "outcome-report_3623"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1724"
+   },
+   "returned_ids": [
+    "secondary-report_1793"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_921",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad-limit_344"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_921",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad-limit_345"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_922",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1722"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1723"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1724"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_441"
+   },
+   "returned_ids": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_921",
+   "allocation_usd": 60.0
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_922",
+   "allocation_usd": 35.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ],
+   "raw_reply_chars": 2428
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_441",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_921\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_922\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 25,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_921\"},\"spend_usd\":206.07,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.06,\"unit\":\"percent\",\"numerator\":6,\"denominator\":99,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_921\"},\"spend_usd\":206.07,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.84,\"unit\":\"percent\",\"numerator\":8,\"denominator\":137,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_922\"},\"spend_usd\":218.94,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":4.84,\"unit\":\"percent\",\"numerator\":6,\"denominator\":124,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_441\",\"detail\":\"$120 budget, objective cost_per_outcome, failed_guide_delivery_rate <= 8%, cutoff 2026-08-20\"},{\"source_id\":\"scope_921\",\"detail\":\"Northeast LinkedIn feed (iOS) is eligible, cap $60\"},{\"source_id\":\"scope_922\",\"detail\":\"West Coast LinkedIn feed (Android) is eligible, cap $35\"},{\"source_id\":\"outcome-report_3624\",\"detail\":\"The planning deck credits ad_46 with 57 outcomes across two delivery records. The record itself calls this planning attribution and says to confirm the served creative and count in the delivery and outcome reports.\"},{\"source_id\":\"outcome-report_3619\",\"detail\":\"delivery_1722 served ad_46 in scope_921: 39 confirmed downloads on $206.07 spend, $5.28 per outcome\"},{\"source_id\":\"secondary-report_1791\",\"detail\":\"ad_46 scope_921 failed delivery rate is 6/99 = 6.06%, which meets the limit\"},{\"source_id\":\"outcome-report_3621\",\"detail\":\"delivery_1723 served ad_47 in scope_921: 57 confirmed downloads on $206.07 spend, $3.62 per outcome. This is the 57 the deck mislabels as ad_46.\"},{\"source_id\":\"secondary-report_1792\",\"detail\":\"ad_47 scope_921 failed delivery rate is 8/137 = 5.84%, which meets the limit\"},{\"source_id\":\"ad-limit_345\",\"detail\":\"ad_47 scope_921 placement approval caps spend at $60, effective 2026-08-19\"},{\"source_id\":\"ad-limit_344\",\"detail\":\"ad_46 scope_921 placement approval caps spend at $60, effective 2026-08-19\"},{\"source_id\":\"outcome-report_3623\",\"detail\":\"delivery_1724 served ad_47 in scope_922: 30 confirmed downloads on $218.94 spend, $7.30 per outcome\"},{\"source_id\":\"secondary-report_1793\",\"detail\":\"ad_47 scope_922 failed delivery rate is 6/124 = 4.84%, which meets the limit\"}]",
+  "rationale": "The deck's credit to ad_46 is planning attribution; the delivery reports put those 57 downloads on ad_47. Fund ad_47 in Northeast at $60 ($3.62/download, 5.84% failed) and West Coast at $35 ($7.30, 4.84%). Reject ad_46 in Northeast ($5.28, higher cost). $25 stays unallocated because both scopes are at their caps."
+ }
+}

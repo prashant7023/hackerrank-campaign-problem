@@ -1,0 +1,368 @@
+{
+ "case_id": "case_213",
+ "seconds": 15.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": [
+    "fanout.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_213"
+   },
+   "returned_ids": [
+    "scope_774",
+    "scope_775",
+    "scope_776"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_774"
+   },
+   "returned_ids": [
+    "delivery_1499",
+    "delivery_1500"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_775"
+   },
+   "returned_ids": [
+    "delivery_1501",
+    "delivery_1502"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_776"
+   },
+   "returned_ids": [
+    "delivery_1503",
+    "delivery_1504"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1499"
+   },
+   "returned_ids": [
+    "outcome-report_3153",
+    "outcome-report_3154"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1499"
+   },
+   "returned_ids": [
+    "secondary-report_1568"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1500"
+   },
+   "returned_ids": [
+    "outcome-report_3155",
+    "outcome-report_3156"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1500"
+   },
+   "returned_ids": [
+    "secondary-report_1569"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1501"
+   },
+   "returned_ids": [
+    "outcome-report_3157",
+    "outcome-report_3158"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1501"
+   },
+   "returned_ids": [
+    "secondary-report_1570"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1502"
+   },
+   "returned_ids": [
+    "outcome-report_3159",
+    "outcome-report_3160"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1502"
+   },
+   "returned_ids": [
+    "secondary-report_1571"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1503"
+   },
+   "returned_ids": [
+    "outcome-report_3161",
+    "outcome-report_3162"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1503"
+   },
+   "returned_ids": [
+    "secondary-report_1572"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1504"
+   },
+   "returned_ids": [
+    "outcome-report_3163",
+    "outcome-report_3164"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1504"
+   },
+   "returned_ids": [
+    "secondary-report_1573"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_774",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_775",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_776",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_774",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_775",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_776",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 6
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1499"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1500"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1501"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1502"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1503"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1504"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_213"
+   },
+   "returned_ids": []
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope_id": "scope_774",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [],
+   "raw_reply_chars": 2182
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_213",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_774\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_774\"},\"spend_usd\":209.01,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.71,\"unit\":\"percent\",\"numerator\":30,\"denominator\":309,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_774\"},\"spend_usd\":209.01,\"qualifying_outcomes\":33,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.53,\"unit\":\"percent\",\"numerator\":18,\"denominator\":171,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_213\",\"detail\":\"$135 budget, objective cost_per_outcome, two_channel_publication_failure_rate <= 12%, as_of 2026-04-10\"},{\"source_id\":\"scope_774\",\"detail\":\"US Eastern onboarding_after_channel_connection is the only eligible scope; cap $135\"},{\"source_id\":\"scope_775\",\"detail\":\"US Eastern dashboard_before_channel_connection is not eligible, so it cannot be funded\"},{\"source_id\":\"scope_776\",\"detail\":\"US Pacific workspace_prompt is not eligible, so it cannot be funded\"},{\"source_id\":\"outcome-report_3154\",\"detail\":\"ad_58 in scope_774: 57 first confirmed two-channel cross-posts on $209.01, which is $3.67 per outcome\"},{\"source_id\":\"secondary-report_1568\",\"detail\":\"ad_58 in scope_774: 30 of 309 failed (9.71%), within the 12% limit\"},{\"source_id\":\"outcome-report_3156\",\"detail\":\"ad_61 in scope_774: 33 outcomes on $209.01, which is $6.33 per outcome\"},{\"source_id\":\"secondary-report_1569\",\"detail\":\"ad_61 in scope_774: 18 of 171 failed (10.53%), within the limit\"},{\"source_id\":\"outcome-report_3160\",\"detail\":\"ad_61 in ineligible scope_775: $3.03 per outcome; this result helps ad_61 overall but does not apply to the eligible placement\"},{\"source_id\":\"outcome-report_3164\",\"detail\":\"ad_61 in ineligible scope_776: 93 outcomes at $4.25 per outcome; this also inflates ad_61's pooled efficiency\"},{\"source_id\":\"outcome-report_3162\",\"detail\":\"ad_58 in ineligible scope_776: $8.45 per outcome; this drags down ad_58's pooled efficiency\"}]",
+  "rationale": "Fund ad_58 with all $135 in scope_774, the only eligible scope. It delivers settled confirmed cross-posts at $3.67 each with a 9.71% failure rate, against ad_61's $6.33. The breakdown that matters is channel/placement: pooled across all scopes, ad_61 looks cheaper, but that advantage comes from the ineligible scope_775 and scope_776. Nothing is left unallocated."
+ }
+}

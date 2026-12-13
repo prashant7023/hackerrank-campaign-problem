@@ -1,0 +1,576 @@
+{
+ "case_id": "case_249",
+ "seconds": 26.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "starbucks.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_249"
+   },
+   "returned_ids": [
+    "scope_792",
+    "scope_793",
+    "scope_794"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_792"
+   },
+   "returned_ids": [
+    "delivery_1531",
+    "delivery_1532"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_793"
+   },
+   "returned_ids": [
+    "delivery_1533",
+    "delivery_1534"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_794"
+   },
+   "returned_ids": [
+    "delivery_1535",
+    "delivery_1536"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1531"
+   },
+   "returned_ids": [
+    "outcome-report_3219",
+    "outcome-report_3220",
+    "outcome-report_5218"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1531"
+   },
+   "returned_ids": [
+    "secondary-report_1600"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1532"
+   },
+   "returned_ids": [
+    "outcome-report_3221",
+    "outcome-report_3222",
+    "outcome-report_5219"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1532"
+   },
+   "returned_ids": [
+    "secondary-report_1601"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1533"
+   },
+   "returned_ids": [
+    "outcome-report_3223",
+    "outcome-report_3224"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1533"
+   },
+   "returned_ids": [
+    "secondary-report_1602"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1534"
+   },
+   "returned_ids": [
+    "outcome-report_3225",
+    "outcome-report_3226"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1534"
+   },
+   "returned_ids": [
+    "secondary-report_1603"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1535"
+   },
+   "returned_ids": [
+    "outcome-report_3227",
+    "outcome-report_3228"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1535"
+   },
+   "returned_ids": [
+    "secondary-report_1604"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1536"
+   },
+   "returned_ids": [
+    "outcome-report_3229",
+    "outcome-report_3230"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1536"
+   },
+   "returned_ids": [
+    "secondary-report_1605"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "outcome-report_1049",
+    "outcome-report_1050"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "secondary-report_586"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "outcome-report_1051",
+    "outcome-report_1052"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": [
+    "outcome-report_4661",
+    "outcome-report_4662"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": [
+    "outcome-report_4930",
+    "outcome-report_4931"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_192"
+   },
+   "returned_ids": [
+    "ad_192"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_193"
+   },
+   "returned_ids": [
+    "ad_193"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_793",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_794",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_793",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_794",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1265",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1360",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_261",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_262",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_792",
+    "ad_id": "ad_192"
+   },
+   "returned_ids": [
+    "ad-limit_767",
+    "ad-limit_768",
+    "ad-limit_771"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_792",
+    "ad_id": "ad_193"
+   },
+   "returned_ids": [
+    "ad-limit_769",
+    "ad-limit_770",
+    "ad-limit_772"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 10
+   },
+   "returned_ids": [
+    "ab-test_249"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1531"
+   },
+   "returned_ids": [
+    "video-segment_507",
+    "video-segment_508",
+    "video-segment_509"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1532"
+   },
+   "returned_ids": [
+    "video-segment_510",
+    "video-segment_511",
+    "video-segment_512"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1533"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1534"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1535"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1536"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_249"
+   },
+   "returned_ids": [
+    "ad_192 (campaign) video frame at 0.6s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 2.0s [00:02] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 1.6s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 5.2s [00:05] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 8.6s [00:08] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_193",
+   "scope_id": "scope_792",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_192 (campaign) video frame at 0.6s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 2.0s [00:02] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 1.6s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 5.2s [00:05] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 8.6s [00:08] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ],
+   "raw_reply_chars": 5404
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_249",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_192\",\"scope\":{\"scope_id\":\"scope_792\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_192\",\"scope\":{\"scope_id\":\"scope_792\"},\"spend_usd\":593.44,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":21.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.13,\"unit\":\"percent\",\"numerator\":16,\"denominator\":312,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_792\"},\"spend_usd\":593.44,\"qualifying_outcomes\":38,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.54,\"unit\":\"percent\",\"numerator\":35,\"denominator\":535,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_192\",\"element\":\"played cut / order-ahead message\",\"reference\":\"00:00-00:03\",\"proposed_change\":\"Traffic the delivered 3.9s cut unchanged. It runs from 'Coffee break? We've got you.' (00:00-00:02) to the 'Order ahead in the app' card (00:03).\",\"reason\":\"The signed handoff requires the played portion to fit a 4-second slot and show the order-ahead message. The 0-3900ms playback does both.\",\"source_id\":\"ad-limit_771\"},{\"ad_variant_id\":\"ad_193\",\"element\":\"full-length presentation\",\"reference\":\"00:05-00:08\",\"proposed_change\":\"Do not traffic this cut in the Seattle pickup slot. The pickup-time selector (00:05) and 'Download the app and join' end card (00:08) play after the 4-second limit.\",\"reason\":\"ad_193 played 0-10005ms, which exceeds the 4-second sold slot. The earlier full-length approval in ad-limit_769 was superseded by the signed handoff.\",\"source_id\":\"ad-limit_772\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_249\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"presentation length (ad_192 played 0-3.9s; ad_193 played 0-10.0s)\",\"CTA (ad_192 'Learn More' vs ad_193 'Install Now')\"],\"held_fixed\":[\"ad copy\",\"source video asset\",\"randomized eligible audience\",\"placement scope_792\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Both arms spent $593.44. arm_01 (ad_192) had 28 outcomes at $21.19 per outcome and a 5.13% uninstall rate (16/312). arm_02 (ad_193) had 38 outcomes at $15.62 per outcome and a 6.54% uninstall rate (35/535). Both met the 10% limit and nothing is pending. Length and CTA changed together, so the 38-vs-28 gap cannot be credited to either element. ad_193's 10s playback breaks the 4s signed slot, so the winning arm cannot run. The plan funds ad_192.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_192 4s cut + Learn More\",\"ad_192 4s cut + Install Now\"],\"varied\":[\"CTA\"],\"held_fixed\":[\"approved 0-3.9s cut ending on 'Order ahead in the app' cue\",\"ad copy\",\"audience\",\"placement scope_792\",\"offer\",\"destination\"],\"decision_rule\":\"Switch to Install Now if its settled cost per first fulfilled attributed app order is lower than Learn More's, and its seven-day uninstall rate stays <= 10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_249\",\"detail\":\"$130 budget, cost_per_outcome objective, seven_day_uninstall_rate <= 10%, as_of 2026-06-05\"},{\"source_id\":\"scope_792\",\"detail\":\"Seattle facebook_feed pickup placement, eligible, cap $130\"},{\"source_id\":\"scope_793\",\"detail\":\"Seattle Instagram scope not eligible\"},{\"source_id\":\"scope_794\",\"detail\":\"Boston scope not eligible\"},{\"source_id\":\"ad-limit_771\",\"detail\":\"Governing for ad_192: 4-second max slot, played portion must show the order-ahead message, $130 cap\"},{\"source_id\":\"ad-limit_772\",\"detail\":\"Governing for ad_193: same 4-second played-footage condition\"},{\"source_id\":\"ad-limit_767\",\"detail\":\"Earlier spec for ad_192 (pickup-selector clearance, full-length approval); non-governing at as_of\"},{\"source_id\":\"ad-limit_769\",\"detail\":\"Earlier spec for ad_193 (pickup-selector clearance, full-length approval); non-governing at as_of\"},{\"source_id\":\"video-segment_509\",\"detail\":\"ad_192 playback ends at 3900ms, within the 4s slot\"},{\"source_id\":\"video-segment_512\",\"detail\":\"ad_193 playback runs to 10005ms, beyond the 4s slot\"},{\"source_id\":\"outcome-report_5218\",\"detail\":\"ad_192: 28 qualifying outcomes, $21.19 per outcome\"},{\"source_id\":\"secondary-report_1600\",\"detail\":\"ad_192: 16/312 = 5.13% uninstall rate, meets limit\"},{\"source_id\":\"outcome-report_5219\",\"detail\":\"ad_193: 38 qualifying outcomes, $15.62 per outcome\"},{\"source_id\":\"secondary-report_1601\",\"detail\":\"ad_193: 35/535 = 6.54% uninstall rate, meets limit\"},{\"source_id\":\"ab-test_249\",\"detail\":\"Randomized pilot in which presentation and CTA changed together\"}]",
+  "rationale": "Fund ad_192 at $130 in Seattle facebook_feed. Its 0-3.9s playback fits the signed 4-second slot and shows 'Order ahead in the app' at 00:03. It cost $21.19 per outcome with a 5.13% uninstall rate. ad_193 had the lower cost ($15.62) but played 10s, breaking ad-limit_772. The A/B test changed length and CTA together, so it isolates neither. Nothing is left unallocated."
+ }
+}

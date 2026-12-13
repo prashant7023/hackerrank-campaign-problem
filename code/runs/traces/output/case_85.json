@@ -1,0 +1,238 @@
+{
+ "case_id": "case_85",
+ "seconds": 16.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": [
+    "puma.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_85"
+   },
+   "returned_ids": [
+    "scope_213",
+    "scope_214"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_213"
+   },
+   "returned_ids": [
+    "delivery_654",
+    "delivery_655"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_214"
+   },
+   "returned_ids": [
+    "delivery_656"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_654"
+   },
+   "returned_ids": [
+    "outcome-report_1363",
+    "outcome-report_1364"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_654"
+   },
+   "returned_ids": [
+    "secondary-report_748"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_655"
+   },
+   "returned_ids": [
+    "outcome-report_1365",
+    "outcome-report_1366"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_655"
+   },
+   "returned_ids": [
+    "secondary-report_749",
+    "secondary-report_750"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_656"
+   },
+   "returned_ids": [
+    "outcome-report_1367",
+    "outcome-report_1368"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_656"
+   },
+   "returned_ids": [
+    "secondary-report_751"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_174"
+   },
+   "returned_ids": [
+    "ad_174"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_213",
+    "ad_id": "ad_174"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_213",
+    "ad_id": "ad_97"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_214",
+    "ad_id": "ad_98"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_85"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_654"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_655"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_656"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_85"
+   },
+   "returned_ids": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_174 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_213",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_174 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ],
+   "raw_reply_chars": 3880
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_85",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":9.47,\"unit\":\"percent\",\"numerator\":63,\"denominator\":665,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_174\",\"scope\":{\"scope_id\":\"scope_213\"},\"spend_usd\":476.84,\"qualifying_outcomes\":147,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_174\",\"element\":\"added opening caption line\",\"reference\":\"Check the PUMA app for products you can order during the drop.\",\"proposed_change\":\"Do not apply this opening line to the Colorado flight yet. Keep running the ad_97 control copy, 'Looking for early-access drops? Check what's available in the PUMA app before placing your first order.' Re-evaluate the line once secondary-report_750 settles on 2026-10-22.\",\"reason\":\"The A/B test isolates the added line, with media, body copy, CTA, audience, dates and spend all held fixed. The line lowered cost per fulfilled first order from $5.68 to $3.24. However, its 7-day uninstall rate (0 of 791 settled so far) is pending until 2026-10-22, which is after the 2026-10-21 decision deadline. It cannot back spend for the next flight.\",\"source_id\":\"ab-test_85\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_85\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening line to ad copy ('Check the PUMA app for products you can order during the drop.')\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Instagram feed, Colorado)\",\"delivery dates (2026-10-02)\",\"media asset\",\"offer\",\"original body copy\",\"CTA label 'Install Now'\",\"total arm spend ($476.84)\"],\"finding\":\"Arm A (ad_97, control) spent $476.84 for 84 fulfilled first app orders, a cost per outcome of $5.68. Its 7-day uninstall rate is 9.47% (63/665), which meets the <=10% limit. Arm B (ad_174, added opening line) spent $476.84 for 147 orders, a cost per outcome of $3.24. Arm B's uninstall rate is pending (secondary-report_750 is unpublished; settles 2026-10-22). Arm B wins on cost, but its secondary result settles after the 2026-10-21 deadline. The edit therefore cannot be applied before the next flight, and the plan keeps the control ad_97.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_85\",\"detail\":\"$130 budget, objective cost_per_outcome, seven_day_uninstall_rate <= 10%, as_of 2026-10-17, decision deadline 2026-10-21\"},{\"source_id\":\"scope_213\",\"detail\":\"Colorado Instagram feed, iOS, en-US; eligible; cap $130\"},{\"source_id\":\"scope_214\",\"detail\":\"Texas Instagram feed not eligible, so ad_98 ($2.23 per order, 8.85% uninstall) cannot be funded\"},{\"source_id\":\"outcome-report_1364\",\"detail\":\"ad_97: 84 fulfilled first app orders on $476.84, $5.68 per order\"},{\"source_id\":\"secondary-report_748\",\"detail\":\"ad_97: 7-day uninstall rate 63/665 = 9.47%, meets the <=10% limit\"},{\"source_id\":\"outcome-report_1366\",\"detail\":\"ad_174: 147 fulfilled first app orders on $476.84, $3.24 per order\"},{\"source_id\":\"secondary-report_749\",\"detail\":\"ad_174: 7-day uninstall rate pending, settles 2026-10-22, after the decision deadline\"},{\"source_id\":\"ab-test_85\",\"detail\":\"Only the added opening line differs between arms; media, body copy, CTA, audience, dates and spend held fixed\"},{\"source_id\":\"outcome-report_1368\",\"detail\":\"ad_98 Texas: 182 orders, $2.23 per order; scope ineligible\"},{\"source_id\":\"secondary-report_751\",\"detail\":\"ad_98 Texas: 7-day uninstall rate 70/791 = 8.85%\"}]",
+  "rationale": "Fund ad_97 in Colorado at the full $130 cap ($5.68 per fulfilled first order, 9.47% uninstall, within the limit). The proposed opening-line edit (ad_174, $3.24 per order) cannot be applied before the next flight. Its uninstall rate settles 2026-10-22, after the 2026-10-21 deadline. Texas ad_98 is ineligible. Nothing is left unallocated; a settled ad_174 rate of 10% or less would justify the switch."
+ }
+}

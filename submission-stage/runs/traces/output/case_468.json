@@ -1,0 +1,199 @@
+{
+ "case_id": "case_468",
+ "seconds": 15.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": [
+    "bose.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_468"
+   },
+   "returned_ids": [
+    "scope_947",
+    "scope_948"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_947"
+   },
+   "returned_ids": [
+    "delivery_1764"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_948"
+   },
+   "returned_ids": [
+    "delivery_1765"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1764"
+   },
+   "returned_ids": [
+    "outcome-report_3706",
+    "outcome-report_3707"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1764"
+   },
+   "returned_ids": [
+    "secondary-report_1833"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1765"
+   },
+   "returned_ids": [
+    "outcome-report_3708",
+    "outcome-report_3709"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1765"
+   },
+   "returned_ids": [
+    "secondary-report_1834"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_947",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad-limit_364",
+    "ad-limit_365",
+    "ad-limit_366"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_948",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad-limit_367"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1764"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1765"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_468"
+   },
+   "returned_ids": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_947",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ],
+   "raw_reply_chars": 2758
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_468",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_947\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_947\"},\"spend_usd\":804.1,\"qualifying_outcomes\":253,\"primary\":{\"name\":\"net_value\",\"value\":9821.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.76,\"unit\":\"percent\",\"numerator\":16,\"denominator\":336,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_948\"},\"spend_usd\":804.1,\"qualifying_outcomes\":187,\"primary\":{\"name\":\"net_value\",\"value\":7049.9,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.35,\"unit\":\"percent\",\"numerator\":11,\"denominator\":253,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_124\",\"element\":\"ad copy\",\"reference\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"proposed_change\":\"Remove the repeated 'Limited-edition Coastal Collection' line. Use the freed space for a local-availability cue that matches the 'Check availability' CTA.\",\"reason\":\"The duplicated line looks like an editing error. The 00:00-00:01 frame already shows 'COASTAL LIMITED-EDITION COLLECTION' on screen. No test isolates this element, so this is a hygiene fix, not a performance claim.\",\"source_id\":\"ad_124\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_468\",\"detail\":\"$155 budget; objective net_value at $42 per retained eligible Coastal order; coastal_collection_return_rate <= 8%; as_of 2026-06-18\"},{\"source_id\":\"scope_947\",\"detail\":\"New York instagram_stories, iOS, en-US, eligible, max spend $155\"},{\"source_id\":\"scope_948\",\"detail\":\"Massachusetts instagram_stories, Android, en-US, eligible, max spend $125\"},{\"source_id\":\"ad-limit_365\",\"detail\":\"Governing ad_123 limit of $155, effective 2026-06-17; availability is local and cannot be transferred\"},{\"source_id\":\"ad-limit_366\",\"detail\":\"ad_123 next release takes effect 2026-06-22, after as_of, so it cannot back today's booking\"},{\"source_id\":\"ad-limit_367\",\"detail\":\"ad_124 local backup capacity of $77, effective 2026-06-17\"},{\"source_id\":\"outcome-report_3707\",\"detail\":\"ad_123/scope_947: 253 retained eligible orders on $804.10 spend; net value $9,821.90 ($12.21 per $)\"},{\"source_id\":\"secondary-report_1833\",\"detail\":\"ad_123/scope_947 return rate 16/336 = 4.76%, meets the <= 8% limit\"},{\"source_id\":\"outcome-report_3709\",\"detail\":\"ad_124/scope_948: 187 retained eligible orders on $804.10 spend; net value $7,049.90 ($8.77 per $)\"},{\"source_id\":\"secondary-report_1834\",\"detail\":\"ad_124/scope_948 return rate 11/253 = 4.35%, meets the <= 8% limit\"},{\"source_id\":\"ad_124\",\"detail\":\"Ad copy repeats 'Limited-edition Coastal Collection'\"}]",
+  "rationale": "The full $155 goes to ad_123 in New York. It has the best confirmed net value per dollar ($12.21; returns 4.76% <= 8%) and is held by ad-limit_365. ad_124 in Massachusetts also qualifies ($8.77 per $, returns 4.35%, cap $77) but ranks lower, and no budget remains for it. The $155 release under ad-limit_366 starts 2026-06-22 and cannot be used today. Nothing is left unallocated."
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "case_id": "case_533",
+ "seconds": 18.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned_ids": [
+    "samsung.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_533"
+   },
+   "returned_ids": [
+    "scope_1442",
+    "scope_1443"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1442"
+   },
+   "returned_ids": [
+    "delivery_2451",
+    "delivery_2453"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1443"
+   },
+   "returned_ids": [
+    "delivery_2452"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2451"
+   },
+   "returned_ids": [
+    "outcome-report_5137",
+    "outcome-report_5138"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2451"
+   },
+   "returned_ids": [
+    "secondary-report_2462"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2453"
+   },
+   "returned_ids": [
+    "outcome-report_5141",
+    "outcome-report_5142"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2453"
+   },
+   "returned_ids": [
+    "secondary-report_2464"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2452"
+   },
+   "returned_ids": [
+    "outcome-report_5139",
+    "outcome-report_5140"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2452"
+   },
+   "returned_ids": [
+    "secondary-report_2463"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_728"
+   },
+   "returned_ids": [
+    "outcome-report_1057",
+    "outcome-report_1058"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_728"
+   },
+   "returned_ids": [
+    "secondary-report_590"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_729"
+   },
+   "returned_ids": [
+    "outcome-report_1059",
+    "outcome-report_1060"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_729"
+   },
+   "returned_ids": [
+    "secondary-report_591"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2064"
+   },
+   "returned_ids": [
+    "outcome-report_4337",
+    "outcome-report_4338"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2064"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2143"
+   },
+   "returned_ids": [
+    "outcome-report_4500",
+    "outcome-report_4501"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2143"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_41"
+   },
+   "returned_ids": [
+    "ad_41"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_45"
+   },
+   "returned_ids": [
+    "ad_45"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_42"
+   },
+   "returned_ids": [
+    "ad_42"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1442",
+    "ad_id": "ad_41"
+   },
+   "returned_ids": [
+    "ad-limit_605",
+    "ad-limit_606",
+    "ad-limit_608"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1443",
+    "ad_id": "ad_42"
+   },
+   "returned_ids": [
+    "ad-limit_607"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1153",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1209",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_265",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_266",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1442",
+    "ad_id": "ad_45"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2451"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2453"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2452"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_728"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_729"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2064"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2143"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_533"
+   },
+   "returned_ids": [
+    "ad_41 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_41 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_41 (campaign) video frame at 10.0s [00:10] of media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_45 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 10.0s [00:10] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_42 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_42 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-quick-share-2640137879781161.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_41",
+   "scope_id": "scope_1442",
+   "allocation_usd": 60.0
+  },
+  {
+   "ad_variant_id": "ad_42",
+   "scope_id": "scope_1443",
+   "allocation_usd": 90.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_41 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_41 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_41 (campaign) video frame at 10.0s [00:10] of media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "ad_45 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 10.0s [00:10] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_42 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_42 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-quick-share-2640137879781161.mp4"
+   ],
+   "raw_reply_chars": 3366
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_533",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1442\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1443\"},\"allocation_usd\":90}]",
+  "unallocated_budget_usd": 10,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_41\",\"scope\":{\"scope_id\":\"scope_1442\"},\"spend_usd\":1121.01,\"qualifying_outcomes\":242,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":5.56,\"unit\":\"percent\",\"numerator\":20,\"denominator\":360,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_42\",\"scope\":{\"scope_id\":\"scope_1443\"},\"spend_usd\":1121.01,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.79,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"numerator\":39,\"denominator\":585,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_45\",\"scope\":{\"scope_id\":\"scope_1442\"},\"spend_usd\":1121.01,\"qualifying_outcomes\":330,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":15,\"unit\":\"percent\",\"numerator\":105,\"denominator\":700,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_42 current cut: Quick Share workflow first shown on the tablet at 00:10\",\"ad_42 early-workflow cut: the same Quick Share screen moved to 00:00-00:03\"],\"varied\":[\"timing of the exact Quick Share workflow demo (00:10 vs 00:00-00:03)\"],\"held_fixed\":[\"ad copy 'Share photos with your friends on different phones. See how Quick Share works on the Galaxy Z Fold8.'\",\"Learn More CTA\",\"the rest of the footage and the legal disclaimer\",\"scope_1443 (Texas instagram_stories, Android, en-US, 35-44)\",\"audience language en-US\",\"success event retained_eligible_fold8_switcher_order counted after the return window\",\"eligible_fold8_return_rate measured over the same 7-day window\",\"equal spend per arm\"],\"decision_rule\":\"Switch to the early-workflow cut only if its cost per retained eligible Fold8 switcher order is lower than the current cut's, and its eligible_fold8_return_rate is <= 10%, once both have settled after the return window. Until then, it does not change today's spend.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_533\",\"detail\":\"$160 budget, objective cost_per_outcome, eligible_fold8_return_rate <= 10%, as_of 2026-03-24\"},{\"source_id\":\"scope_1442\",\"detail\":\"California instagram_stories is an eligible case scope with no scope cap\"},{\"source_id\":\"scope_1443\",\"detail\":\"Texas instagram_stories is an eligible case scope with a $135 scope cap\"},{\"source_id\":\"ad-limit_606\",\"detail\":\"Governing signed clearance of $60 for ad_41 in scope_1442, effective 2026-03-23\"},{\"source_id\":\"ad-limit_608\",\"detail\":\"$160 limit for ad_41 takes effect 2026-03-28, after as_of, so it cannot back today's booking\"},{\"source_id\":\"ad-limit_607\",\"detail\":\"Governing signed clearance of $90 for ad_42 in scope_1443\"},{\"source_id\":\"outcome-report_5138\",\"detail\":\"ad_41 in scope_1442: 242 retained orders on $1,121.01 spend, $4.63 per order\"},{\"source_id\":\"secondary-report_2462\",\"detail\":\"ad_41 return rate 5.56% (20/360), meets the 10% limit\"},{\"source_id\":\"outcome-report_5140\",\"detail\":\"ad_42 in scope_1443: 165 retained orders, $6.79 per order\"},{\"source_id\":\"secondary-report_2463\",\"detail\":\"ad_42 return rate 6.67% (39/585), meets the 10% limit\"},{\"source_id\":\"outcome-report_5142\",\"detail\":\"ad_45 in scope_1442: $3.40 per order, the cheapest\"},{\"source_id\":\"secondary-report_2464\",\"detail\":\"ad_45 return rate 15.0% (105/700) fails the 10% limit, so it cannot be funded\"}]",
+  "rationale": "Fund ad_41 in California at its $60 signed cap ($4.63/order, 5.56% returns) and ad_42 in Texas at its $90 cap ($6.79/order, 6.67% returns); $10 stays unallocated. ad_45 is rejected: it is cheaper at $3.40 but its return rate is 15% against the 10% limit. The workflow-timing test awaits approval and has no settled results, so it does not change today's spend."
+ }
+}

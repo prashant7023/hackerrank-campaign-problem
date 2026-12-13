@@ -1,0 +1,241 @@
+{
+ "case_id": "case_474",
+ "seconds": 15.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": [
+    "bose.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_474"
+   },
+   "returned_ids": [
+    "scope_231",
+    "scope_232"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_231"
+   },
+   "returned_ids": [
+    "delivery_681",
+    "delivery_682"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_232"
+   },
+   "returned_ids": [
+    "delivery_683"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_681"
+   },
+   "returned_ids": [
+    "outcome-report_1417",
+    "outcome-report_1418"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_681"
+   },
+   "returned_ids": [
+    "secondary-report_777"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_682"
+   },
+   "returned_ids": [
+    "outcome-report_1419",
+    "outcome-report_1420"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_682"
+   },
+   "returned_ids": [
+    "secondary-report_778"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_683"
+   },
+   "returned_ids": [
+    "outcome-report_1421",
+    "outcome-report_1422"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_683"
+   },
+   "returned_ids": [
+    "secondary-report_779"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_182"
+   },
+   "returned_ids": [
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_231",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_232",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_231",
+    "ad_id": "ad_182"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_474"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_681"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_682"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_683"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_474"
+   },
+   "returned_ids": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_182 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_182",
+   "scope_id": "scope_231",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_182 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ],
+   "raw_reply_chars": 3145
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_474",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"net_value\",\"value\":3725.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.61,\"unit\":\"percent\",\"numerator\":40,\"denominator\":605,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_231\"},\"spend_usd\":642.32,\"qualifying_outcomes\":176,\"primary\":{\"name\":\"net_value\",\"value\":6749.68,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":7.53,\"unit\":\"percent\",\"numerator\":56,\"denominator\":744,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_182\",\"element\":\"opening caption line\",\"reference\":\"Check availability for the Coastal Collection open earbuds first.\",\"proposed_change\":\"Apply the added opening line to the New York Instagram feed placement for the next flight. Keep the image ('Flex a cool hue' / 'Sport Open Earbuds' Coastal blue earbuds), the body copy and the 'Shop Now' CTA unchanged.\",\"reason\":\"ab-test_474 changed only this opening line. Audience, placement, dates, media, offer, body copy, CTA and spend were all held fixed. With the line, net value was $6,749.68 (176 retained orders) versus $3,725.68 (104) without it, at the same $642.32 spend. The return rate stayed under the 8% limit (7.53% vs 6.61%).\",\"source_id\":\"ab-test_474\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_474\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening line to ad copy\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement\",\"delivery dates\",\"media asset\",\"offer\",\"original body copy\",\"CTA label\",\"total arm spend\"],\"finding\":\"Arm A (ad_123, control) spent $642.32 for 104 retained Coastal orders, a net value of $3,725.68 (5.80 per $), with returns at 6.61% (40/605). Arm B (ad_182, opening line) spent $642.32 for 176 orders, a net value of $6,749.68 (10.51 per $), with returns at 7.53% (56/744). Both arms met the 8% limit. Arm B has less headroom: it could absorb 3 more returns and stay at or under 8%. Nothing is pending. The edit can be applied in New York before the next flight, and it backs funding ad_182.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_474\",\"detail\":\"$155 budget, net_value objective at $42 per retained order, return rate <= 8%, as_of 2026-06-20, deadline 2026-06-23\"},{\"source_id\":\"scope_231\",\"detail\":\"New York Instagram feed is eligible, cap $155\"},{\"source_id\":\"scope_232\",\"detail\":\"Massachusetts is not eligible, so ad_124 cannot be funded despite $8,526 net value\"},{\"source_id\":\"outcome-report_1420\",\"detail\":\"ad_182: 176 retained eligible Coastal orders\"},{\"source_id\":\"secondary-report_778\",\"detail\":\"ad_182 return rate 7.53% (56/744)\"},{\"source_id\":\"outcome-report_1418\",\"detail\":\"ad_123: 104 retained eligible Coastal orders\"},{\"source_id\":\"secondary-report_777\",\"detail\":\"ad_123 return rate 6.61% (40/605)\"},{\"source_id\":\"ab-test_474\",\"detail\":\"Isolated test of the opening caption line in New York\"},{\"source_id\":\"ad_182\",\"detail\":\"Treatment copy opens 'Check availability for the Coastal Collection open earbuds first.'\"}]",
+  "rationale": "Yes. ab-test_474 isolates the new opening line, and with it ad_182 nearly doubled net value ($6,749.68 vs $3,725.68) at equal spend, with returns at 7.53%, under the 8% limit. The full $155 New York cap goes to ad_182, leaving nothing unallocated. ad_124 is rejected because Massachusetts (scope_232) is ineligible."
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "case_id": "case_157",
+ "seconds": 23.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": [
+    "puma.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_157"
+   },
+   "returned_ids": [
+    "scope_1141",
+    "scope_1142"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1141"
+   },
+   "returned_ids": [
+    "delivery_2044",
+    "delivery_2045"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1142"
+   },
+   "returned_ids": [
+    "delivery_2046"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2044"
+   },
+   "returned_ids": [
+    "outcome-report_4294",
+    "outcome-report_4295"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2044"
+   },
+   "returned_ids": [
+    "secondary-report_2101"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2045"
+   },
+   "returned_ids": [
+    "outcome-report_4296",
+    "outcome-report_4297"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2045"
+   },
+   "returned_ids": [
+    "secondary-report_2102"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2046"
+   },
+   "returned_ids": [
+    "outcome-report_4298",
+    "outcome-report_4299"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2046"
+   },
+   "returned_ids": [
+    "secondary-report_2103"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_99"
+   },
+   "returned_ids": [
+    "ad_99"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1141",
+    "ad_id": "ad_97"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1141",
+    "ad_id": "ad_98"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1142",
+    "ad_id": "ad_99"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2044"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2045"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2046"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_157"
+   },
+   "returned_ids": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_99 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_1141",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_99 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ],
+   "raw_reply_chars": 4623
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_157",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"numerator\":24,\"denominator\":324,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1141\"},\"spend_usd\":513.18,\"qualifying_outcomes\":114,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.02,\"unit\":\"percent\",\"numerator\":24,\"denominator\":342,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_98\",\"element\":\"copy wording\",\"reference\":\"Open the app to browse what's available and place your first app order.\",\"proposed_change\":\"Ship this line unchanged. Keep both 'browse what's available' and 'first app order' visible in the placement.\",\"reason\":\"This line satisfies the placement condition requiring first app order browsing wording. Removing either phrase would break approval.\",\"source_id\":\"ad_98\"},{\"ad_variant_id\":\"ad_98\",\"element\":\"visual\",\"reference\":\"image: woman in a black/white PUMA track jacket holding a smartphone, PUMA cat logo top right\",\"proposed_change\":\"Keep the phone-in-hand browsing visual and the logo uncropped in the Instagram feed crop.\",\"reason\":\"The phone-in-hand image is the browsing visual the placement review requires. ad_97's lifestyle image has no equivalent.\",\"source_id\":\"ad_98\"},{\"ad_variant_id\":\"ad_97\",\"element\":\"copy and visual\",\"reference\":\"Check what's available in the PUMA app before placing your first order.; image: two models seated in a room with a boombox, no phone\",\"proposed_change\":\"Do not ship as-is. To qualify, change the copy to say 'first app order' and swap in an app-browsing visual.\",\"reason\":\"Both the copy and the image fail the signed placement condition, despite a passing 7.41% uninstall rate.\",\"source_id\":\"ad_97\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"first-app-order cue in opening words\",\"first-app-order cue at end of copy (current ad_98)\"],\"varied\":[\"position of the 'first app order' cue in the ad copy\"],\"held_fixed\":[\"ad_98 image (phone-in-hand)\",\"CTA Install Now\",\"scope_1141 Colorado iOS instagram_feed en-US 18-24\",\"audience language en-US\",\"success event fulfilled first app order\",\"7-day uninstall window\"],\"decision_rule\":\"Switch to the early-cue copy if its 7-day uninstall rate is lower than the current arm's, stays <= 10%, and its cost per fulfilled first app order is no higher, all settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_157\",\"detail\":\"$130 budget, cost_per_outcome objective, seven_day_uninstall_rate <= 10%, as_of 2026-10-16\"},{\"source_id\":\"scope_1141\",\"detail\":\"Colorado iOS instagram_feed, eligible, cap $130\"},{\"source_id\":\"scope_1142\",\"detail\":\"Texas scope not eligible, so ad_99 ($4.17, 7.25%) cannot be funded\"},{\"source_id\":\"outcome-report_4297\",\"detail\":\"ad_98: 114 fulfilled first app orders on $513.18 spend, $4.50 each\"},{\"source_id\":\"secondary-report_2102\",\"detail\":\"ad_98 7-day uninstall rate 24/342 = 7.02%, meets <= 10%\"},{\"source_id\":\"outcome-report_4295\",\"detail\":\"ad_97: 114 outcomes on $513.18, $4.50 each\"},{\"source_id\":\"secondary-report_2101\",\"detail\":\"ad_97 uninstall rate 24/324 = 7.41%\"},{\"source_id\":\"ad_97\",\"detail\":\"Copy says 'first order', not 'first app order'; lifestyle image has no app-browsing visual\"},{\"source_id\":\"ad_98\",\"detail\":\"Copy says 'browse what's available and place your first app order'; image shows phone in hand\"},{\"source_id\":\"delivery_2044\",\"detail\":\"ad_97 delivery in scope_1141\"},{\"source_id\":\"delivery_2045\",\"detail\":\"ad_98 delivery in scope_1141; differs from ad_97 in both copy and image, so cue position is not isolated\"}]",
+  "rationale": "Fund ad_98 with $130 in Colorado: $4.50 per fulfilled first app order, 7.02% uninstalls, and it carries the required first-app-order browsing wording and phone visual. ad_97 ties on cost but fails the placement condition; ad_99's Texas scope is ineligible. We cannot say whether an earlier cue cuts low-intent installs, because ad_97 and ad_98 differ in both copy and image; a copy-only test is proposed."
+ }
+}

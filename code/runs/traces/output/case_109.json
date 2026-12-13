@@ -1,0 +1,231 @@
+{
+ "case_id": "case_109",
+ "seconds": 20.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": [
+    "fanout.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_109"
+   },
+   "returned_ids": [
+    "scope_366",
+    "scope_367"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_366"
+   },
+   "returned_ids": [
+    "delivery_871",
+    "delivery_872"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_367"
+   },
+   "returned_ids": [
+    "delivery_873"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_871"
+   },
+   "returned_ids": [
+    "outcome-report_1758",
+    "outcome-report_1761",
+    "outcome-report_1762",
+    "outcome-report_1765"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_871"
+   },
+   "returned_ids": [
+    "secondary-report_940"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_872"
+   },
+   "returned_ids": [
+    "outcome-report_1759",
+    "outcome-report_1760"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_872"
+   },
+   "returned_ids": [
+    "secondary-report_941"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_873"
+   },
+   "returned_ids": [
+    "outcome-report_1763",
+    "outcome-report_1764"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_873"
+   },
+   "returned_ids": [
+    "secondary-report_942"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_366",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_367",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_366",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad-limit_79"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_871"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_872"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_873"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_109"
+   },
+   "returned_ids": []
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_61",
+   "scope_id": "scope_366",
+   "allocation_usd": 67.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [],
+   "raw_reply_chars": 3764
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_109",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"allocation_usd\":67}]",
+  "unallocated_budget_usd": 68,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":271.52,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.32,\"unit\":\"percent\",\"numerator\":39,\"denominator\":378,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_366\"},\"spend_usd\":322.44,\"qualifying_outcomes\":44,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":10.11,\"unit\":\"percent\",\"numerator\":36,\"denominator\":356,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_58\",\"element\":\"landing/opening destination line\",\"reference\":\"copy line: \\\"Open on the calendar\\\"\",\"proposed_change\":\"Test a revision of ad_58 that opens on the scheduled post preview instead of the calendar. Keep the CTA \\\"Schedule a test post\\\" unchanged.\",\"reason\":\"In scope_366, ad_58 ended with a settled 0 qualifying cross-posts after reconciliation, despite 378 announcements scheduled and $271.52 spent. ad_61 ran in the same scope on the same date with the same CTA, opened on \\\"Open on the scheduled post preview\\\", and got 44 outcomes at $7.33. ad_61 also adds a \\\"Scheduling checklist\\\" line, so two elements differ. Neither element can be credited until a test isolates it.\",\"source_id\":\"outcome-report_1762\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_58 current (Open on the calendar)\",\"ad_58 revised (Open on the scheduled post preview)\"],\"varied\":[\"opening destination copy line\"],\"held_fixed\":[\"CTA \\\"Schedule a test post\\\"\",\"headline\",\"no checklist line\",\"scope_366 US Eastern publishing_checklist audience\",\"en-US language\",\"desktop web\",\"success event first_confirmed_two_channel_cross_post\",\"3-day failure-rate window\"],\"decision_rule\":\"Switch ad_58 to the preview opening if the revised arm's settled confirmed two-channel cross-posts give a lower cost per outcome than the current arm, and its two_channel_publication_failure_rate stays <= 12%. Test the checklist line separately afterwards.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_109\",\"detail\":\"$135 budget, objective cost_per_outcome, two_channel_publication_failure_rate <= 12%, cutoff 2026-04-07\"},{\"source_id\":\"scope_366\",\"detail\":\"US Eastern publishing_checklist is eligible, with no scope cap\"},{\"source_id\":\"scope_367\",\"detail\":\"US Pacific is not eligible, so ad_58's 8 outcomes at $16.97 there cannot back spend\"},{\"source_id\":\"ad-limit_79\",\"detail\":\"Governing $67 ceiling for ad_61 in scope_366, effective 2026-04-06\"},{\"source_id\":\"outcome-report_1760\",\"detail\":\"ad_61 scope_366: 44 qualifying outcomes on $322.44 spend, $7.33 per outcome\"},{\"source_id\":\"secondary-report_941\",\"detail\":\"ad_61 failure rate 36/356 = 10.11%, meets the 12% limit\"},{\"source_id\":\"outcome-report_1762\",\"detail\":\"ad_58 scope_366: final reconciled count of 0, so the account-note condition for a follow-up test is met\"},{\"source_id\":\"outcome-report_1765\",\"detail\":\"Dashboard placeholder count of 0; the signed report controls\"},{\"source_id\":\"outcome-report_1758\",\"detail\":\"ad_58 scope_366: 378 announcements scheduled\"},{\"source_id\":\"secondary-report_940\",\"detail\":\"ad_58 failure rate 39/378 = 10.32%, meets the limit but has no outcomes\"},{\"source_id\":\"ad_58\",\"detail\":\"Copy: \\\"Schedule a test post / Open on the calendar\\\"\"},{\"source_id\":\"ad_61\",\"detail\":\"Copy: \\\"Schedule a test post / Open on the scheduled post preview / Scheduling checklist\\\"\"}]",
+  "rationale": "Fund ad_61 in scope_366 at its $67 governing cap: settled $7.33 per cross-post and a 10.11% failure rate. Leave $68 unallocated. ad_58 has a settled zero outcomes in scope_366, so no cost per outcome exists; per the account note, test a revised ad_58 opening later. Its 8 outcomes in scope_367 cannot be funded because that scope is ineligible."
+ }
+}

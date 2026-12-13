@@ -1,0 +1,862 @@
+{
+ "case_id": "case_27",
+ "seconds": 19.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": [
+    "bose.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_27"
+   },
+   "returned_ids": [
+    "scope_07",
+    "scope_26",
+    "scope_49",
+    "scope_120"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_07"
+   },
+   "returned_ids": [
+    "delivery_445",
+    "delivery_446",
+    "delivery_447",
+    "delivery_448"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_26"
+   },
+   "returned_ids": [
+    "delivery_437",
+    "delivery_438",
+    "delivery_439",
+    "delivery_440"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_49"
+   },
+   "returned_ids": [
+    "delivery_449",
+    "delivery_450",
+    "delivery_451",
+    "delivery_452"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_120"
+   },
+   "returned_ids": [
+    "delivery_441",
+    "delivery_442",
+    "delivery_443",
+    "delivery_444"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_445"
+   },
+   "returned_ids": [
+    "outcome-report_889",
+    "outcome-report_890"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_445"
+   },
+   "returned_ids": [
+    "secondary-report_497"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_446"
+   },
+   "returned_ids": [
+    "outcome-report_891",
+    "outcome-report_892"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_446"
+   },
+   "returned_ids": [
+    "secondary-report_498"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_447"
+   },
+   "returned_ids": [
+    "outcome-report_893",
+    "outcome-report_894"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_447"
+   },
+   "returned_ids": [
+    "secondary-report_499",
+    "secondary-report_500"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_448"
+   },
+   "returned_ids": [
+    "outcome-report_895",
+    "outcome-report_896"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_448"
+   },
+   "returned_ids": [
+    "secondary-report_501"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_437"
+   },
+   "returned_ids": [
+    "outcome-report_873",
+    "outcome-report_874"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_437"
+   },
+   "returned_ids": [
+    "secondary-report_488"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_438"
+   },
+   "returned_ids": [
+    "outcome-report_875",
+    "outcome-report_876"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_438"
+   },
+   "returned_ids": [
+    "secondary-report_489"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_439"
+   },
+   "returned_ids": [
+    "outcome-report_877",
+    "outcome-report_878"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_439"
+   },
+   "returned_ids": [
+    "secondary-report_490",
+    "secondary-report_491"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_440"
+   },
+   "returned_ids": [
+    "outcome-report_879",
+    "outcome-report_880"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_440"
+   },
+   "returned_ids": [
+    "secondary-report_492"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_449"
+   },
+   "returned_ids": [
+    "outcome-report_897",
+    "outcome-report_898"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_449"
+   },
+   "returned_ids": [
+    "secondary-report_502"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_450"
+   },
+   "returned_ids": [
+    "outcome-report_899",
+    "outcome-report_900"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_450"
+   },
+   "returned_ids": [
+    "secondary-report_503"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_451"
+   },
+   "returned_ids": [
+    "outcome-report_901",
+    "outcome-report_902"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_451"
+   },
+   "returned_ids": [
+    "secondary-report_504"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_452"
+   },
+   "returned_ids": [
+    "outcome-report_903",
+    "outcome-report_904"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_452"
+   },
+   "returned_ids": [
+    "secondary-report_505"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_441"
+   },
+   "returned_ids": [
+    "outcome-report_881",
+    "outcome-report_882"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_441"
+   },
+   "returned_ids": [
+    "secondary-report_493"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_442"
+   },
+   "returned_ids": [
+    "outcome-report_883",
+    "outcome-report_884"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_442"
+   },
+   "returned_ids": [
+    "secondary-report_494"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_443"
+   },
+   "returned_ids": [
+    "outcome-report_885",
+    "outcome-report_886"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_443"
+   },
+   "returned_ids": [
+    "secondary-report_495"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_444"
+   },
+   "returned_ids": [
+    "outcome-report_887",
+    "outcome-report_888"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_444"
+   },
+   "returned_ids": [
+    "secondary-report_496"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_125"
+   },
+   "returned_ids": [
+    "ad_125"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_126"
+   },
+   "returned_ids": [
+    "ad_126"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_126"
+   },
+   "returned_ids": [
+    "ad_126"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_125"
+   },
+   "returned_ids": [
+    "ad_125"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_125"
+   },
+   "returned_ids": [
+    "ad_125"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_126"
+   },
+   "returned_ids": [
+    "ad_126"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_125"
+   },
+   "returned_ids": [
+    "ad_125"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_126"
+   },
+   "returned_ids": [
+    "ad_126"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_07",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_120",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_26",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_49",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_07",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_120",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_26",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_49",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_07",
+    "ad_id": "ad_125"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_120",
+    "ad_id": "ad_125"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_26",
+    "ad_id": "ad_125"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_49",
+    "ad_id": "ad_125"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_07",
+    "ad_id": "ad_126"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_120",
+    "ad_id": "ad_126"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_26",
+    "ad_id": "ad_126"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_49",
+    "ad_id": "ad_126"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 16
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_445"
+   },
+   "returned_ids": [
+    "video-segment_339",
+    "video-segment_340"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_446"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_447"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_448"
+   },
+   "returned_ids": [
+    "video-segment_341",
+    "video-segment_342"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_437"
+   },
+   "returned_ids": [
+    "video-segment_331",
+    "video-segment_332"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_438"
+   },
+   "returned_ids": [
+    "video-segment_333",
+    "video-segment_334"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_439"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_440"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_449"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_450"
+   },
+   "returned_ids": [
+    "video-segment_343",
+    "video-segment_344"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_451"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_452"
+   },
+   "returned_ids": [
+    "video-segment_345",
+    "video-segment_346"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_441"
+   },
+   "returned_ids": [
+    "video-segment_335",
+    "video-segment_336"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_442"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_443"
+   },
+   "returned_ids": [
+    "video-segment_337",
+    "video-segment_338"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_444"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_27"
+   },
+   "returned_ids": [
+    "ad_124 (campaign) video frame at 0.8s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 3.6s [00:03] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_125 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_126 (campaign) video frame at 0.8s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 3.6s [00:03] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_124",
+   "scope_id": "scope_26",
+   "allocation_usd": 84.0
+  },
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_07",
+   "allocation_usd": 86.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_124 (campaign) video frame at 0.8s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 3.6s [00:03] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_125 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_126 (campaign) video frame at 0.8s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_126 (campaign) video frame at 3.6s [00:03] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ],
+   "raw_reply_chars": 3417
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_27",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_26\"},\"allocation_usd\":84},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_07\"},\"allocation_usd\":86}]",
+  "unallocated_budget_usd": 27,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_126\",\"scope\":{\"scope_id\":\"scope_26\"},\"spend_usd\":71,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"net_value\",\"value\":727,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":17.39,\"unit\":\"percent\",\"numerator\":4,\"denominator\":23,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_125\",\"scope\":{\"scope_id\":\"scope_26\"},\"spend_usd\":75,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"net_value\",\"value\":345,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":9.09,\"unit\":\"percent\",\"numerator\":1,\"denominator\":11,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_07\"},\"spend_usd\":68,\"qualifying_outcomes\":18,\"primary\":{\"name\":\"net_value\",\"value\":688,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":18.18,\"unit\":\"percent\",\"numerator\":4,\"denominator\":22,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_07\"},\"spend_usd\":52,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"net_value\",\"value\":536,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.67,\"unit\":\"percent\",\"numerator\":1,\"denominator\":15,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_26\"},\"spend_usd\":52,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"net_value\",\"value\":620,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":5.88,\"unit\":\"percent\",\"numerator\":1,\"denominator\":17,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_26\"},\"spend_usd\":70,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"net_value\",\"value\":434,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_125\",\"scope\":{\"scope_id\":\"scope_07\"},\"spend_usd\":78,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"net_value\",\"value\":384,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_126\",\"scope\":{\"scope_id\":\"scope_07\"},\"spend_usd\":74,\"qualifying_outcomes\":9,\"primary\":{\"name\":\"net_value\",\"value\":304,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":10,\"unit\":\"percent\",\"numerator\":1,\"denominator\":10,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_26\"},\"spend_usd\":52,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"net_value_if_one_credited_order_reversed\",\"value\":578,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"coastal_collection_return_rate_if_one_order_reversed\",\"value\":11.76,\"unit\":\"percent\",\"numerator\":2,\"denominator\":17,\"status\":\"projected\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_07\"},\"spend_usd\":52,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value_if_one_credited_order_reversed\",\"value\":494,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"coastal_collection_return_rate_if_one_order_reversed\",\"value\":13.33,\"unit\":\"percent\",\"numerator\":2,\"denominator\":15,\"status\":\"projected\",\"operator\":\"<=\",\"limit\":7,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_27\",\"detail\":\"$197 budget, objective net_value, $42 per retained eligible Coastal order, return rate <= 7%, as_of 2026-06-27\"},{\"source_id\":\"scope_26\",\"detail\":\"New York Facebook feed (iOS), eligible, cap $84\"},{\"source_id\":\"scope_07\",\"detail\":\"Massachusetts Facebook feed (Android 18+), eligible, cap $86\"},{\"source_id\":\"scope_49\",\"detail\":\"Massachusetts 18-24 scope is not eligible, so it is not funded\"},{\"source_id\":\"scope_120\",\"detail\":\"Madrid scope is not eligible, so it is not funded\"},{\"source_id\":\"outcome-report_876\",\"detail\":\"ad_124 in New York: 16 retained orders on $52 spend; net = 16 x $42 - $52 = $620\"},{\"source_id\":\"secondary-report_489\",\"detail\":\"ad_124 in New York: return rate 1/17 = 5.88%, meets the 7% limit\"},{\"source_id\":\"outcome-report_892\",\"detail\":\"ad_123 in Massachusetts: 14 retained orders on $52 spend; net = 14 x $42 - $52 = $536\"},{\"source_id\":\"secondary-report_498\",\"detail\":\"ad_123 in Massachusetts: return rate 1/15 = 6.67%, meets the 7% limit\"},{\"source_id\":\"secondary-report_488\",\"detail\":\"ad_126 in New York: return rate 17.39%, fails the limit\"},{\"source_id\":\"secondary-report_492\",\"detail\":\"ad_125 in New York: return rate 9.09%, fails the limit\"},{\"source_id\":\"secondary-report_490\",\"detail\":\"ad_123 in New York: return rate pending, settles 2026-06-28\"},{\"source_id\":\"secondary-report_497\",\"detail\":\"ad_124 in Massachusetts: return rate 18.18%, fails the limit\"},{\"source_id\":\"secondary-report_501\",\"detail\":\"ad_126 in Massachusetts: return rate 10%, fails the limit\"},{\"source_id\":\"secondary-report_499\",\"detail\":\"ad_125 in Massachusetts: return rate pending, settles 2026-06-28\"}]",
+  "rationale": "We fund ad_124 in New York ($84; net $620, 5.88% returns) and ad_123 in Massachusetts ($86; net $536, 6.67% returns). If one credited order were reversed, each would lose $42 ($578 and $494), and returns would exceed 7% (11.76% and 13.33%). This stress test does not change today's funding. The other variants fail the return limit or are still pending. $27 is left unallocated."
+ }
+}

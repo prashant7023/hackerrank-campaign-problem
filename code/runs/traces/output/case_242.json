@@ -1,0 +1,235 @@
+{
+ "case_id": "case_242",
+ "seconds": 20.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": [
+    "puma.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_242"
+   },
+   "returned_ids": [
+    "scope_1188",
+    "scope_1189"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1188"
+   },
+   "returned_ids": [
+    "delivery_2110",
+    "delivery_2111"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1189"
+   },
+   "returned_ids": [
+    "delivery_2112"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2110"
+   },
+   "returned_ids": [
+    "outcome-report_4432",
+    "outcome-report_4433"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2110"
+   },
+   "returned_ids": [
+    "secondary-report_2158"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2111"
+   },
+   "returned_ids": [
+    "outcome-report_4434",
+    "outcome-report_4435"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2111"
+   },
+   "returned_ids": [
+    "secondary-report_2159"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2112"
+   },
+   "returned_ids": [
+    "outcome-report_4436",
+    "outcome-report_4437"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2112"
+   },
+   "returned_ids": [
+    "secondary-report_2160"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_99"
+   },
+   "returned_ids": [
+    "ad_99"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1188",
+    "ad_id": "ad_97"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1188",
+    "ad_id": "ad_98"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1189",
+    "ad_id": "ad_99"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2110"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2111"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2112"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_242"
+   },
+   "returned_ids": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_99 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_1188",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_99 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ],
+   "raw_reply_chars": 4060
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_242",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1188\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1188\"},\"spend_usd\":567.63,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.41,\"unit\":\"percent\",\"numerator\":28,\"denominator\":378,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1188\"},\"spend_usd\":567.63,\"qualifying_outcomes\":133,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.02,\"unit\":\"percent\",\"numerator\":24,\"denominator\":342,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"early-access drop wording\",\"reference\":\"copy line: \\\"Looking for early-access drops?\\\"\",\"proposed_change\":\"Keep this opening line unchanged in the shipped creative.\",\"reason\":\"Placement approval requires early-access drop wording. Ad_97 is the only Colorado-eligible ad whose copy has it.\",\"source_id\":\"ad_97\"},{\"ad_variant_id\":\"ad_97\",\"element\":\"early-access drop visual\",\"reference\":\"image: two models in the drop apparel, red/white PUMA sneakers in the foreground, PUMA cat logo at top-left (media app-early-access-1829335934289583.jpg)\",\"proposed_change\":\"Keep the drop product visual and the PUMA logo uncropped and visible on the feed placement. Do not swap in the app-exclusive phone image.\",\"reason\":\"Placement approval requires an early-access drop visual. Ad_98 uses the generic app-exclusive phone image and does not qualify.\",\"source_id\":\"ad_97\"},{\"ad_variant_id\":\"ad_98\",\"element\":\"copy wording\",\"reference\":\"copy line: \\\"Shopping PUMA on your phone? Open the app to browse what\u2019s available and place your first app order.\\\"\",\"proposed_change\":\"Do not fund this ad under the placement review unless it is rewritten with early-access drop wording and the early-access visual.\",\"reason\":\"Its cost per outcome ($4.27) and uninstall rate (7.02%) qualify, but the copy and image lack the required early-access drop wording and visual.\",\"source_id\":\"ad_98\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_97 current copy (first-order cue at end)\",\"ad_97 copy with first-order cue moved to the opening line\"],\"varied\":[\"position of the first-order cue in the copy\"],\"held_fixed\":[\"early-access drop wording\",\"early-access image\",\"Install Now CTA\",\"scope_1188 (Colorado, Instagram feed, iOS, en-US, 18-24)\",\"success event and 7-day uninstall window\"],\"decision_rule\":\"Switch to the early-cue copy only if its seven_day_uninstall_rate is lower than the current arm's, stays <=10%, and cost per fulfilled first app order is no higher, all on settled data.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_242\",\"detail\":\"$130 budget, cost_per_outcome objective, seven_day_uninstall_rate <=10%, as_of 2026-10-16\"},{\"source_id\":\"scope_1188\",\"detail\":\"Colorado Instagram feed eligible, cap $130\"},{\"source_id\":\"scope_1189\",\"detail\":\"Texas not eligible; ad_99 cannot be funded despite $3.95 cost per outcome\"},{\"source_id\":\"outcome-report_4433\",\"detail\":\"ad_97: 133 fulfilled first app orders on $567.63 spend ($4.27 each)\"},{\"source_id\":\"secondary-report_2158\",\"detail\":\"ad_97 uninstall rate 28/378 = 7.41%, meets the limit\"},{\"source_id\":\"outcome-report_4435\",\"detail\":\"ad_98: 133 outcomes on $567.63 ($4.27 each)\"},{\"source_id\":\"secondary-report_2159\",\"detail\":\"ad_98 uninstall rate 24/342 = 7.02%, meets the limit but fails the placement creative condition\"},{\"source_id\":\"outcome-report_4437\",\"detail\":\"ad_99 outcomes in ineligible scope_1189\"},{\"source_id\":\"ad_97\",\"detail\":\"Copy opens with 'Looking for early-access drops?'; early-access image\"},{\"source_id\":\"ad_98\",\"detail\":\"Copy and image lack early-access drop wording and visual\"}]",
+  "rationale": "Fund ad_97 with $130 in Colorado. It costs $4.27 per fulfilled first order, has a 7.41% uninstall rate, and is the only eligible ad with the required early-access drop wording and visual. Ad_98 ties on cost but fails the creative condition. Ad_99 runs in ineligible Texas. No test isolates first-order cue placement, so we propose one."
+ }
+}

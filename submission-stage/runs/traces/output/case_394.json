@@ -1,0 +1,576 @@
+{
+ "case_id": "case_394",
+ "seconds": 27.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "starbucks.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_394"
+   },
+   "returned_ids": [
+    "scope_895",
+    "scope_896",
+    "scope_897"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_895"
+   },
+   "returned_ids": [
+    "delivery_1687",
+    "delivery_1688"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_896"
+   },
+   "returned_ids": [
+    "delivery_1689",
+    "delivery_1690"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_897"
+   },
+   "returned_ids": [
+    "delivery_1691",
+    "delivery_1692"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1687"
+   },
+   "returned_ids": [
+    "outcome-report_3545",
+    "outcome-report_3546"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1687"
+   },
+   "returned_ids": [
+    "secondary-report_1756"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1688"
+   },
+   "returned_ids": [
+    "outcome-report_3547",
+    "outcome-report_3548"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1688"
+   },
+   "returned_ids": [
+    "secondary-report_1757"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1689"
+   },
+   "returned_ids": [
+    "outcome-report_3549",
+    "outcome-report_3550",
+    "outcome-report_5220"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1689"
+   },
+   "returned_ids": [
+    "secondary-report_1758"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1690"
+   },
+   "returned_ids": [
+    "outcome-report_3551",
+    "outcome-report_3552",
+    "outcome-report_5221"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1690"
+   },
+   "returned_ids": [
+    "secondary-report_1759"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1691"
+   },
+   "returned_ids": [
+    "outcome-report_3553",
+    "outcome-report_3554"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1691"
+   },
+   "returned_ids": [
+    "secondary-report_1760"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1692"
+   },
+   "returned_ids": [
+    "outcome-report_3555",
+    "outcome-report_3556"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1692"
+   },
+   "returned_ids": [
+    "secondary-report_1761"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "outcome-report_1049",
+    "outcome-report_1050"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "secondary-report_586"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "outcome-report_1051",
+    "outcome-report_1052"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": [
+    "outcome-report_4661",
+    "outcome-report_4662"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": [
+    "outcome-report_4930",
+    "outcome-report_4931"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_192"
+   },
+   "returned_ids": [
+    "ad_192"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_193"
+   },
+   "returned_ids": [
+    "ad_193"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_12"
+   },
+   "returned_ids": [
+    "ad_12"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_895",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_897",
+    "ad_id": "ad_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_895",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_897",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1265",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1360",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_261",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_262",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_896",
+    "ad_id": "ad_192"
+   },
+   "returned_ids": [
+    "ad-limit_773",
+    "ad-limit_774",
+    "ad-limit_777"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_896",
+    "ad_id": "ad_193"
+   },
+   "returned_ids": [
+    "ad-limit_775",
+    "ad-limit_776",
+    "ad-limit_778"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 10
+   },
+   "returned_ids": [
+    "ab-test_394"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1687"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1688"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1689"
+   },
+   "returned_ids": [
+    "video-segment_516",
+    "video-segment_517",
+    "video-segment_518"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1690"
+   },
+   "returned_ids": [
+    "video-segment_513",
+    "video-segment_514",
+    "video-segment_515"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1691"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1692"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_394"
+   },
+   "returned_ids": [
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 6.7s [00:06] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 0.6s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 2.0s [00:02] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 1.6s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 5.2s [00:05] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_193",
+   "scope_id": "scope_896",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_13 (campaign) video frame at 0.5s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 6.7s [00:06] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 0.6s [00:00] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 2.0s [00:02] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_192 (campaign) video frame at 3.3s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 1.6s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_193 (campaign) video frame at 5.2s [00:05] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ],
+   "raw_reply_chars": 5403
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_394",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_896\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_192\",\"scope\":{\"scope_id\":\"scope_896\"},\"spend_usd\":593.44,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":21.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":5.13,\"unit\":\"percent\",\"numerator\":16,\"denominator\":312,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_193\",\"scope\":{\"scope_id\":\"scope_896\"},\"spend_usd\":593.44,\"qualifying_outcomes\":38,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.54,\"unit\":\"percent\",\"numerator\":35,\"denominator\":535,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_193\",\"element\":\"Pickup-time selector visible in the played footage\",\"reference\":\"00:05\",\"proposed_change\":\"Run the delivered full-length cut unchanged. Its played window (0-10005 ms) includes the 'Pick the time that works for you' card with the 'Pickup time 3\u20136 mins or schedule' selector and the 'ASAP in 3-6 mins' option, which the signed handoff requires.\",\"reason\":\"The governing signed handoff requires a visible working pickup-time selector in the footage that actually played, and it approves full-length presentation. ad_193's playback reached 10.0 s, so it passes.\",\"source_id\":\"ad-limit_778\"},{\"ad_variant_id\":\"ad_192\",\"element\":\"Played window ends before the pickup-time selector\",\"reference\":\"00:00-00:03\",\"proposed_change\":\"Do not traffic the 3.9 s cut in this placement. If it is reused, re-edit it so the selector card plays within the slot.\",\"reason\":\"ad_192's playback stopped at 3900 ms. It showed only 'Coffee break? We've got you.' and 'Order ahead in the app' (00:00-00:03). The selector card first appears at about 00:05-00:06, so the cut fails the signed condition. The superseded 4-second spec (ad-limit_773) no longer governs.\",\"source_id\":\"ad-limit_777\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_394\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"presentation length / played window (ad_193 full-length 0-10005 ms vs ad_192 short cut 0-3900 ms)\",\"CTA (ad_193 'Install Now' vs ad_192 'Learn More')\"],\"held_fixed\":[\"ad copy 'Order in the Starbucks app and choose a pickup time at a participating store.'\",\"same video asset\",\"eligible randomized audience\",\"Seattle instagram_feed placement\",\"delivery dates and qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Both arms spent $593.44. arm_01 (ad_193) produced 38 qualifying outcomes at $15.62 each, with a 6.54% (35/535) 7-day uninstall rate. arm_02 (ad_192) produced 28 outcomes at $21.19 each, with a 5.13% (16/312) uninstall rate. Both met the 10% limit, and nothing is pending. Length and CTA changed together, so the test credits the full package, not either element alone. ad_193 wins on cost and is also the only arm whose played footage satisfies the selector condition, so it gets the funding.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_193 current caption\",\"ad_193 caption prefixed 'On a tight break?'\"],\"varied\":[\"caption opening line only\"],\"held_fixed\":[\"full-length video with pickup-time selector cue (00:05)\",\"CTA 'Install Now'\",\"Seattle 'viewed pickup menu near work' iPhone audience\",\"instagram_feed placement\",\"offer\",\"destination\",\"attribution windows\"],\"decision_rule\":\"Switch to the 'On a tight break?' caption if its settled cost per first fulfilled attributed app order is lower than the current caption's, and its 7-day uninstall rate stays <= 10%, with both arms' windows fully settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_394\",\"detail\":\"$130 budget, cost_per_outcome objective, seven_day_uninstall_rate <= 10%, as_of 2026-06-05\"},{\"source_id\":\"scope_896\",\"detail\":\"Seattle instagram_feed is the only eligible scope, cap $130\"},{\"source_id\":\"scope_895\",\"detail\":\"Seattle facebook_feed not eligible; ad_13/ad_12 cannot be funded there\"},{\"source_id\":\"scope_897\",\"detail\":\"Boston facebook_feed not eligible\"},{\"source_id\":\"ad-limit_778\",\"detail\":\"Governing signed handoff for ad_193: selector must be visible in the played footage; full-length approved; $130 cap\"},{\"source_id\":\"ad-limit_777\",\"detail\":\"Governing signed handoff for ad_192: same selector condition applied to the played footage\"},{\"source_id\":\"outcome-report_5221\",\"detail\":\"ad_193: 38 qualifying outcomes on $593.44\"},{\"source_id\":\"secondary-report_1759\",\"detail\":\"ad_193 uninstall rate 35/535 = 6.54%\"},{\"source_id\":\"outcome-report_5220\",\"detail\":\"ad_192: 28 qualifying outcomes on $593.44\"},{\"source_id\":\"secondary-report_1758\",\"detail\":\"ad_192 uninstall rate 16/312 = 5.13%\"},{\"source_id\":\"video-segment_515\",\"detail\":\"ad_193 playback reached 7102-10005 ms, covering the selector card\"},{\"source_id\":\"video-segment_518\",\"detail\":\"ad_192 playback ended at 3900 ms, before the selector card\"},{\"source_id\":\"ab-test_394\",\"detail\":\"Randomized pilot with presentation and CTA varied together; offer, destination and audience fixed\"}]",
+  "rationale": "Fund ad_193 at $130 in Seattle instagram_feed: $15.62 per outcome with 6.54% uninstalls, and its played footage shows the pickup-time selector (00:05). Reject ad_192: it cost $21.19 per outcome, and its 0-3.9 s playback never shows the selector the signed handoff requires. The test varied length and CTA together, so neither element alone is credited. Nothing is left unallocated."
+ }
+}

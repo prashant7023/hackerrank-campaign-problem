@@ -1,0 +1,243 @@
+{
+ "case_id": "case_103",
+ "seconds": 16.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": [
+    "ramp.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_103"
+   },
+   "returned_ids": [
+    "scope_1115",
+    "scope_1116"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1115"
+   },
+   "returned_ids": [
+    "delivery_2008",
+    "delivery_2009"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1116"
+   },
+   "returned_ids": [
+    "delivery_2010"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2008"
+   },
+   "returned_ids": [
+    "outcome-report_4218",
+    "outcome-report_4219"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2008"
+   },
+   "returned_ids": [
+    "secondary-report_2071"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2009"
+   },
+   "returned_ids": [
+    "outcome-report_4220",
+    "outcome-report_4221"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2009"
+   },
+   "returned_ids": [
+    "secondary-report_2072"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2010"
+   },
+   "returned_ids": [
+    "outcome-report_4222",
+    "outcome-report_4223"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2010"
+   },
+   "returned_ids": [
+    "secondary-report_2073"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_161"
+   },
+   "returned_ids": [
+    "ad_161"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1116",
+    "ad_id": "ad_161"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1115",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad-limit_646",
+    "ad-limit_647",
+    "ad-limit_648"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1115",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad-limit_643",
+    "ad-limit_644",
+    "ad-limit_645"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2008"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2009"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2010"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_103"
+   },
+   "returned_ids": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "ad_161 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_1115",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "ad_161 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg"
+   ],
+   "raw_reply_chars": 3528
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_103",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"allocation_usd\":108}]",
+  "unallocated_budget_usd": 22,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.74,\"unit\":\"percent\",\"numerator\":11,\"denominator\":62,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_1115\"},\"spend_usd\":315.6,\"qualifying_outcomes\":24,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":13.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":16.98,\"unit\":\"percent\",\"numerator\":18,\"denominator\":106,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_55\",\"element\":\"artwork subhead\",\"reference\":\"Image subhead 'Trace changes by provider and model.'\",\"proposed_change\":\"Keep this line unchanged. It is the explicit provider-and-model tracing statement the sign-off requires.\",\"reason\":\"The governing sign-off requires the artwork to explicitly use provider and model as the tracing dimensions.\",\"source_id\":\"ad-limit_644\"},{\"ad_variant_id\":\"ad_55\",\"element\":\"CTA\",\"reference\":\"CTA 'Request a demo'\",\"proposed_change\":\"Keep 'Request a demo'. Do not swap it for 'Learn More' or 'See Details'.\",\"reason\":\"The reserved destination requires 'Request a demo'.\",\"source_id\":\"ad-limit_644\"},{\"ad_variant_id\":\"ad_54\",\"element\":\"artwork subhead and CTA\",\"reference\":\"Image subhead 'See spend by team, project or key where available.'; CTA 'Learn More'\",\"proposed_change\":\"Before any future use in this slot, rework the artwork to trace spend by provider and model and change the CTA to 'Request a demo'.\",\"reason\":\"The current artwork is the ownership-awareness version, which fails the signed provider-monitoring follow-up conditions.\",\"source_id\":\"ad-limit_647\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_103\",\"detail\":\"$130 budget, objective cost_per_outcome, qualified_demo_no_show_rate <= 20%, cutoff 2026-01-15\"},{\"source_id\":\"scope_1115\",\"detail\":\"Northeast linkedin_feed is eligible, with a $130 cap\"},{\"source_id\":\"scope_1116\",\"detail\":\"West Coast is not eligible, so ad_161 cannot be funded\"},{\"source_id\":\"ad-limit_644\",\"detail\":\"Governing limit for ad_55: $108 cap, provider/model artwork, 'Request a demo' CTA\"},{\"source_id\":\"ad-limit_647\",\"detail\":\"Governing limit for ad_54: same provider/model and 'Request a demo' conditions, which ad_54 fails\"},{\"source_id\":\"outcome-report_4221\",\"detail\":\"ad_55 produced 24 attended qualified demos on $315.60 spend, $13.15 per outcome\"},{\"source_id\":\"secondary-report_2072\",\"detail\":\"ad_55 no-show rate was 18/106 = 16.98%, within the 20% limit\"},{\"source_id\":\"outcome-report_4219\",\"detail\":\"ad_54 produced 24 outcomes, $13.15 per outcome\"},{\"source_id\":\"secondary-report_2071\",\"detail\":\"ad_54 no-show rate was 17.74%, within the limit, but the creative is ineligible\"}]",
+  "rationale": "ad_55 is funded at $108 in Northeast, which is its signed cap. It costs $13.15 per attended demo with a 16.98% no-show rate. Its artwork traces spend 'by provider and model' and its CTA is 'Request a demo', so it meets the sign-off. ad_54 is rejected because it uses team/project/key tracing and a 'Learn More' CTA. ad_161 is in an ineligible scope. $22 stays unallocated."
+ }
+}

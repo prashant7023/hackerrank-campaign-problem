@@ -1,0 +1,237 @@
+{
+ "case_id": "case_119",
+ "seconds": 21.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": [
+    "ramp.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_119"
+   },
+   "returned_ids": [
+    "scope_377",
+    "scope_378"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_377"
+   },
+   "returned_ids": [
+    "delivery_887",
+    "delivery_888"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_378"
+   },
+   "returned_ids": [
+    "delivery_889"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_887"
+   },
+   "returned_ids": [
+    "outcome-report_1795",
+    "outcome-report_1798",
+    "outcome-report_1799",
+    "outcome-report_1802"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_887"
+   },
+   "returned_ids": [
+    "secondary-report_956"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_888"
+   },
+   "returned_ids": [
+    "outcome-report_1796",
+    "outcome-report_1797"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_888"
+   },
+   "returned_ids": [
+    "secondary-report_957"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_889"
+   },
+   "returned_ids": [
+    "outcome-report_1800",
+    "outcome-report_1801"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_889"
+   },
+   "returned_ids": [
+    "secondary-report_958"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_377",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_378",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_377",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad-limit_82"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_887"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_888"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_889"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_119"
+   },
+   "returned_ids": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope_id": "scope_377",
+   "allocation_usd": 65.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ],
+   "raw_reply_chars": 4106
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_119",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_377\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": 65,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_377\"},\"spend_usd\":268.44,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":17.65,\"unit\":\"percent\",\"numerator\":27,\"denominator\":153,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_377\"},\"spend_usd\":318.78,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.63,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":18.06,\"unit\":\"percent\",\"numerator\":39,\"denominator\":216,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":20,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_54\",\"element\":\"CTA and demo framing\",\"reference\":\"CTA 'Learn More'; copy line 'Need to know which teams own your AI spend? See how Ramp Token Spend Management helps finance trace costs to the people and projects behind them.'\",\"proposed_change\":\"In the follow-up test arm, change only the CTA to 'Request a demo' and keep the ad_54 image and copy as they are.\",\"reason\":\"ad_54 produced 153 booked demos with a 17.65% no-show rate. Its settled count of attended qualifying demos is still 0, so the bookings are not turning into qualifying companies. ad_55 uses a demo CTA and recorded 30 qualifying demos. That ad also differs in headline, copy and image, so the CTA effect is not isolated and needs a test.\",\"source_id\":\"outcome-report_1799\"},{\"ad_variant_id\":\"ad_54\",\"element\":\"image subhead qualifier\",\"reference\":\"Image subhead 'See spend by team, project or key where available.'\",\"proposed_change\":\"As an idea for a later arm, replace 'where available' with an explicit line about supported providers, similar to ad_55's 'across supported providers'.\",\"reason\":\"The brief counts only companies that use supported AI providers. A vaguer qualifier may attract attendees who do not qualify. This is a hypothesis only, because no comparison isolates the subhead.\",\"source_id\":\"secondary-report_956\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_54 current (Learn More)\",\"ad_54 revised (Request a demo)\"],\"varied\":[\"CTA\"],\"held_fixed\":[\"image ai-cost-ownership\",\"ad copy\",\"scope_377 Northeast facebook_feed desktop en-US 35-44\",\"audience\",\"qualifying-outcome definition (one attended demo per qualifying company)\",\"3-day no-show window\"],\"decision_rule\":\"Switch ad_54 to the revised CTA if that arm records at least one settled attended qualified demo, keeps a cost per outcome below ad_55's $10.63 benchmark, and holds a qualified_demo_no_show_rate of 20% or less. Otherwise retire ad_54 in scope_377.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_119\",\"detail\":\"$130 budget, objective cost_per_outcome, qualified_demo_no_show_rate <= 20%, as_of 2026-01-13\"},{\"source_id\":\"scope_377\",\"detail\":\"Northeast facebook_feed is eligible and has no scope cap\"},{\"source_id\":\"scope_378\",\"detail\":\"West Coast is not eligible, so ad_54's 6 outcomes at $22.37 there cannot back spend\"},{\"source_id\":\"ad-limit_82\",\"detail\":\"ad_55 governing ceiling of $65, effective 2026-01-12\"},{\"source_id\":\"outcome-report_1797\",\"detail\":\"ad_55 scope_377: 30 qualifying demos on $318.78 spend, $10.63 per outcome\"},{\"source_id\":\"secondary-report_957\",\"detail\":\"ad_55 no-show rate 18.06% (39/216), meets the limit\"},{\"source_id\":\"outcome-report_1799\",\"detail\":\"ad_54 scope_377 final reconciled count is 0 on $268.44 spend, which triggers the account note's follow-up test condition\"},{\"source_id\":\"outcome-report_1802\",\"detail\":\"The dashboard placeholder of 0 does not control the decision; the signed report does\"},{\"source_id\":\"secondary-report_956\",\"detail\":\"ad_54 no-show rate 17.65% (27/153)\"},{\"source_id\":\"outcome-report_1795\",\"detail\":\"ad_54 had 153 booked demos\"},{\"source_id\":\"outcome-report_1801\",\"detail\":\"ad_54 West Coast had 6 outcomes\"},{\"source_id\":\"secondary-report_958\",\"detail\":\"ad_54 West Coast no-show rate 16.98%\"}]",
+  "rationale": "We fund ad_55 in Northeast at its $65 cap (ad-limit_82). It costs $10.63 per attended qualified demo with an 18.06% no-show rate. ad_54's reconciled count is zero on $268.44 spend, so its cost per outcome is unavailable and it gets no funding. Per the account note, we recommend a CTA-only follow-up test for ad_54. $65 stays unallocated."
+ }
+}

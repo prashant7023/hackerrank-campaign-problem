@@ -1,0 +1,300 @@
+{
+ "case_id": "case_541",
+ "seconds": 22.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_541"
+   },
+   "returned_ids": [
+    "scope_250",
+    "scope_251",
+    "scope_252"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_250"
+   },
+   "returned_ids": [
+    "delivery_711",
+    "delivery_712"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_251"
+   },
+   "returned_ids": [
+    "delivery_714"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_252"
+   },
+   "returned_ids": [
+    "delivery_713"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_711"
+   },
+   "returned_ids": [
+    "outcome-report_1477",
+    "outcome-report_1478"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_711"
+   },
+   "returned_ids": [
+    "secondary-report_809"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_712"
+   },
+   "returned_ids": [
+    "outcome-report_1479",
+    "outcome-report_1480"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_712"
+   },
+   "returned_ids": [
+    "secondary-report_810"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_714"
+   },
+   "returned_ids": [
+    "outcome-report_1483",
+    "outcome-report_1484"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_714"
+   },
+   "returned_ids": [
+    "secondary-report_812"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_713"
+   },
+   "returned_ids": [
+    "outcome-report_1481",
+    "outcome-report_1482"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_713"
+   },
+   "returned_ids": [
+    "secondary-report_811"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_187"
+   },
+   "returned_ids": [
+    "ad_187"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad_140"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_187"
+   },
+   "returned_ids": [
+    "ad_187"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_250",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_251",
+    "ad_id": "ad_140"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_250",
+    "ad_id": "ad_187"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_252",
+    "ad_id": "ad_187"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": [
+    "ab-test_541"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_711"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_712"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_714"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_713"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_541"
+   },
+   "returned_ids": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_187 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_187 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_187 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_250",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_187 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_187 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_187 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ],
+   "raw_reply_chars": 4494
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_541",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_250\"},\"spend_usd\":425.85,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":10.87,\"unit\":\"percent\",\"numerator\":30,\"denominator\":276,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_187\",\"scope\":{\"scope_id\":\"scope_250\"},\"spend_usd\":255.5,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.52,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":11.11,\"unit\":\"percent\",\"numerator\":30,\"denominator\":270,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_187\",\"element\":\"Added opening caption line\",\"reference\":\"Verify the assigned workflow result before finishing the exercise.\",\"proposed_change\":\"Do not roll the added line out to the Northeast cohort yet. Keep the incumbent ad_139 opening sentence until a clean in-cohort test isolates the line.\",\"reason\":\"Within scope_250 the line did not improve the primary metric: $8.52 vs $6.55 per first verified workflow. Its failure rate was also no better: 11.11% vs 10.87%. Both ads use the same video (automate-release-notes, 'Put repetitive work on auto-repeat' at 00:00-00:07), so the caption is the only creative difference.\",\"source_id\":\"ab-test_541\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_541\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening caption line: ad_187 adds 'Verify the assigned workflow result before finishing the exercise.' before the original first sentence\"],\"held_fixed\":[\"offer and CTA (Download)\",\"same media and original body copy\",\"same market, channel (youtube_in_feed) and delivery dates (2026-10-27)\"],\"finding\":\"Inconclusive for the Northeast cohort. Arm_01 (ad_139, delivery_711, scope_250): $425.85 spend, 65 verified outcomes, $6.55 per outcome, failure rate 10.87% (30/276), meets the 12% limit. Arm_02 pools two deliveries. delivery_712 is in scope_250: $255.50 spend, 30 outcomes, $8.52 per outcome, failure rate 11.11% (30/270), meets the limit. delivery_713 is in scope_252, open prospecting outside the eligibility cohort: 90 outcomes at $1.89. Pooling both gives arm_02 120 outcomes at $3.55, which falsely makes the line look better; delivery_713 must be excluded. Both arms also carry a retry invitation sent to an unlinked roster of returning workspaces. Those accounts skipped the first-install eligibility check, and their completion IDs cannot be joined to subject keys, so first-install crediting is unverifiable. On in-cohort settled data the line does not improve verified completion. Spend was also unequal ($425.85 vs $255.50). Nothing is pending. The plan stays on ad_139.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 incumbent opening line\",\"ad_187 verify-first opening line\"],\"varied\":[\"opening caption line only\"],\"held_fixed\":[\"scope_250 eligible cohort only (no scope_252 open prospecting)\",\"same video, body copy, CTA, dates\",\"equal spend per arm\",\"first-install eligibility check applied to every credited account\",\"completion IDs joinable to original subject keys; no retry or replay roster\"],\"decision_rule\":\"Switch Northeast spend to ad_187 only if its cost per first verified assigned workflow after install is lower than ad_139's, with workflow_verification_failure_rate <= 12% settled after verification closes.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_541\",\"detail\":\"$130 budget, cost_per_outcome objective, failure rate <= 12%, as_of 2026-11-14\"},{\"source_id\":\"scope_250\",\"detail\":\"Northeast eligible cohort, cap $130\"},{\"source_id\":\"scope_252\",\"detail\":\"Open prospecting outside cohort, not eligible; source of delivery_713\"},{\"source_id\":\"scope_251\",\"detail\":\"West Coast not eligible; ad_140 not fundable\"},{\"source_id\":\"outcome-report_1478\",\"detail\":\"ad_139: 65 verified outcomes, $6.55 each\"},{\"source_id\":\"secondary-report_809\",\"detail\":\"ad_139: failure rate 10.87% (30/276)\"},{\"source_id\":\"outcome-report_1480\",\"detail\":\"ad_187 in scope_250: 30 outcomes, $8.52 each\"},{\"source_id\":\"secondary-report_810\",\"detail\":\"ad_187 in scope_250: failure rate 11.11% (30/270)\"},{\"source_id\":\"outcome-report_1482\",\"detail\":\"ad_187 in scope_252: 90 outcomes, outside the cohort\"},{\"source_id\":\"ab-test_541\",\"detail\":\"Arm_02 pools delivery_713; retry roster is unlinked and lacks the first-install check\"}]",
+  "rationale": "Fund ad_139 in Northeast scope_250 at its $130 cap: $6.55 per verified workflow, 10.87% failure rate. The new opening line (ad_187) costs $8.52 in-cohort, with a 11.11% failure rate. Its pooled arm borrows out-of-cohort scope_252 results, and an unlinked retry roster contaminates both arms, so the test is inconclusive. Rerun it in-cohort with linked IDs and equal spend."
+ }
+}

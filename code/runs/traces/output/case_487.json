@@ -1,0 +1,183 @@
+{
+ "case_id": "case_487",
+ "seconds": 14.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_487"
+   },
+   "returned_ids": [
+    "scope_576"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_576"
+   },
+   "returned_ids": [
+    "delivery_1190",
+    "delivery_1191"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1190"
+   },
+   "returned_ids": [
+    "outcome-report_2488",
+    "outcome-report_2491",
+    "outcome-report_2492"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1190"
+   },
+   "returned_ids": [
+    "secondary-report_1259"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1191"
+   },
+   "returned_ids": [
+    "outcome-report_2489",
+    "outcome-report_2490"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1191"
+   },
+   "returned_ids": [
+    "secondary-report_1260"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_576",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_576",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad-limit_114"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1190"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1191"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_487"
+   },
+   "returned_ids": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_05",
+   "scope_id": "scope_576",
+   "allocation_usd": 60.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ],
+   "raw_reply_chars": 2268
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_487",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_576\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": 60,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_576\"},\"spend_usd\":89.35,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.52,\"unit\":\"percent\",\"numerator\":10,\"denominator\":105,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_576\"},\"spend_usd\":89.35,\"qualifying_outcomes\":11,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.88,\"unit\":\"percent\",\"numerator\":8,\"denominator\":81,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_05\",\"element\":\"offer clarity in copy\",\"reference\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"proposed_change\":\"Name the free wall-anchoring kit and the eligible-model check in the copy, as ad_01 does ('Check your model and request the free anchoring kit').\",\"reason\":\"The brief's outcome is an eligible kit request, but ad_05's copy never mentions the free kit or eligibility. This is an idea to test, not a proven driver. No comparison isolates copy, so no element gets credit.\",\"source_id\":\"outcome-report_2490\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_487\",\"detail\":\"$120 budget, objective cost_per_outcome, kit_eligibility_rejection_rate <= 12%, as_of 2026-01-27, deadline 2026-01-30\"},{\"source_id\":\"scope_576\",\"detail\":\"New York City Facebook feed, iOS, en-US, eligible case scope with no scope cap\"},{\"source_id\":\"outcome-report_2490\",\"detail\":\"ad_05: 11 confirmed eligible kit requests on $89.35 spend, so $8.12 per outcome. This clears the 9-outcome minimum.\"},{\"source_id\":\"secondary-report_1260\",\"detail\":\"ad_05 rejection rate is 8/81 = 9.88%, within the 12% limit\"},{\"source_id\":\"ad-limit_114\",\"detail\":\"ad_05 has a governing $60 ceiling, in effect from 2026-01-26\"},{\"source_id\":\"outcome-report_2491\",\"detail\":\"ad_01's qualification review is still open. Its outcomes are pending and settle 2026-01-31, after the deadline.\"},{\"source_id\":\"secondary-report_1259\",\"detail\":\"ad_01 rejection rate is 10/105 = 9.52%. It meets the limit, but its primary result is unsettled.\"}]",
+  "rationale": "Fund ad_05 in scope_576 at its $60 ceiling (ad-limit_114). It has 11 confirmed outcomes at $8.12 each and a 9.88% rejection rate, within the 12% limit. ad_01 is rejected because its outcomes are pending until 2026-01-31, after the deadline, despite a 9.52% rejection rate. Leave $60 unallocated; it could go to ad_01 only if its settled results qualify."
+ }
+}

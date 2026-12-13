@@ -1,0 +1,244 @@
+{
+ "case_id": "case_358",
+ "seconds": 21.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_358"
+   },
+   "returned_ids": [
+    "scope_509",
+    "scope_510"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_509"
+   },
+   "returned_ids": [
+    "delivery_1089",
+    "delivery_1090"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_510"
+   },
+   "returned_ids": [
+    "delivery_1091"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1089"
+   },
+   "returned_ids": [
+    "outcome-report_2262",
+    "outcome-report_2263",
+    "outcome-report_2266"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1089"
+   },
+   "returned_ids": [
+    "secondary-report_1158",
+    "secondary-report_2520"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1090"
+   },
+   "returned_ids": [
+    "outcome-report_2264",
+    "outcome-report_2265"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1090"
+   },
+   "returned_ids": [
+    "secondary-report_1159",
+    "secondary-report_2521"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1091"
+   },
+   "returned_ids": [
+    "outcome-report_2267",
+    "outcome-report_2268"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1091"
+   },
+   "returned_ids": [
+    "secondary-report_1160"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad_140"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_509",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_510",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_509",
+    "ad_id": "ad_140"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1089"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1090"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1091"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_358"
+   },
+   "returned_ids": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_509",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ],
+   "raw_reply_chars": 2241
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_358",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_509\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_509\"},\"spend_usd\":496,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":78.16,\"unit\":\"percent\",\"numerator\":68,\"denominator\":87,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_509\"},\"spend_usd\":496,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"correct_practice_org_share_of_workflow_starts\",\"value\":84.44,\"unit\":\"percent\",\"numerator\":76,\"denominator\":90,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":82,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_139\",\"element\":\"On-screen workspace context\",\"reference\":\"00:07-00:08\",\"proposed_change\":\"Show a visible practice-organization label or banner in the app view. The copy line 'check the result in your practice organization' is currently only in the text.\",\"reason\":\"ad_139 had the lower cost per verified workflow but failed the quality floor: 68/87 = 78.16% correct practice-org starts, against the 82% limit. Its frames show a generic repo, not the assigned practice org. This is a hypothesis to test, not an isolated finding.\",\"source_id\":\"secondary-report_2520\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_358\",\"detail\":\"$130 budget; objective cost_per_outcome; correct_practice_org_share_of_workflow_starts >= 82%; as_of 2026-11-13\"},{\"source_id\":\"scope_509\",\"detail\":\"Northeast YouTube in-feed, eligible, cap $130\"},{\"source_id\":\"scope_510\",\"detail\":\"Warsaw scope not eligible; it is not Northeast and has no secondary report\"},{\"source_id\":\"outcome-report_2265\",\"detail\":\"ad_140 Northeast: 90 verified first workflows on $496 spend, $5.51 per outcome\"},{\"source_id\":\"secondary-report_2521\",\"detail\":\"ad_140 audited correct practice-org share 76/90 = 84.44%, meets 82%\"},{\"source_id\":\"outcome-report_2263\",\"detail\":\"ad_139 Northeast: 120 outcomes, $4.13 per outcome\"},{\"source_id\":\"secondary-report_2520\",\"detail\":\"ad_139 audited correct practice-org share 68/87 = 78.16%, fails 82%\"},{\"source_id\":\"secondary-report_1159\",\"detail\":\"ad_140 verification failures 35/375 installs, so unverified starts exist in the audited population\"}]",
+  "rationale": "Funded ad_140 in Northeast scope_509 at the full $130 cap. It costs $5.51 per verified first workflow and its audited practice-org share is 84.44%, above the 82% floor. ad_139 is cheaper at $4.13 but fails the floor at 78.16%, so it is rejected. Warsaw scope_510 is ineligible. Nothing is left unallocated."
+ }
+}

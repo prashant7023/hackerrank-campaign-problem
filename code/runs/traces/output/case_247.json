@@ -1,0 +1,244 @@
+{
+ "case_id": "case_247",
+ "seconds": 15.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": [
+    "linkedin.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_247"
+   },
+   "returned_ids": [
+    "scope_451",
+    "scope_452"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_451"
+   },
+   "returned_ids": [
+    "delivery_1000",
+    "delivery_1001"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_452"
+   },
+   "returned_ids": [
+    "delivery_1002"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1000"
+   },
+   "returned_ids": [
+    "outcome-report_2055",
+    "outcome-report_2056",
+    "outcome-report_2059"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1000"
+   },
+   "returned_ids": [
+    "secondary-report_1069"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1001"
+   },
+   "returned_ids": [
+    "outcome-report_2057",
+    "outcome-report_2058"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1001"
+   },
+   "returned_ids": [
+    "secondary-report_1070"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1002"
+   },
+   "returned_ids": [
+    "outcome-report_2060",
+    "outcome-report_2061"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1002"
+   },
+   "returned_ids": [
+    "secondary-report_1071"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_451",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad-limit_731",
+    "ad-limit_732"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_452",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_451",
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad-limit_733"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1000"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1001"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1002"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_247"
+   },
+   "returned_ids": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_451",
+   "allocation_usd": 53.0
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_451",
+   "allocation_usd": 67.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ],
+   "raw_reply_chars": 2981
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_247",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_451\"},\"allocation_usd\":107}]",
+  "unallocated_budget_usd": 13,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_451\"},\"spend_usd\":590.1,\"qualifying_outcomes\":140,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":140,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.92,\"unit\":\"percent\",\"numerator\":16,\"denominator\":202,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_451\"},\"spend_usd\":590.1,\"qualifying_outcomes\":98,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":98,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.04,\"unit\":\"percent\",\"numerator\":30,\"denominator\":426,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_451\"},\"name\":\"projected_qualifying_outcomes\",\"value\":17,\"unit\":\"count\",\"status\":\"projected\",\"basis\":\"107 / 590.1 x 98 = 17.77, rounded down\",\"source_ids\":[\"ad-limit_733\",\"outcome-report_2058\",\"delivery_1001\"]},{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_451\"},\"name\":\"projected_qualifying_outcomes\",\"value\":12,\"unit\":\"count\",\"status\":\"projected\",\"basis\":\"53 / 590.1 x 140 = 12.57, rounded down\",\"source_ids\":[\"ad-limit_731\",\"outcome-report_2056\",\"delivery_1000\"]}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_247\",\"detail\":\"$120 budget, objective max_confirmed_outcomes, first_sandbox_publish_failure_rate <= 10%, as_of 2026-08-27\"},{\"source_id\":\"scope_451\",\"detail\":\"Texas linkedin_feed eligible, cap $120\"},{\"source_id\":\"scope_452\",\"detail\":\"Sydney scope not eligible; ad_131 Sydney delivery cannot be funded\"},{\"source_id\":\"ad-limit_733\",\"detail\":\"Signed indivisible ad_132 Texas block, $107 total, no partial placement; governing\"},{\"source_id\":\"ad-limit_731\",\"detail\":\"Signed indivisible ad_131 Texas block, $53 total; governing\"},{\"source_id\":\"ad-limit_732\",\"detail\":\"Provisional $59 quote superseded by the signed $53 quote\"},{\"source_id\":\"outcome-report_2058\",\"detail\":\"ad_132 Texas: 98 verified first sandbox publishes on $590.10 spend\"},{\"source_id\":\"secondary-report_1070\",\"detail\":\"ad_132 failure rate 30/426 = 7.04%, meets <=10%\"},{\"source_id\":\"outcome-report_2056\",\"detail\":\"ad_131 Texas: 140 verified first sandbox publishes on $590.10 spend\"},{\"source_id\":\"secondary-report_1069\",\"detail\":\"ad_131 failure rate 16/202 = 7.92%, meets <=10%\"},{\"source_id\":\"delivery_1001\",\"detail\":\"Historical ad_132 Texas delivery used for the projection\"},{\"source_id\":\"delivery_1000\",\"detail\":\"Historical ad_131 Texas delivery used for the projection\"}]",
+  "rationale": "Reserve the signed $107 ad_132 Texas block. It projects 17 verified first sandbox publishes (107/590.1 x 98), with a settled 7.04% failure rate. The $53 ad_131 block projects only 12, despite a better per-dollar rate (7.92% failure). Only one whole block is allowed, and Sydney is ineligible. The remaining $13 stays unallocated."
+ }
+}

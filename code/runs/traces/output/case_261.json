@@ -1,0 +1,243 @@
+{
+ "case_id": "case_261",
+ "seconds": 15.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_261"
+   },
+   "returned_ids": [
+    "scope_804",
+    "scope_805"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_804"
+   },
+   "returned_ids": [
+    "delivery_1551",
+    "delivery_1552"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_805"
+   },
+   "returned_ids": [
+    "delivery_1553"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1551"
+   },
+   "returned_ids": [
+    "outcome-report_3261",
+    "outcome-report_3262",
+    "outcome-report_3267"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1551"
+   },
+   "returned_ids": [
+    "secondary-report_1620"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1552"
+   },
+   "returned_ids": [
+    "outcome-report_3263",
+    "outcome-report_3264"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1552"
+   },
+   "returned_ids": [
+    "secondary-report_1621"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1553"
+   },
+   "returned_ids": [
+    "outcome-report_3265",
+    "outcome-report_3266"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1553"
+   },
+   "returned_ids": [
+    "secondary-report_1622"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_804",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad-limit_234"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_804",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad-limit_235"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_805",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1551"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1552"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1553"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_261"
+   },
+   "returned_ids": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_05",
+   "scope_id": "scope_804",
+   "allocation_usd": 60.0
+  },
+  {
+   "ad_variant_id": "ad_05",
+   "scope_id": "scope_805",
+   "allocation_usd": 35.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ],
+   "raw_reply_chars": 2384
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_261",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_804\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_805\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 25,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_804\"},\"spend_usd\":328.35,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.46,\"unit\":\"percent\",\"numerator\":70,\"denominator\":740,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_804\"},\"spend_usd\":328.35,\"qualifying_outcomes\":105,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.38,\"unit\":\"percent\",\"numerator\":45,\"denominator\":480,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_805\"},\"spend_usd\":348.9,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.73,\"unit\":\"percent\",\"numerator\":55,\"denominator\":565,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_261\",\"detail\":\"$120 budget, objective cost_per_outcome, kit_eligibility_rejection_rate <= 12%, cutoff 2026-01-28\"},{\"source_id\":\"scope_804\",\"detail\":\"New York City google_display, eligible, cap $60\"},{\"source_id\":\"scope_805\",\"detail\":\"Chicago google_display, eligible, cap $35, no ad-specific limit\"},{\"source_id\":\"ad-limit_235\",\"detail\":\"ad_05 in scope_804 placement approval, max $60, effective 2026-01-27 (in effect by as_of)\"},{\"source_id\":\"ad-limit_234\",\"detail\":\"ad_01 in scope_804 placement approval, max $60, effective 2026-01-27\"},{\"source_id\":\"outcome-report_3267\",\"detail\":\"The planning deck credits 105 outcomes to ad_01 across two delivery records. This is a planning attribution, not a fulfillment-confirmed count.\"},{\"source_id\":\"outcome-report_3262\",\"detail\":\"At delivery level, ad_01 in scope_804 had 75 confirmed eligible kit requests on $328.35 of spend, or $4.38 per outcome.\"},{\"source_id\":\"secondary-report_1620\",\"detail\":\"ad_01 scope_804 rejection rate 70/740 = 9.46%, meets the <=12% limit\"},{\"source_id\":\"outcome-report_3264\",\"detail\":\"At delivery level, the 105 confirmed requests belong to ad_05 in scope_804, on $328.35 of spend, or $3.13 per outcome.\"},{\"source_id\":\"secondary-report_1621\",\"detail\":\"ad_05 scope_804 rejection rate 45/480 = 9.38%, meets the limit\"},{\"source_id\":\"outcome-report_3266\",\"detail\":\"ad_05 scope_805: 60 confirmed requests on $348.90, $5.81 per outcome\"},{\"source_id\":\"secondary-report_1622\",\"detail\":\"ad_05 scope_805 rejection rate 55/565 = 9.73%, meets the limit\"}]",
+  "rationale": "The deck credits ad_01 with 105 requests, but delivery-level fulfillment reports put those 105 on ad_05 ($3.13 per outcome). ad_01 confirmed 75 ($4.38). Fund ad_05 at $60 in New York City and $35 in Chicago ($5.81, the only Chicago option), filling each approved cap. All rejection rates are at or below 9.73%, under the 12% limit. $25 stays unallocated because no further approved room exists."
+ }
+}

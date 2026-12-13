@@ -1,0 +1,265 @@
+{
+ "case_id": "case_435",
+ "seconds": 32.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned_ids": [
+    "amazon.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_435"
+   },
+   "returned_ids": [
+    "scope_1289",
+    "scope_1290"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1289"
+   },
+   "returned_ids": [
+    "delivery_2249",
+    "delivery_2250"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1290"
+   },
+   "returned_ids": [
+    "delivery_2251"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2249"
+   },
+   "returned_ids": [
+    "outcome-report_4726",
+    "outcome-report_4727",
+    "outcome-report_5276"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2249"
+   },
+   "returned_ids": [
+    "secondary-report_2275"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2250"
+   },
+   "returned_ids": [
+    "outcome-report_4728",
+    "outcome-report_4729",
+    "outcome-report_5277"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2250"
+   },
+   "returned_ids": [
+    "secondary-report_2276"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2251"
+   },
+   "returned_ids": [
+    "outcome-report_4730",
+    "outcome-report_4731"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2251"
+   },
+   "returned_ids": [
+    "secondary-report_2277"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_221"
+   },
+   "returned_ids": [
+    "ad_221"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_220"
+   },
+   "returned_ids": [
+    "ad_220"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_83"
+   },
+   "returned_ids": [
+    "ad_83"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1289",
+    "ad_id": "ad_220"
+   },
+   "returned_ids": [
+    "ad-limit_943",
+    "ad-limit_944",
+    "ad-limit_946"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1289",
+    "ad_id": "ad_221"
+   },
+   "returned_ids": [
+    "ad-limit_941",
+    "ad-limit_942",
+    "ad-limit_945"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1290",
+    "ad_id": "ad_83"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_435"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2249"
+   },
+   "returned_ids": [
+    "video-segment_621",
+    "video-segment_622",
+    "video-segment_623"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2250"
+   },
+   "returned_ids": [
+    "video-segment_624",
+    "video-segment_625",
+    "video-segment_626"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2251"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_435"
+   },
+   "returned_ids": [
+    "ad_221 (campaign) video frame at 5.8s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_221 (campaign) video frame at 7.8s [00:07] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_221 (campaign) video frame at 9.7s [00:09] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_220 (campaign) video frame at 5.8s [00:05] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_220 (campaign) video frame at 7.8s [00:07] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_220 (campaign) video frame at 9.7s [00:09] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_83 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_83 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_220",
+   "scope_id": "scope_1289",
+   "allocation_usd": 160.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_221 (campaign) video frame at 5.8s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_221 (campaign) video frame at 7.8s [00:07] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_221 (campaign) video frame at 9.7s [00:09] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_220 (campaign) video frame at 5.8s [00:05] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_220 (campaign) video frame at 7.8s [00:07] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_220 (campaign) video frame at 9.7s [00:09] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_83 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_83 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+   ],
+   "raw_reply_chars": 5535
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_435",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_221\",\"scope\":{\"scope_id\":\"scope_1289\"},\"spend_usd\":664.08,\"qualifying_outcomes\":82,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"numerator\":24,\"denominator\":376,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_220\",\"scope\":{\"scope_id\":\"scope_1289\"},\"spend_usd\":664.08,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"numerator\":32,\"denominator\":432,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_220\",\"element\":\"Served playback window (solo kitchen-counter sequence)\",\"reference\":\"00:05-00:10\",\"proposed_change\":\"Keep this as the approved Atlanta cut. Traffic only the fiber-staples master in this placement.\",\"reason\":\"The served window matches the solo kitchen-counter condition in the governing handoff. At 00:05 a woman sits alone at a wooden counter with a white mug. At 00:07 a man stands alone at the counter holding a green smoothie. At 00:09 the woman is alone with the mug again. No family table appears.\",\"source_id\":\"ad-limit_946\"},{\"ad_variant_id\":\"ad_221\",\"element\":\"Served playback window (family table footage)\",\"reference\":\"00:05-00:10\",\"proposed_change\":\"Do not traffic this cut in the pantry-restock placement. Keep it for the separately booked family-table slot.\",\"reason\":\"From 00:05 to 00:10 the served window shows a shared family table: a woman with two girls in jerseys, sandwiches, fruit and juice boxes. The governing handoff says the family table version cannot substitute. This is the same feeding-a-household master that ad_83 uses.\",\"source_id\":\"ad-limit_945\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_435\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Video master and served footage: arm_01/ad_221 shows the family meal table (feeding-a-household); arm_02/ad_220 shows the solo kitchen-counter sequence (fiber-staples)\"],\"held_fixed\":[\"Caption 'Check delivery for your ZIP code before building your first Amazon Grocery basket.'\",\"CTA Shop Now\",\"Eligible randomized audience\",\"Atlanta instagram_feed placement\",\"Delivery dates\",\"Qualifying cohort\",\"Offer\",\"Destination\"],\"finding\":\"Results: arm_02 (ad_220) spent $664.08 for 110 fulfilled first orders, $6.04 each, with 7.41% substitution (32/432). arm_01 (ad_221) spent $664.08 for 82 orders, $8.10 each, with 6.38% substitution (24/376). Both arms met the 10% limit and both are settled; nothing is pending. Supporting signals: carts started 324 vs 282, and CTA clicks in the 4.9-10.5s window 199 vs 168, with similar retention (about 55%). Plan impact: the footage is the only change, so the solo-counter cue earns credit. ad_220 is cheapest and is the only compliant cut, so it gets the full $160.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: current ZIP-check caption\",\"B: delivery-slot caption ('See open delivery slots for your ZIP before your first Amazon Grocery basket.')\"],\"varied\":[\"Caption copy line\"],\"held_fixed\":[\"ad_220 solo kitchen-counter footage in the served 00:05-00:10 window\",\"Audience: shoppers checking slots\",\"Atlanta instagram_feed tablet placement\",\"Offer\",\"Destination\",\"CTA Shop Now\",\"Randomized assignment and counting each eligible customer's first paid, fulfilled order once\"],\"decision_rule\":\"Switch to B only if, after orders settle, B's cost per fulfilled eligible first grocery order is lower than A's and B's substitution rate stays <= 10%. Otherwise keep A.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_435\",\"detail\":\"$160 budget, cost_per_outcome objective, substitution_rate <= 10%, as_of 2026-07-03\"},{\"source_id\":\"scope_1289\",\"detail\":\"Atlanta instagram_feed is eligible, cap $160\"},{\"source_id\":\"scope_1290\",\"detail\":\"Chicago is ineligible, so ad_83 cannot be funded\"},{\"source_id\":\"ad-limit_946\",\"detail\":\"Governing signed handoff: the placement requires the solo kitchen-counter sequence, applied to the footage that actually played; cap $160 for ad_220\"},{\"source_id\":\"ad-limit_945\",\"detail\":\"Governing handoff for ad_221: the family table version cannot substitute\"},{\"source_id\":\"ad-limit_943\",\"detail\":\"Superseded meal-table preliminary spec, not governing\"},{\"source_id\":\"outcome-report_5277\",\"detail\":\"ad_220: 110 fulfilled first orders on $664.08, $6.04 each\"},{\"source_id\":\"secondary-report_2276\",\"detail\":\"ad_220 substitution 7.41% (32/432)\"},{\"source_id\":\"outcome-report_5276\",\"detail\":\"ad_221: 82 orders, $8.10 each\"},{\"source_id\":\"secondary-report_2275\",\"detail\":\"ad_221 substitution 6.38% (24/376)\"},{\"source_id\":\"ab-test_435\",\"detail\":\"Randomized pilot; presentation (footage) was the varied element\"},{\"source_id\":\"video-segment_624\",\"detail\":\"ad_220 played the 4.9-6.7s window\"},{\"source_id\":\"video-segment_626\",\"detail\":\"ad_220 played the 8.9-10.5s window and retained 5996 playbacks\"},{\"source_id\":\"video-segment_621\",\"detail\":\"ad_221 served the family-table window starting at 4.9s\"}]",
+  "rationale": "Fund ad_220 in Atlanta with the full $160. Its solo kitchen-counter footage (00:05-00:10) meets the governing handoff, at $6.04 per fulfilled first order and 7.41% substitution. ad_221 is rejected: it costs $8.10 per order, and its 00:05-00:10 family-table footage cannot substitute in this placement. Chicago is ineligible, so ad_83 is not funded. Nothing is left unallocated."
+ }
+}

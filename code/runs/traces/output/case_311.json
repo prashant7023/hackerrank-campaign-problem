@@ -1,0 +1,183 @@
+{
+ "case_id": "case_311",
+ "seconds": 14.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": [
+    "linkedin.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_311"
+   },
+   "returned_ids": [
+    "scope_486"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_486"
+   },
+   "returned_ids": [
+    "delivery_1054",
+    "delivery_1055"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1054"
+   },
+   "returned_ids": [
+    "outcome-report_2180",
+    "outcome-report_2183",
+    "outcome-report_2184"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1054"
+   },
+   "returned_ids": [
+    "secondary-report_1123"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1055"
+   },
+   "returned_ids": [
+    "outcome-report_2181",
+    "outcome-report_2182"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1055"
+   },
+   "returned_ids": [
+    "secondary-report_1124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_486",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_486",
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad-limit_102"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1054"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1055"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_311"
+   },
+   "returned_ids": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_486",
+   "allocation_usd": 60.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ],
+   "raw_reply_chars": 2456
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_311",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": 60,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_486\"},\"spend_usd\":104.7,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.28,\"unit\":\"percent\",\"numerator\":11,\"denominator\":151,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_486\"},\"spend_usd\":104.7,\"qualifying_outcomes\":10,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.14,\"unit\":\"percent\",\"numerator\":7,\"denominator\":86,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"headline image text vs. ad copy\",\"reference\":\"Image 1 overlay 'Cut the bull$pend.' vs. copy line 'New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.'\",\"proposed_change\":\"Before scaling ad_131, align the image headline with the beginner sandbox message, or align the copy with the bullspend hook.\",\"reason\":\"The overlay and the copy carry different messages. No comparison isolates either one, so this is a consistency fix and gives no performance credit. ad_131's outcome count is still pending.\",\"source_id\":\"outcome-report_2183\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_311\",\"detail\":\"$120 budget, cost_per_outcome objective, first_sandbox_publish_failure_rate <= 10%, as_of 2026-08-25, deadline 2026-08-28\"},{\"source_id\":\"scope_486\",\"detail\":\"Texas linkedin_feed, en-US, eligible, max spend $120\"},{\"source_id\":\"ad-limit_102\",\"detail\":\"ad_132 ceiling $60, effective 2026-08-24 and in effect at as_of; this is the governing limit\"},{\"source_id\":\"outcome-report_2182\",\"detail\":\"ad_132: 10 confirmed verified first sandbox publishes on $104.70 spend, $10.47 per outcome; clears the 8-outcome minimum\"},{\"source_id\":\"secondary-report_1124\",\"detail\":\"ad_132 publish failure rate 7/86 = 8.14%, meets the 10% limit\"},{\"source_id\":\"outcome-report_2183\",\"detail\":\"ad_131 outcome count pending; qualification review settles 2026-08-29, after the 2026-08-28 deadline\"},{\"source_id\":\"secondary-report_1123\",\"detail\":\"ad_131 failure rate 11/151 = 7.28% meets the limit, but the primary result is unsettled\"},{\"source_id\":\"ad_132\",\"detail\":\"Copy 'Smells a lot like bullspend' matches the 'Cut the bull$pend.' creative; no signed creative condition is breached\"}]",
+  "rationale": "We cannot commit all $120. We fund ad_132 in scope_486 with $60, its governing ad-limit_102 ceiling. It has 10 confirmed publishes at $10.47 each and an 8.14% failure rate, which is within the 10% limit. ad_131 is unfunded because its outcomes stay pending until 2026-08-29, after the deadline. The remaining $60 is unallocated until ad_131 settles or ad_132's ceiling is raised."
+ }
+}

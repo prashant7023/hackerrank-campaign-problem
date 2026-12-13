@@ -1,0 +1,823 @@
+{
+ "case_id": "case_13",
+ "seconds": 17.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": [
+    "ramp.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_13"
+   },
+   "returned_ids": [
+    "scope_25",
+    "scope_60",
+    "scope_105",
+    "scope_112"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_25"
+   },
+   "returned_ids": [
+    "delivery_209",
+    "delivery_210",
+    "delivery_211",
+    "delivery_212"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_60"
+   },
+   "returned_ids": [
+    "delivery_205",
+    "delivery_206",
+    "delivery_207",
+    "delivery_208"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_105"
+   },
+   "returned_ids": [
+    "delivery_201",
+    "delivery_202",
+    "delivery_203",
+    "delivery_204"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_112"
+   },
+   "returned_ids": [
+    "delivery_213",
+    "delivery_214",
+    "delivery_215",
+    "delivery_216"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_209"
+   },
+   "returned_ids": [
+    "outcome-report_417",
+    "outcome-report_418"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_209"
+   },
+   "returned_ids": [
+    "secondary-report_233"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_210"
+   },
+   "returned_ids": [
+    "outcome-report_419",
+    "outcome-report_420"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_210"
+   },
+   "returned_ids": [
+    "secondary-report_234"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_211"
+   },
+   "returned_ids": [
+    "outcome-report_421",
+    "outcome-report_422"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_211"
+   },
+   "returned_ids": [
+    "secondary-report_235",
+    "secondary-report_236"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_212"
+   },
+   "returned_ids": [
+    "outcome-report_423",
+    "outcome-report_424"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_212"
+   },
+   "returned_ids": [
+    "secondary-report_237"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_205"
+   },
+   "returned_ids": [
+    "outcome-report_409",
+    "outcome-report_410"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_205"
+   },
+   "returned_ids": [
+    "secondary-report_229"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_206"
+   },
+   "returned_ids": [
+    "outcome-report_411",
+    "outcome-report_412"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_206"
+   },
+   "returned_ids": [
+    "secondary-report_230"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_207"
+   },
+   "returned_ids": [
+    "outcome-report_413",
+    "outcome-report_414"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_207"
+   },
+   "returned_ids": [
+    "secondary-report_231"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_208"
+   },
+   "returned_ids": [
+    "outcome-report_415",
+    "outcome-report_416"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_208"
+   },
+   "returned_ids": [
+    "secondary-report_232"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_201"
+   },
+   "returned_ids": [
+    "outcome-report_401",
+    "outcome-report_402"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_201"
+   },
+   "returned_ids": [
+    "secondary-report_224"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_202"
+   },
+   "returned_ids": [
+    "outcome-report_403",
+    "outcome-report_404"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_202"
+   },
+   "returned_ids": [
+    "secondary-report_225"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_203"
+   },
+   "returned_ids": [
+    "outcome-report_405",
+    "outcome-report_406"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_203"
+   },
+   "returned_ids": [
+    "secondary-report_226",
+    "secondary-report_227"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_204"
+   },
+   "returned_ids": [
+    "outcome-report_407",
+    "outcome-report_408"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_204"
+   },
+   "returned_ids": [
+    "secondary-report_228"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_213"
+   },
+   "returned_ids": [
+    "outcome-report_425",
+    "outcome-report_426"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_213"
+   },
+   "returned_ids": [
+    "secondary-report_238"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_214"
+   },
+   "returned_ids": [
+    "outcome-report_427",
+    "outcome-report_428"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_214"
+   },
+   "returned_ids": [
+    "secondary-report_239"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_215"
+   },
+   "returned_ids": [
+    "outcome-report_429",
+    "outcome-report_430"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_215"
+   },
+   "returned_ids": [
+    "secondary-report_240"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_216"
+   },
+   "returned_ids": [
+    "outcome-report_431",
+    "outcome-report_432"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_216"
+   },
+   "returned_ids": [
+    "secondary-report_241"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_56"
+   },
+   "returned_ids": [
+    "ad_56"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_57"
+   },
+   "returned_ids": [
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_56"
+   },
+   "returned_ids": [
+    "ad_56"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_57"
+   },
+   "returned_ids": [
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_57"
+   },
+   "returned_ids": [
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_56"
+   },
+   "returned_ids": [
+    "ad_56"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_56"
+   },
+   "returned_ids": [
+    "ad_56"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_57"
+   },
+   "returned_ids": [
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_105",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_112",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_25",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_60",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_105",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_112",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_25",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_60",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_105",
+    "ad_id": "ad_56"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_112",
+    "ad_id": "ad_56"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_25",
+    "ad_id": "ad_56"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_60",
+    "ad_id": "ad_56"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_105",
+    "ad_id": "ad_57"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_112",
+    "ad_id": "ad_57"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_25",
+    "ad_id": "ad_57"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_60",
+    "ad_id": "ad_57"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 16
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_209"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_210"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_211"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_212"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_205"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_206"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_207"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_208"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_201"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_202"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_203"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_204"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_213"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_214"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_215"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_216"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_13"
+   },
+   "returned_ids": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "ad_56 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_57 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "ad_56 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_57 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ],
+   "raw_reply_chars": 3094
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_13",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": 200,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_57\",\"scope\":{\"scope_id\":\"scope_105\"},\"spend_usd\":75,\"qualifying_outcomes\":16,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.69,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":25,\"unit\":\"percent\",\"numerator\":5,\"denominator\":20,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_56\",\"scope\":{\"scope_id\":\"scope_105\"},\"spend_usd\":65,\"qualifying_outcomes\":8,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_25\"},\"spend_usd\":79,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_56\",\"scope\":{\"scope_id\":\"scope_25\"},\"spend_usd\":72,\"qualifying_outcomes\":9,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_57\",\"scope\":{\"scope_id\":\"scope_25\"},\"spend_usd\":55,\"qualifying_outcomes\":7,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.86,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":null}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_105\"},\"spend_usd\":77,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":28.57,\"unit\":\"percent\",\"numerator\":4,\"denominator\":14,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_105\"},\"spend_usd\":60,\"qualifying_outcomes\":7,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":25,\"unit\":\"percent\",\"numerator\":2,\"denominator\":8,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_25\"},\"spend_usd\":79,\"qualifying_outcomes\":12,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.58,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"qualified_demo_no_show_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":15,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_13\",\"detail\":\"Budget is $200 with objective cost_per_outcome. Limit is qualified_demo_no_show_rate <= 15%. as_of is 2026-01-19 and the decision deadline is 2026-01-22.\"},{\"source_id\":\"scope_105\",\"detail\":\"Northeast facebook_feed is eligible, with a $69 cap.\"},{\"source_id\":\"scope_25\",\"detail\":\"West Coast facebook_feed is eligible, with an $85 cap.\"},{\"source_id\":\"scope_60\",\"detail\":\"Northeast instagram_reels is not eligible. Its passing no-show rates (ad_54 4.17%, ad_55 5.56%, ad_57 4.76%) cannot be funded.\"},{\"source_id\":\"scope_112\",\"detail\":\"West Coast instagram_reels is not eligible. Its passing no-show rates (ad_55 4.76%, ad_56 4.17%, ad_57 6.25%) cannot be funded.\"},{\"source_id\":\"secondary-report_224\",\"detail\":\"Northeast block: ad_57 in scope_105 has a 25% no-show rate (5/20), which fails the 15% limit. Its cost per demo is $4.69 (outcome-report_402).\"},{\"source_id\":\"secondary-report_225\",\"detail\":\"Northeast block: ad_55 in scope_105 has a 28.57% no-show rate (4/14), which fails the limit. Its cost per demo is $5.92 (outcome-report_404).\"},{\"source_id\":\"secondary-report_228\",\"detail\":\"Northeast block: ad_54 in scope_105 has a 25% no-show rate (2/8), which fails the limit. Its cost per demo is $8.57 (outcome-report_408).\"},{\"source_id\":\"secondary-report_226\",\"detail\":\"Pending Northeast candidate: ad_56 in scope_105. No-show data is pending on a denominator of 9 and settles 2026-01-20, before the 2026-01-22 deadline. It clears only with at most 1 no-show (1/9 = 11.1%); 2 no-shows gives 22.2%. secondary-report_227 is not yet published.\"},{\"source_id\":\"outcome-report_406\",\"detail\":\"ad_56 in scope_105 has 8 attended qualified demos on $65 spend, a cost of $8.12 per demo.\"},{\"source_id\":\"secondary-report_233\",\"detail\":\"West Coast block: ad_54 in scope_25 has no-show data pending until 2026-01-23, after the deadline. It costs $5.64 per demo (outcome-report_418).\"},{\"source_id\":\"secondary-report_234\",\"detail\":\"West Coast block: ad_55 in scope_25 has no-show data pending until 2026-01-23. It costs $6.58 per demo (outcome-report_420).\"},{\"source_id\":\"secondary-report_235\",\"detail\":\"West Coast block: ad_56 in scope_25 has no-show data pending until 2026-01-23. It costs $8.00 per demo (outcome-report_422).\"},{\"source_id\":\"secondary-report_237\",\"detail\":\"West Coast block: ad_57 in scope_25 has no-show data pending until 2026-01-23. It costs $7.86 per demo (outcome-report_424).\"}]",
+  "rationale": "Commit $0 today; all $200 stays unallocated. Northeast scope_105: ad_57, ad_55 and ad_54 have settled no-show rates of 25%, 28.57% and 25%, all above 15%. West Coast scope_25: every no-show report settles 2026-01-23, after the deadline. Revisit ad_56/scope_105 when it settles 2026-01-20: it needs at most 1 no-show of 9 (11.1%), which would fund up to $69."
+ }
+}

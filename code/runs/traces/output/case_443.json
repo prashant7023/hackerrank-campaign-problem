@@ -1,0 +1,195 @@
+{
+ "case_id": "case_443",
+ "seconds": 13.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": [
+    "draftkings.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_443"
+   },
+   "returned_ids": [
+    "scope_923",
+    "scope_924"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_923"
+   },
+   "returned_ids": [
+    "delivery_1725"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_924"
+   },
+   "returned_ids": [
+    "delivery_1726"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1725"
+   },
+   "returned_ids": [
+    "outcome-report_3625",
+    "outcome-report_3626"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1725"
+   },
+   "returned_ids": [
+    "secondary-report_1794"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1726"
+   },
+   "returned_ids": [
+    "outcome-report_3627",
+    "outcome-report_3628"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1726"
+   },
+   "returned_ids": [
+    "secondary-report_1795"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_63"
+   },
+   "returned_ids": [
+    "ad_63"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_64"
+   },
+   "returned_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_923",
+    "ad_id": "ad_63"
+   },
+   "returned_ids": [
+    "ad-limit_346",
+    "ad-limit_347",
+    "ad-limit_348"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_924",
+    "ad_id": "ad_64"
+   },
+   "returned_ids": [
+    "ad-limit_349"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1725"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1726"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_443"
+   },
+   "returned_ids": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_63",
+   "scope_id": "scope_923",
+   "allocation_usd": 140.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ],
+   "raw_reply_chars": 2182
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_443",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_923\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_923\"},\"spend_usd\":986.15,\"qualifying_outcomes\":231,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.27,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":2.54,\"unit\":\"percent\",\"numerator\":18,\"denominator\":708,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_64\",\"scope\":{\"scope_id\":\"scope_924\"},\"spend_usd\":986.15,\"qualifying_outcomes\":165,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":1.92,\"unit\":\"percent\",\"numerator\":18,\"denominator\":936,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_443\",\"detail\":\"$140 budget, objective cost_per_outcome, install_eligibility_rejection_rate <= 5%, as_of 2026-09-16, decision deadline 2026-09-18\"},{\"source_id\":\"scope_923\",\"detail\":\"Designated area A, Facebook feed, iOS, eligible, scope cap $140\"},{\"source_id\":\"scope_924\",\"detail\":\"Designated area B, Facebook feed, Android, eligible, scope cap $140\"},{\"source_id\":\"outcome-report_3626\",\"detail\":\"ad_63 in scope_923: 231 eligible attributed first app opens on $986.15 spend, $4.27 per outcome, confirmed\"},{\"source_id\":\"secondary-report_1794\",\"detail\":\"ad_63 rejection rate 18/708 = 2.54%, meets the <=5% limit\"},{\"source_id\":\"outcome-report_3625\",\"detail\":\"ad_63 funnel: 708 eligible app installs\"},{\"source_id\":\"outcome-report_3628\",\"detail\":\"ad_64 in scope_924: 165 first app opens on $986.15 spend, $5.98 per outcome, confirmed\"},{\"source_id\":\"secondary-report_1795\",\"detail\":\"ad_64 rejection rate 18/936 = 1.92%, meets the limit\"},{\"source_id\":\"outcome-report_3627\",\"detail\":\"ad_64 funnel: 936 eligible app installs\"},{\"source_id\":\"ad-limit_347\",\"detail\":\"Governing $140 cap for ad_63, effective 2026-09-15; local and not transferable\"},{\"source_id\":\"ad-limit_348\",\"detail\":\"Next $140 release for ad_63 takes effect 2026-09-19, after as_of and the 2026-09-18 deadline, so it cannot back spend now\"},{\"source_id\":\"ad-limit_349\",\"detail\":\"ad_64 governing backup cap $70, effective 2026-09-15\"}]",
+  "rationale": "The full $140 goes to ad_63 in scope_923. It has the lowest confirmed cost per first app open ($4.27) and a 2.54% rejection rate, within the 5% limit, and it fills its governing $140 cap (ad-limit_347). ad_64 ($5.98, cap $70) stays unfunded because the budget is used up. The ad-limit_348 release starts 2026-09-19, after the cutoff, so it adds no usable spend now. Nothing is left unallocated."
+ }
+}

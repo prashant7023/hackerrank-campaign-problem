@@ -1,0 +1,435 @@
+{
+ "case_id": "case_456",
+ "seconds": 32.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned_ids": [
+    "samsung.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_456"
+   },
+   "returned_ids": [
+    "scope_1303",
+    "scope_1304"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1303"
+   },
+   "returned_ids": [
+    "delivery_2268",
+    "delivery_2269"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1304"
+   },
+   "returned_ids": [
+    "delivery_2270"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2268"
+   },
+   "returned_ids": [
+    "outcome-report_4764",
+    "outcome-report_4765",
+    "outcome-report_5224"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2268"
+   },
+   "returned_ids": [
+    "secondary-report_2293"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2269"
+   },
+   "returned_ids": [
+    "outcome-report_4766",
+    "outcome-report_4767",
+    "outcome-report_5225"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2269"
+   },
+   "returned_ids": [
+    "secondary-report_2294"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2270"
+   },
+   "returned_ids": [
+    "outcome-report_4768",
+    "outcome-report_4769"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2270"
+   },
+   "returned_ids": [
+    "secondary-report_2295"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_728"
+   },
+   "returned_ids": [
+    "outcome-report_1057",
+    "outcome-report_1058"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_728"
+   },
+   "returned_ids": [
+    "secondary-report_590"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_729"
+   },
+   "returned_ids": [
+    "outcome-report_1059",
+    "outcome-report_1060"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_729"
+   },
+   "returned_ids": [
+    "secondary-report_591"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2064"
+   },
+   "returned_ids": [
+    "outcome-report_4337",
+    "outcome-report_4338"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2064"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2143"
+   },
+   "returned_ids": [
+    "outcome-report_4500",
+    "outcome-report_4501"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2143"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_195"
+   },
+   "returned_ids": [
+    "ad_195"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_194"
+   },
+   "returned_ids": [
+    "ad_194"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_45"
+   },
+   "returned_ids": [
+    "ad_45"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_44"
+   },
+   "returned_ids": [
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1303",
+    "ad_id": "ad_194"
+   },
+   "returned_ids": [
+    "ad-limit_787",
+    "ad-limit_788",
+    "ad-limit_790"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1303",
+    "ad_id": "ad_195"
+   },
+   "returned_ids": [
+    "ad-limit_785",
+    "ad-limit_786",
+    "ad-limit_789"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1153",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1209",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_265",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_266",
+    "ad_id": "ad_44"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1304",
+    "ad_id": "ad_45"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": [
+    "ab-test_456"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2268"
+   },
+   "returned_ids": [
+    "video-segment_528",
+    "video-segment_529",
+    "video-segment_530"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2269"
+   },
+   "returned_ids": [
+    "video-segment_525",
+    "video-segment_526",
+    "video-segment_527"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2270"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_728"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_729"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2064"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2143"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_456"
+   },
+   "returned_ids": [
+    "ad_195 (campaign) video frame at 0.8s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_195 (campaign) video frame at 2.7s [00:02] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_195 (campaign) video frame at 4.5s [00:04] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_194 (campaign) video frame at 8.5s [00:08] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_194 (campaign) video frame at 10.0s [00:09] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_194 (campaign) video frame at 11.4s [00:11] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-quick-share-2640137879781161.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_195",
+   "scope_id": "scope_1303",
+   "allocation_usd": 160.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_195 (campaign) video frame at 0.8s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_195 (campaign) video frame at 2.7s [00:02] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_195 (campaign) video frame at 4.5s [00:04] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_194 (campaign) video frame at 8.5s [00:08] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_194 (campaign) video frame at 10.0s [00:09] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_194 (campaign) video frame at 11.4s [00:11] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 0.5s [00:00] of media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "ad_45 (campaign) video frame at 5.0s [00:05] of media/samsung/fold8-quick-share-2640137879781161.mp4"
+   ],
+   "raw_reply_chars": 5569
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_456",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_194\",\"scope\":{\"scope_id\":\"scope_1303\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_195\",\"scope\":{\"scope_id\":\"scope_1303\"},\"spend_usd\":775.44,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":6.56,\"unit\":\"percent\",\"numerator\":28,\"denominator\":427,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_194\",\"scope\":{\"scope_id\":\"scope_1303\"},\"spend_usd\":775.44,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":11.24,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_fold8_return_rate\",\"value\":7.46,\"unit\":\"percent\",\"numerator\":40,\"denominator\":536,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_194\",\"element\":\"Quick Share labeled Fold8 screen (approved cue)\",\"reference\":\"00:09-00:10\",\"proposed_change\":\"Keep this shot inside the served window unchanged for the renewal.\",\"reason\":\"This is the only footage that satisfies the signed condition. The segment also drew the most CTA clicks in the window (91 of 218).\",\"source_id\":\"video-segment_526\"},{\"ad_variant_id\":\"ad_195\",\"element\":\"Cast-led opening with 'Samsung presents' card\",\"reference\":\"00:00-00:05\",\"proposed_change\":\"Do not renew as served. The opening could only return as an add-on ahead of the Quick Share screen, tested as a single change.\",\"reason\":\"The served window has no screen labeled Quick Share. The 'Samsung presents' requirement it meets comes from the preliminary spec (ad-limit_785), which the signed handoff superseded.\",\"source_id\":\"ad-limit_789\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_456\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"served playback window of the same video: ad_194 ran 7800-12000ms (00:07-00:12, Quick Share how-it-works demo); ad_195 ran 0-5200ms (00:00-00:05, 'Samsung presents' cast-led opening)\"],\"held_fixed\":[\"ad copy 'Explore what you can do on the Galaxy Z Fold8.'\",\"CTA Learn More\",\"source video file\",\"eligible randomized audience\",\"placement scope_1303\",\"delivery dates\",\"offer\",\"destination\",\"qualifying cohort\"],\"finding\":\"Both arms spent $775.44. arm_02 (ad_195) got 93 retained orders at $8.34 each, with a 6.56% return rate (28/427). arm_01 (ad_194) got 69 at $11.24, with 7.46% returns (40/536). Both are settled and both meet the 10% limit; nothing is pending. The lift belongs to a bundle: intro card, cast, no product screen, and a different length and position. No single element is isolated. The winning window also breaks the signed Quick Share condition, so none of the lift can be carried into the renewal. The plan funds ad_194 instead.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"A: ad_194 as approved (00:07-00:12 Quick Share demo)\",\"B: same window preceded by the 'Samsung presents' card (00:00-00:01)\"],\"varied\":[\"presence of the 'Samsung presents' intro card before the Quick Share demo\"],\"held_fixed\":[\"Quick Share labeled screen at 00:09-00:10\",\"audience\",\"placement scope_1303\",\"offer\",\"destination\",\"CTA Learn More\",\"caption/copy\",\"eligible-household retained-order counting after the returns window\"],\"decision_rule\":\"Switch to B only if its cost per retained eligible Fold8 switcher order is lower than A's, with the return rate at or below 10%, both settled after the returns window.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_456\",\"detail\":\"$160 budget, cost_per_outcome objective, eligible_fold8_return_rate <= 10%, as_of 2026-03-26\"},{\"source_id\":\"scope_1303\",\"detail\":\"California facebook_feed is eligible, cap $160\"},{\"source_id\":\"scope_1304\",\"detail\":\"Texas is not eligible, so ad_45 ($5.23 per order) cannot be funded\"},{\"source_id\":\"ad-limit_790\",\"detail\":\"Governing for ad_194: $160 cap; requires a Fold8 screen labeled Quick Share in the played footage\"},{\"source_id\":\"ad-limit_789\",\"detail\":\"Governing for ad_195: same Quick Share condition, which its 0-5200ms window fails\"},{\"source_id\":\"ad-limit_785\",\"detail\":\"Preliminary 'Samsung presents' spec, superseded and not governing\"},{\"source_id\":\"outcome-report_5225\",\"detail\":\"ad_194: 69 retained orders on $775.44\"},{\"source_id\":\"secondary-report_2294\",\"detail\":\"ad_194 return rate 40/536 = 7.46%\"},{\"source_id\":\"outcome-report_5224\",\"detail\":\"ad_195: 93 retained orders on $775.44\"},{\"source_id\":\"secondary-report_2293\",\"detail\":\"ad_195 return rate 28/427 = 6.56%\"},{\"source_id\":\"video-segment_528\",\"detail\":\"ad_195 served window starts at 0ms ('Samsung presents' opening)\"},{\"source_id\":\"video-segment_530\",\"detail\":\"ad_195 served window ends at 5200ms with no Quick Share screen\"},{\"source_id\":\"video-segment_525\",\"detail\":\"ad_194 served window starts at 7800ms\"},{\"source_id\":\"video-segment_526\",\"detail\":\"ad_194 9147-10789ms covers the Quick Share labeled screen; 91 CTA clicks\"},{\"source_id\":\"ab-test_456\",\"detail\":\"Randomized test of ad_194 vs ad_195; the presentation (playback window) changed\"}]",
+  "rationale": "Fund ad_194 at the $160 cap in California. Its served window shows the Fold8 screen labeled Quick Share at 00:09-00:10, as the signed handoff requires, and returns are 7.46%. ad_195 ($8.34 per order vs $11.24) is rejected because its 00:00-00:05 window shows no Quick Share screen, so none of its lift is usable. Texas ad_45 is ineligible. Nothing is unallocated."
+ }
+}

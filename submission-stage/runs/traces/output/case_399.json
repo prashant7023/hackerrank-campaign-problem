@@ -1,0 +1,242 @@
+{
+ "case_id": "case_399",
+ "seconds": 17.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": [
+    "bose.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_399"
+   },
+   "returned_ids": [
+    "scope_233",
+    "scope_234"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_233"
+   },
+   "returned_ids": [
+    "delivery_684",
+    "delivery_685"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_234"
+   },
+   "returned_ids": [
+    "delivery_686"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_684"
+   },
+   "returned_ids": [
+    "outcome-report_1423",
+    "outcome-report_1424"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_684"
+   },
+   "returned_ids": [
+    "secondary-report_780"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_685"
+   },
+   "returned_ids": [
+    "outcome-report_1425",
+    "outcome-report_1426"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_685"
+   },
+   "returned_ids": [
+    "secondary-report_781",
+    "secondary-report_782"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_686"
+   },
+   "returned_ids": [
+    "outcome-report_1427",
+    "outcome-report_1428"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_686"
+   },
+   "returned_ids": [
+    "secondary-report_783"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_182"
+   },
+   "returned_ids": [
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_233",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_234",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_233",
+    "ad_id": "ad_182"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_399"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_684"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_685"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_686"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_399"
+   },
+   "returned_ids": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_182 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_233",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_182 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ],
+   "raw_reply_chars": 3386
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_399",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_233\"},\"spend_usd\":373.4,\"qualifying_outcomes\":65,\"primary\":{\"name\":\"net_value\",\"value\":2356.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.61,\"unit\":\"percent\",\"numerator\":16,\"denominator\":242,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_182\",\"scope\":{\"scope_id\":\"scope_233\"},\"spend_usd\":373.4,\"qualifying_outcomes\":110,\"primary\":{\"name\":\"net_value\",\"value\":4246.6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_182\",\"element\":\"opening line of ad copy\",\"reference\":\"Check availability for the Coastal Collection open earbuds first.\",\"proposed_change\":\"Hold the added opening line. Do not roll it out in New York until secondary-report_781 settles. If its return rate is <= 8%, swap it in for ad_123's copy.\",\"reason\":\"ab-test_399 isolates the opening line. Media, CTA, body copy, audience, dates and spend were all held fixed. ad_182 had 110 retained orders vs 65 for ad_123 on equal $373.40 spend. Its return rate is still pending until 2026-06-24, which is after the 2026-06-23 deadline.\",\"source_id\":\"ab-test_399\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_399\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening ad-copy line\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Instagram feed, New York)\",\"delivery dates (2026-06-05)\",\"media asset\",\"offer\",\"original body copy\",\"CTA label 'Shop Now'\",\"total arm spend\"],\"finding\":\"Control ad_123 (arm_01): $373.40 spend, 65 retained orders, net value $2,356.60 ($6.31 per dollar), return rate 6.61% (16/242). It meets the 8% limit and is confirmed. Treatment ad_182 (arm_02): $373.40 spend, 110 retained orders, net value $4,246.60 ($11.37 per dollar). Its return rate is pending (secondary-report_781, denominator 279) and settles 2026-06-24, after the 2026-06-23 deadline. The edit cannot back spend before the next flight, so the plan keeps ad_123. Re-evaluate once the return rate settles.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_399\",\"detail\":\"$155 budget, objective net_value, $42 per retained order, coastal_collection_return_rate <= 8%, as_of 2026-06-20, deadline 2026-06-23\"},{\"source_id\":\"scope_233\",\"detail\":\"New York Instagram feed is eligible, cap $155\"},{\"source_id\":\"scope_234\",\"detail\":\"Massachusetts is not eligible, so ad_124 cannot be funded despite $16.86 net value per dollar\"},{\"source_id\":\"outcome-report_1424\",\"detail\":\"ad_123: 65 retained eligible orders on $373.40 spend\"},{\"source_id\":\"secondary-report_780\",\"detail\":\"ad_123 return rate 6.61% (16/242), meets the limit\"},{\"source_id\":\"outcome-report_1426\",\"detail\":\"ad_182: 110 retained eligible orders on $373.40 spend\"},{\"source_id\":\"secondary-report_781\",\"detail\":\"ad_182 return rate is pending and settles 2026-06-24, after the deadline\"},{\"source_id\":\"ab-test_399\",\"detail\":\"Only the added opening line varied; all else was held fixed\"},{\"source_id\":\"outcome-report_1428\",\"detail\":\"ad_124 in Massachusetts: 135 retained orders, but the scope is ineligible\"}]",
+  "rationale": "Fund ad_123 in New York at the $155 cap. It is confirmed at $6.31 net value per dollar with a 6.61% return rate, within the 8% limit. The edited copy in ad_182 cannot be applied before the next flight. Its net value per dollar is higher at $11.37, but its return rate stays pending until 2026-06-24, after the 2026-06-23 deadline. ad_124 is excluded because Massachusetts is ineligible. Nothing is unallocated."
+ }
+}

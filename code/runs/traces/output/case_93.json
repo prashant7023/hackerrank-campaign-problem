@@ -1,0 +1,247 @@
+{
+ "case_id": "case_93",
+ "seconds": 22.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned_ids": [
+    "apple.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_93"
+   },
+   "returned_ids": [
+    "scope_1108",
+    "scope_1109"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1108"
+   },
+   "returned_ids": [
+    "delivery_1998",
+    "delivery_1999"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1109"
+   },
+   "returned_ids": [
+    "delivery_2000"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1998"
+   },
+   "returned_ids": [
+    "outcome-report_4197",
+    "outcome-report_4198",
+    "outcome-report_5262"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1998"
+   },
+   "returned_ids": [
+    "secondary-report_2062"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1999"
+   },
+   "returned_ids": [
+    "outcome-report_4199",
+    "outcome-report_4200",
+    "outcome-report_5263"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1999"
+   },
+   "returned_ids": [
+    "secondary-report_2063"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2000"
+   },
+   "returned_ids": [
+    "outcome-report_4201",
+    "outcome-report_4202"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2000"
+   },
+   "returned_ids": [
+    "secondary-report_2064"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_214"
+   },
+   "returned_ids": [
+    "ad_214"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_215"
+   },
+   "returned_ids": [
+    "ad_215"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_40"
+   },
+   "returned_ids": [
+    "ad_40"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1108",
+    "ad_id": "ad_214"
+   },
+   "returned_ids": [
+    "ad-limit_899",
+    "ad-limit_900",
+    "ad-limit_903"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1108",
+    "ad_id": "ad_215"
+   },
+   "returned_ids": [
+    "ad-limit_901",
+    "ad-limit_902",
+    "ad-limit_904"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1109",
+    "ad_id": "ad_40"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_93"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1998"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1999"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2000"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_93"
+   },
+   "returned_ids": [
+    "ad_214 (campaign) image media/apple/android-trade-in-1059952120380116.jpg",
+    "ad_215 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg",
+    "ad_40 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_215",
+   "scope_id": "scope_1108",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_214 (campaign) image media/apple/android-trade-in-1059952120380116.jpg",
+    "ad_215 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg",
+    "ad_40 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg"
+   ],
+   "raw_reply_chars": 5205
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_93",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_214\",\"scope\":{\"scope_id\":\"scope_1108\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_214\",\"scope\":{\"scope_id\":\"scope_1108\"},\"spend_usd\":703.52,\"qualifying_outcomes\":74,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.76,\"unit\":\"percent\",\"numerator\":24,\"denominator\":504,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_215\",\"scope\":{\"scope_id\":\"scope_1108\"},\"spend_usd\":703.52,\"qualifying_outcomes\":100,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.04,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.97,\"unit\":\"percent\",\"numerator\":32,\"denominator\":536,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_214\",\"element\":\"Product image: device finish\",\"reference\":\"Image detail: black/dark-finish iPhone shown back (triple camera, Apple logo) and front side by side\",\"proposed_change\":\"Keep this served dark render as the rollout asset, with its current caption and the 'Check trade-in value' CTA.\",\"reason\":\"The governing handoff clears the dark device hero and requires the delivered ad with its own asset, caption and CTA. The visible finish matches.\",\"source_id\":\"ad-limit_903\"},{\"ad_variant_id\":\"ad_215\",\"element\":\"Product image: device finish\",\"reference\":\"Image detail: light silver/white iPhone front-and-back render\",\"proposed_change\":\"Do not traffic this asset in the California reservation. Any reuse needs the dark device hero.\",\"reason\":\"The signed line says 'A silver-device front-and-back render is not approved for this reservation.' The finish is judged from the visible media, not the copy.\",\"source_id\":\"ad-limit_904\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_93\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Product image device finish: dark front-and-back render (ad_214) vs light silver front-and-back render (ad_215)\"],\"held_fixed\":[\"ad copy 'Check your current phone model and condition for an eligible trade-in estimate.'\",\"CTA 'Check trade-in value'\",\"randomized eligible audience\",\"California facebook_feed placement\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Both arms spent $703.52. Arm_01 (dark, ad_214): 74 completed eligible estimates, $9.51 per outcome, invalid estimate rate 4.76% (24/504), meets the 8% limit. Arm_02 (silver, ad_215): 100 estimates, $7.04 per outcome, invalid estimate rate 5.97% (32/536), also meets the limit. Both results are settled and nothing is pending. The silver arm was cheaper, but the signed handoff does not approve that render, so the plan funds the dark arm.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current copy (model + condition)\",\"Copy naming that eligible Android and iPhone models qualify\"],\"varied\":[\"ad copy line only\"],\"held_fixed\":[\"dark device hero image (ad_214 served asset)\",\"audience: Android owners looking up which phones qualify\",\"California facebook_feed placement\",\"trade-in offer\",\"trade-in flow destination\",\"CTA 'Check trade-in value'\"],\"decision_rule\":\"Switch to the new copy if its cost per first completed eligible trade-in estimate is lower than the current copy's after settlement, and its invalid_estimate_rate stays <= 8%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_93\",\"detail\":\"$155 budget, cost_per_outcome objective, invalid_estimate_rate <= 8%, as_of 2026-11-06\"},{\"source_id\":\"scope_1108\",\"detail\":\"California facebook_feed is eligible, cap $155\"},{\"source_id\":\"scope_1109\",\"detail\":\"New York is not eligible, so ad_40 is not funded\"},{\"source_id\":\"ad-limit_903\",\"detail\":\"Governing handoff for ad_214: dark device hero cleared, $155 cap\"},{\"source_id\":\"ad-limit_904\",\"detail\":\"Governing handoff for ad_215: silver front-and-back render not approved for this reservation\"},{\"source_id\":\"ad-limit_899\",\"detail\":\"Earlier light silver spec, superseded and not governing\"},{\"source_id\":\"ad-limit_901\",\"detail\":\"Earlier light silver spec, superseded and not governing\"},{\"source_id\":\"outcome-report_5262\",\"detail\":\"ad_214: 74 outcomes on $703.52 spend, $9.51 per outcome\"},{\"source_id\":\"secondary-report_2062\",\"detail\":\"ad_214 invalid estimate rate 4.76% (24/504)\"},{\"source_id\":\"outcome-report_5263\",\"detail\":\"ad_215: 100 outcomes on $703.52 spend, $7.04 per outcome\"},{\"source_id\":\"secondary-report_2063\",\"detail\":\"ad_215 invalid estimate rate 5.97% (32/536)\"},{\"source_id\":\"ab-test_93\",\"detail\":\"Randomized pilot: dark vs silver render, with copy, CTA, audience, placement, offer and destination held fixed\"}]",
+  "rationale": "Fund ad_214 (dark hero) at $155 in California: $9.51 per estimate, invalid rate 4.76%. ad_215 was cheaper at $7.04 but is rejected because its served silver front-and-back render breaks signed handoff ad-limit_904. New York is ineligible. Nothing is left unallocated. The next test varies only the copy on the dark render."
+ }
+}

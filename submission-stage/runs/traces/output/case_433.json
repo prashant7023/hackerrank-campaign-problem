@@ -1,0 +1,299 @@
+{
+ "case_id": "case_433",
+ "seconds": 24.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": [
+    "postman.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_433"
+   },
+   "returned_ids": [
+    "scope_253",
+    "scope_254",
+    "scope_255",
+    "scope_256"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_253"
+   },
+   "returned_ids": [
+    "delivery_715"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_254"
+   },
+   "returned_ids": [
+    "delivery_716"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_255"
+   },
+   "returned_ids": [
+    "delivery_717"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_256"
+   },
+   "returned_ids": [
+    "delivery_718"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_715"
+   },
+   "returned_ids": [
+    "outcome-report_1485",
+    "outcome-report_1486"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_715"
+   },
+   "returned_ids": [
+    "secondary-report_813"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_716"
+   },
+   "returned_ids": [
+    "outcome-report_1487",
+    "outcome-report_1488"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_716"
+   },
+   "returned_ids": [
+    "secondary-report_814"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_717"
+   },
+   "returned_ids": [
+    "outcome-report_1491",
+    "outcome-report_1492"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_717"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_718"
+   },
+   "returned_ids": [
+    "outcome-report_1489",
+    "outcome-report_1490"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_718"
+   },
+   "returned_ids": [
+    "secondary-report_815"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad_24"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_25"
+   },
+   "returned_ids": [
+    "ad_25"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_27"
+   },
+   "returned_ids": [
+    "ad_27"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_253",
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad-limit_697",
+    "ad-limit_698",
+    "ad-limit_699"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_256",
+    "ad_id": "ad_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_254",
+    "ad_id": "ad_25"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_255",
+    "ad_id": "ad_27"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_715"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_716"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_717"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_718"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_433"
+   },
+   "returned_ids": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_27 (campaign) image media/postman/api-platform-guide-908447204974668.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope_id": "scope_253",
+   "allocation_usd": 110.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "ad_27 (campaign) image media/postman/api-platform-guide-908447204974668.jpg"
+   ],
+   "raw_reply_chars": 4251
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_433",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_253\"},\"allocation_usd\":110}]",
+  "unallocated_budget_usd": 30,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_253\"},\"spend_usd\":90,\"qualifying_outcomes\":17,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.56,\"unit\":\"percent\",\"numerator\":1,\"denominator\":18,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_24\",\"element\":\"first line of ad copy\",\"reference\":\"copy line: \\\"Teams building the same API twice?\\\"\",\"proposed_change\":\"Test a first line that addresses platform engineering leads directly. Use ad_27's opener \\\"Platform engineering leaders!\\\" and keep the rest of ad_24 the same: the general-guide image, the 'Read the guide' button in the image and the Download CTA.\",\"reason\":\"The client asked for a first line aimed at platform engineering leads. ad_27 already uses that opener on the same general PDF image. Its only delivery has no confirmed downloads or failure rate, so the opener has no credit yet and needs an isolated test.\",\"source_id\":\"delivery_717\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Control: ad_24 first line 'Teams building the same API twice?'\",\"Variant: platform-leads first line 'Platform engineering leaders!'\"],\"varied\":[\"first line of ad copy\"],\"held_fixed\":[\"general API Platform Engineering PDF and its image (not the FinServ edition)\",\"Download CTA and 'Read the guide' image button\",\"scope_253: US, facebook_feed, desktop web, en-US copy and audience language, platform engineering leads\",\"US population rules and the general PDF version\",\"success event: first confirmed intended guide download per person within 48h\",\"accelerated slot, 16 assigned users per arm\"],\"decision_rule\":\"Switch the scope_253 rollout to the platform-leads first line only if both conditions hold by 2026-02-25. First, its settled cost per unique confirmed download is lower than the control's. Second, its failed_guide_delivery_rate is <= 8%. Otherwise keep ad_24.\",\"estimated_cost_usd\":22,\"available_for_test_usd\":30,\"fits_budget\":true,\"fits_deadline\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_433\",\"detail\":\"$140 budget; objective cost_per_outcome; failed_guide_delivery_rate <= 8%; as_of 2026-02-22; decision deadline 2026-02-25\"},{\"source_id\":\"scope_253\",\"detail\":\"US facebook_feed platform engineering leads, eligible, cap $110\"},{\"source_id\":\"scope_254\",\"detail\":\"US instagram_feed (FinServ) not eligible\"},{\"source_id\":\"scope_255\",\"detail\":\"US linkedin_feed not eligible\"},{\"source_id\":\"scope_256\",\"detail\":\"Canada not eligible, despite ad_24's $2.50 cost per outcome there\"},{\"source_id\":\"outcome-report_1486\",\"detail\":\"ad_24 in scope_253: 17 confirmed downloads on $90 spend, $5.29 per download\"},{\"source_id\":\"secondary-report_813\",\"detail\":\"ad_24 in scope_253: 1/18 failed deliveries, 5.56%, meets the 8% limit\"},{\"source_id\":\"ad-limit_698\",\"detail\":\"Governing limit: $110 cap; slots start Feb 22 (day 0); review adds 2 days. Standard: $28, 24 users/arm, 12/arm/day, so 2 delivery days + 2 review days = Feb 26, which misses Feb 25. Accelerated: $22, 16 users/arm with 17 available, 16/arm/day, so 1 delivery day + 2 review days = Feb 25, which is feasible. Slots are mutually exclusive.\"},{\"source_id\":\"ad-limit_697\",\"detail\":\"Provisional $19 quote with 28 users/arm was made before the roster was deduplicated; superseded and not governing\"},{\"source_id\":\"outcome-report_1491\",\"detail\":\"ad_27 old dashboard denominator covers only a partial window; ad_27 has no confirmed downloads or failure rate, so it is unfundable\"},{\"source_id\":\"outcome-report_1492\",\"detail\":\"ad_27 engaged-session count is an engagement proxy, not the success event\"}]",
+  "rationale": "Fund ad_24 in US scope_253 at its $110 cap: $5.29 per download, 5.56% failed delivery. Canada ($2.50) and other scopes are ineligible; ad_27 lacks settled evidence. Keep $30 unallocated. The test uses the accelerated slot ($22 of $30), which settles Feb 25. The larger standard slot settles Feb 26, too late. It would need a Feb 21 start or 16/arm daily delivery to work."
+ }
+}

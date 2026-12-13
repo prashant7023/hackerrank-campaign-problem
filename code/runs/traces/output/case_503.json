@@ -1,0 +1,247 @@
+{
+ "case_id": "case_503",
+ "seconds": 17.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": [
+    "cursor.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_503"
+   },
+   "returned_ids": [
+    "scope_246",
+    "scope_247"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_246"
+   },
+   "returned_ids": [
+    "delivery_704",
+    "delivery_705"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_247"
+   },
+   "returned_ids": [
+    "delivery_706"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_704"
+   },
+   "returned_ids": [
+    "outcome-report_1463",
+    "outcome-report_1464"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_704"
+   },
+   "returned_ids": [
+    "secondary-report_802"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_705"
+   },
+   "returned_ids": [
+    "outcome-report_1465",
+    "outcome-report_1466"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_705"
+   },
+   "returned_ids": [
+    "secondary-report_803"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_706"
+   },
+   "returned_ids": [
+    "outcome-report_1467",
+    "outcome-report_1468"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_706"
+   },
+   "returned_ids": [
+    "secondary-report_804"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad_135"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_186"
+   },
+   "returned_ids": [
+    "ad_186"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_246",
+    "ad_id": "ad_135"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_247",
+    "ad_id": "ad_136"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_246",
+    "ad_id": "ad_186"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_503"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_704"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_705"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_706"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_503"
+   },
+   "returned_ids": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_186 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_186 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_186 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_186",
+   "scope_id": "scope_246",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_186 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_186 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_186 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ],
+   "raw_reply_chars": 4068
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_503",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_186\",\"scope\":{\"scope_id\":\"scope_246\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_246\"},\"spend_usd\":324.68,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.76,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.68,\"unit\":\"percent\",\"numerator\":33,\"denominator\":309,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_186\",\"scope\":{\"scope_id\":\"scope_246\"},\"spend_usd\":324.68,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":11.46,\"unit\":\"percent\",\"numerator\":44,\"denominator\":384,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_186\",\"element\":\"opening copy line plus CTA (bundled change)\",\"reference\":\"Run the starter tests before submitting your first agent-change review. / CTA \\\"Learn More\\\"\",\"proposed_change\":\"Keep ad_186 as the Northeast rollout creative. Do not credit either the opening line or the CTA alone until a test isolates them.\",\"reason\":\"ab-test_503 changed two elements at once: an added opening line and the CTA, which went from \\\"Open the starter exercise\\\" to \\\"Learn More\\\". The video asset was identical in both arms (frames at 00:00, 00:09 and 00:18 match). The roughly 2x lift in outcomes can only be credited to the combined edit.\",\"source_id\":\"ab-test_503\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_503\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line added to ad copy\",\"CTA: Open the starter exercise -> Learn More\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (LinkedIn feed, Northeast)\",\"delivery date 2026-08-03\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend $324.68\"],\"finding\":\"Arm A (ad_135): $324.68 spend, 48 qualifying reviews, $6.76 per outcome, test failure rate 10.68% (33/309), meets the 12% limit. Arm B (ad_186): $324.68 spend, 104 reviews, $3.12 per outcome, failure rate 11.46% (44/384), also meets the limit. Both results are settled and nothing is pending. Arm B wins on cost per outcome, so it is funded in scope_246. Two elements changed together, so no single edit can be credited.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"opening line + Open the starter exercise CTA\",\"opening line + Learn More CTA\"],\"varied\":[\"CTA\"],\"held_fixed\":[\"opening line\",\"original body copy\",\"media asset\",\"audience\",\"LinkedIn feed Northeast placement\",\"dates\",\"spend per arm\"],\"decision_rule\":\"Credit the opening line alone, and reuse it with the original CTA, if the Open the starter exercise arm matches Learn More's cost per verified review within noise while staying at or under a 12% first exercise test failure rate. Otherwise credit the CTA change.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_503\",\"detail\":\"$125 budget, cost_per_outcome objective, first_exercise_test_failure_rate <= 12%, as_of 2026-10-09\"},{\"source_id\":\"scope_246\",\"detail\":\"Northeast LinkedIn feed is eligible, cap $125\"},{\"source_id\":\"scope_247\",\"detail\":\"West Coast is not eligible, so neither the edit nor ad_136 can be funded there today\"},{\"source_id\":\"ab-test_503\",\"detail\":\"Arms differ in both the added opening line and the CTA; media and body copy held fixed\"},{\"source_id\":\"outcome-report_1466\",\"detail\":\"ad_186: 104 qualifying reviews on $324.68 ($3.12 each)\"},{\"source_id\":\"secondary-report_803\",\"detail\":\"ad_186 failure rate 11.46% (44/384), meets the limit\"},{\"source_id\":\"outcome-report_1464\",\"detail\":\"ad_135: 48 qualifying reviews on $324.68 ($6.76 each)\"},{\"source_id\":\"secondary-report_802\",\"detail\":\"ad_135 failure rate 10.68% (33/309), meets the limit\"},{\"source_id\":\"outcome-report_1468\",\"detail\":\"ad_136 West Coast: 124 reviews, $2.23 each; ineligible scope\"},{\"source_id\":\"secondary-report_804\",\"detail\":\"ad_136 failure rate 11.2% (56/500); scope ineligible, so not fundable\"}]",
+  "rationale": "Fund ad_186 in Northeast at $125: it has the lowest eligible cost per review ($3.12 vs ad_135's $6.76), and both ads meet the 12% failure limit. We cannot credit a single edit, because ab-test_503 changed both the opening line and the CTA. The edit cannot be repeated on the West Coast because scope_247 is ineligible. Nothing is unallocated. A CTA-isolation test would establish the credit."
+ }
+}

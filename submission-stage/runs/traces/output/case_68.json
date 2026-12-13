@@ -1,0 +1,406 @@
+{
+ "case_id": "case_68",
+ "seconds": 20.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned_ids": [
+    "nike.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_68"
+   },
+   "returned_ids": [
+    "scope_1092",
+    "scope_1093"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1092"
+   },
+   "returned_ids": [
+    "delivery_1974",
+    "delivery_1975"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1093"
+   },
+   "returned_ids": [
+    "delivery_1976"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1974"
+   },
+   "returned_ids": [
+    "outcome-report_4147",
+    "outcome-report_4148",
+    "outcome-report_4153"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1974"
+   },
+   "returned_ids": [
+    "secondary-report_2041"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1975"
+   },
+   "returned_ids": [
+    "outcome-report_4149",
+    "outcome-report_4150"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1975"
+   },
+   "returned_ids": [
+    "secondary-report_2042"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1976"
+   },
+   "returned_ids": [
+    "outcome-report_4151",
+    "outcome-report_4152"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1976"
+   },
+   "returned_ids": [
+    "secondary-report_2043"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": [
+    "outcome-report_4154",
+    "outcome-report_4155"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": [
+    "outcome-report_1077",
+    "outcome-report_1078"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": [
+    "secondary-report_600"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": [
+    "outcome-report_1079",
+    "outcome-report_1080"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": [
+    "secondary-report_601"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": [
+    "outcome-report_4676",
+    "outcome-report_4677"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_92"
+   },
+   "returned_ids": [
+    "ad_92"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_93"
+   },
+   "returned_ids": [
+    "ad_93"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_93"
+   },
+   "returned_ids": [
+    "ad_93"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1092",
+    "ad_id": "ad_92"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1092",
+    "ad_id": "ad_93"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1093",
+    "ad_id": "ad_93"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1091",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1270",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_275",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_276",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1974"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1975"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1976"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_68"
+   },
+   "returned_ids": [
+    "ad_92 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_93 (campaign) image media/nike/air-monarch-work-3422506447952881.jpg",
+    "ad_95 (peer) image media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope_id": "scope_1092",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_92 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_93 (campaign) image media/nike/air-monarch-work-3422506447952881.jpg",
+    "ad_95 (peer) image media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+   ],
+   "raw_reply_chars": 3649
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_68",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_92\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":6.25,\"unit\":\"percent\",\"numerator\":26,\"denominator\":416,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_93\",\"scope\":{\"scope_id\":\"scope_1092\"},\"spend_usd\":885.82,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.19,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.35,\"unit\":\"percent\",\"numerator\":60,\"denominator\":816,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_92\",\"element\":\"on-image headline\",\"reference\":\"Image 3 (ad_95): large centered headline 'Up to 40% off select styles' above the New Balance shopping bags on a plain beige background\",\"proposed_change\":\"Test an ad_92 version with one short headline over the clean white background, such as 'See available sizes: Air Monarch IV'. Keep the white/navy shoe image, the copy and the 'Shop Now' CTA unchanged.\",\"reason\":\"This is an idea only. The peer leads with one bold message on an uncluttered background, while ad_92's image has no text. The peer's results cannot be credited to this element because no comparison isolates it, and its goal (an in-store sale) differs from ours.\",\"source_id\":\"ad_95\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_92 current image\",\"ad_92 image + headline overlay\"],\"varied\":[\"on-image headline text\"],\"held_fixed\":[\"shoe image\",\"ad copy\",\"CTA 'Shop Now'\",\"scope_1092 (California, Facebook feed, iOS, en-US)\",\"outcome definition: paid, fulfilled, kept through return window\",\"7-day return-rate window\"],\"decision_rule\":\"Switch to the headline arm only if its settled cost per retained eligible Air Monarch IV order is below ad_92's $4.54 and its eligible return rate is at or below 10%. Measure engagement as paid outbound clicks over the same 7-day window, not against a peer target.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_68\",\"detail\":\"$125 budget, cost_per_outcome objective, eligible return rate must be <=10%, cutoff 2026-09-27\"},{\"source_id\":\"scope_1092\",\"detail\":\"California Facebook feed, eligible, cap $125\"},{\"source_id\":\"scope_1093\",\"detail\":\"New York scope is not eligible, so ad_93's $3.21 there cannot be funded\"},{\"source_id\":\"outcome-report_4148\",\"detail\":\"ad_92 in scope_1092: 195 retained orders on $885.82, $4.54 each\"},{\"source_id\":\"secondary-report_2041\",\"detail\":\"ad_92 return rate 26/416 = 6.25%, meets the limit\"},{\"source_id\":\"outcome-report_4150\",\"detail\":\"ad_93 in scope_1092: 143 retained orders, $6.19 each, higher cost than ad_92\"},{\"source_id\":\"secondary-report_2042\",\"detail\":\"ad_93 return rate 60/816 = 7.35%, meets the limit\"},{\"source_id\":\"outcome-report_4152\",\"detail\":\"ad_93 in ineligible scope_1093: $3.21 per order\"},{\"source_id\":\"outcome-report_4154\",\"detail\":\"delivery_1977 (reference extract) counts all interactions, including reactions, over 2026-09-03 to 09-16 (14 days)\"},{\"source_id\":\"outcome-report_4153\",\"detail\":\"Nike engagement is paid outbound clicks over 2026-09-10 to 09-16 (7 days), a different metric and window\"},{\"source_id\":\"outcome-report_4155\",\"detail\":\"New Balance's goal is a verified in-store footwear sale, not a retained online order\"},{\"source_id\":\"ad_95\",\"detail\":\"Peer creative: 40% off headline, shopping bags, in-store offer, 'Get Directions' CTA\"}]",
+  "rationale": "The full $125 goes to ad_92 in California, the cheapest eligible option at $4.54 per retained order with a 6.25% return rate. ad_93 costs more ($6.19), and its $3.21 New York result sits in an ineligible scope. New Balance's delivery_1977 should not set an engagement target: it counts all interactions over 14 days toward in-store sales, while ours counts paid outbound clicks over 7 days."
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "case_id": "case_349",
+ "seconds": 23.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": [
+    "postman.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_349"
+   },
+   "returned_ids": [
+    "scope_507",
+    "scope_508"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_507"
+   },
+   "returned_ids": [
+    "delivery_1086",
+    "delivery_1087"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_508"
+   },
+   "returned_ids": [
+    "delivery_1088"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1086"
+   },
+   "returned_ids": [
+    "outcome-report_2255",
+    "outcome-report_2256",
+    "outcome-report_2259"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1086"
+   },
+   "returned_ids": [
+    "secondary-report_1155",
+    "secondary-report_2501"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1087"
+   },
+   "returned_ids": [
+    "outcome-report_2257",
+    "outcome-report_2258"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1087"
+   },
+   "returned_ids": [
+    "secondary-report_1156",
+    "secondary-report_2502"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1088"
+   },
+   "returned_ids": [
+    "outcome-report_2260",
+    "outcome-report_2261"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1088"
+   },
+   "returned_ids": [
+    "secondary-report_1157"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad_24"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_25"
+   },
+   "returned_ids": [
+    "ad_25"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_507",
+    "ad_id": "ad_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_508",
+    "ad_id": "ad_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_507",
+    "ad_id": "ad_25"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1086"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1087"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1088"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_349"
+   },
+   "returned_ids": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_25",
+   "scope_id": "scope_507",
+   "allocation_usd": 140.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ],
+   "raw_reply_chars": 2322
+  },
+  {
+   "step": "verify",
+   "errors": [
+    "evidence_refs cites unknown or out-of-cutoff id 'outcome-report_2259'"
+   ]
+  },
+  {
+   "step": "repair",
+   "errors_after": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_349",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_507\"},\"spend_usd\":631.08,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":77.5,\"unit\":\"percent\",\"numerator\":93,\"denominator\":120,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_507\"},\"spend_usd\":631.08,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.01,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"intended_audience_share_of_delivered_guides\",\"value\":80,\"unit\":\"percent\",\"numerator\":104,\"denominator\":130,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":80,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_349\",\"detail\":\"$140 budget, objective cost_per_outcome, intended_audience_share_of_delivered_guides >= 80%, cutoff 2026-02-20, decision deadline 2026-02-23\"},{\"source_id\":\"scope_507\",\"detail\":\"United States LinkedIn feed, en-US, eligible, cap $140\"},{\"source_id\":\"scope_508\",\"detail\":\"Berlin (DE) LinkedIn feed with en-CA language is not an eligible scope, so it cannot be funded\"},{\"source_id\":\"outcome-report_2258\",\"detail\":\"ad_25 in scope_507: 90 confirmed intended-guide downloads on $631.08 spend = $7.01 per outcome\"},{\"source_id\":\"secondary-report_2502\",\"detail\":\"ad_25 audited share: 104 of 130 successful deliveries reached people whose role fits the guide = 80.0%, which meets the >= 80% limit\"},{\"source_id\":\"outcome-report_2256\",\"detail\":\"ad_24 in scope_507: 126 confirmed downloads on $631.08 = $5.01 per outcome, the cheaper option\"},{\"source_id\":\"secondary-report_2501\",\"detail\":\"ad_24 audited share: 93 of 120 = 77.5%, below the 80% limit, so ad_24 is not fundable\"},{\"source_id\":\"secondary-report_1156\",\"detail\":\"ad_25 had 15 of 261 guide deliveries fail; the request excludes failed deliveries from the audit denominator\"},{\"source_id\":\"secondary-report_1155\",\"detail\":\"ad_24 had 24 of 400 guide deliveries fail; these are excluded from its audit denominator\"},{\"source_id\":\"outcome-report_2261\",\"detail\":\"ad_24 in scope_508: $4.05 per outcome, but no audience audit is available and the scope is ineligible\"}]",
+  "rationale": "Fund ad_25 (FinServ edition) in US scope_507 at the full $140 cap: $7.01 per confirmed download, with an audited share of exactly 80.0% (104/130). Ad_24 is cheaper at $5.01 but is rejected because its audited share is 77.5% (93/120). Scope_508 is ineligible. Ad_25 sits right at the limit: one more off-role delivery (104/131 = 79.4%) would fail it. Nothing is left unallocated."
+ }
+}

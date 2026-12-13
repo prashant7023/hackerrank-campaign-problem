@@ -1,0 +1,247 @@
+{
+ "case_id": "case_556",
+ "seconds": 16.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": [
+    "att.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_556"
+   },
+   "returned_ids": [
+    "scope_1015",
+    "scope_1016"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1015"
+   },
+   "returned_ids": [
+    "delivery_1861",
+    "delivery_1862"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1016"
+   },
+   "returned_ids": [
+    "delivery_1863"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1861"
+   },
+   "returned_ids": [
+    "outcome-report_3911",
+    "outcome-report_3912"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1861"
+   },
+   "returned_ids": [
+    "secondary-report_1930"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1862"
+   },
+   "returned_ids": [
+    "outcome-report_3913",
+    "outcome-report_3914",
+    "outcome-report_3917"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1862"
+   },
+   "returned_ids": [
+    "secondary-report_1931"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1863"
+   },
+   "returned_ids": [
+    "outcome-report_3915",
+    "outcome-report_3916"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1863"
+   },
+   "returned_ids": [
+    "secondary-report_1932"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad_29"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1015",
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad-limit_426"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1015",
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad-limit_427"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1016",
+    "ad_id": "ad_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1861"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1862"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1863"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_556"
+   },
+   "returned_ids": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_1015",
+   "allocation_usd": 72.0
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_1016",
+   "allocation_usd": 35.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ],
+   "raw_reply_chars": 2494
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_556",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 38,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_1015\"},\"spend_usd\":369.32,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.2,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.06,\"unit\":\"percent\",\"numerator\":20,\"denominator\":248,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1015\"},\"spend_usd\":369.32,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.77,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.51,\"unit\":\"percent\",\"numerator\":12,\"denominator\":141,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_1016\"},\"spend_usd\":392.44,\"qualifying_outcomes\":52,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":5.88,\"unit\":\"percent\",\"numerator\":9,\"denominator\":153,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_556\",\"detail\":\"$145 budget, objective cost_per_outcome, number_transfer_failure_rate <= 10%, cutoff 2026-03-12\"},{\"source_id\":\"scope_1015\",\"detail\":\"Dallas\u2013Fort Worth instagram_feed, eligible, cap $72\"},{\"source_id\":\"scope_1016\",\"detail\":\"Houston instagram_feed, eligible, cap $35\"},{\"source_id\":\"ad-limit_426\",\"detail\":\"ad_28 in scope_1015 is capped at $72. The limit took effect 2026-03-11 and is the governing limit.\"},{\"source_id\":\"ad-limit_427\",\"detail\":\"ad_29 in scope_1015 is capped at $72. The limit took effect 2026-03-11.\"},{\"source_id\":\"outcome-report_3912\",\"detail\":\"delivery_1861 (ad_28, scope_1015) produced 88 qualifying households on $369.32 spend, a cost of $4.20 per household.\"},{\"source_id\":\"secondary-report_1930\",\"detail\":\"ad_28 in scope_1015 had a transfer failure rate of 8.06% (20/248), which meets the 10% limit.\"},{\"source_id\":\"outcome-report_3914\",\"detail\":\"delivery_1862 (ad_29, scope_1015) produced 64 qualifying households on $369.32 spend, a cost of $5.77 per household. This is worse than ad_28 in the same scope.\"},{\"source_id\":\"secondary-report_1931\",\"detail\":\"ad_29 in scope_1015 had a transfer failure rate of 8.51% (12/141).\"},{\"source_id\":\"outcome-report_3917\",\"detail\":\"The planning deck credits ad_29 with 88 outcomes across two delivery records. This is a planning attribution only. The delivery-level reports show the 88 count belongs to ad_28 (delivery_1861).\"},{\"source_id\":\"outcome-report_3916\",\"detail\":\"delivery_1863 (ad_29, scope_1016) produced 52 qualifying households on $392.44 spend, a cost of $7.55 per household.\"},{\"source_id\":\"secondary-report_1932\",\"detail\":\"ad_29 in scope_1016 had a transfer failure rate of 5.88% (9/153), which meets the 10% limit.\"}]",
+  "rationale": "Fund ad_28 in Dallas\u2013Fort Worth at $72 ($4.20 per household, 8.06% failures), ahead of ad_29 there ($5.77). The deck's 88 households credited to ad_29 are actually ad_28's delivery-level result. Fund ad_29 in Houston at its $35 cap ($7.55, 5.88% failures). Leave $38 unallocated because both scope caps are full."
+ }
+}

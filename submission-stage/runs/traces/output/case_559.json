@@ -1,0 +1,191 @@
+{
+ "case_id": "case_559",
+ "seconds": 12.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned_ids": [
+    "barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_559"
+   },
+   "returned_ids": [
+    "scope_622"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_622"
+   },
+   "returned_ids": [
+    "delivery_1262",
+    "delivery_1263"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1262"
+   },
+   "returned_ids": [
+    "outcome-report_2648",
+    "outcome-report_2651",
+    "outcome-report_2652"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1262"
+   },
+   "returned_ids": [
+    "secondary-report_1331"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1263"
+   },
+   "returned_ids": [
+    "outcome-report_2649",
+    "outcome-report_2650"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1263"
+   },
+   "returned_ids": [
+    "secondary-report_1332"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_50"
+   },
+   "returned_ids": [
+    "ad_50"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_51"
+   },
+   "returned_ids": [
+    "ad_51"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_622",
+    "ad_id": "ad_50"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_622",
+    "ad_id": "ad_51"
+   },
+   "returned_ids": [
+    "ad-limit_121"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1262"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1263"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_559"
+   },
+   "returned_ids": [
+    "ad_50 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 5.0s [00:05] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_51 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 20.0s [00:20] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_51",
+   "scope_id": "scope_622",
+   "allocation_usd": 62.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_50 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 5.0s [00:05] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_51 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 20.0s [00:20] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+   ],
+   "raw_reply_chars": 1965
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_559",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"allocation_usd\":62}]",
+  "unallocated_budget_usd": 63,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"net_value\",\"value\":null,\"unit\":\"USD\",\"status\":\"pending\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":6.06,\"unit\":\"percent\",\"numerator\":6,\"denominator\":99,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_622\"},\"spend_usd\":115.06,\"qualifying_outcomes\":13,\"primary\":{\"name\":\"net_value\",\"value\":222.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.68,\"unit\":\"percent\",\"numerator\":5,\"denominator\":88,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_559\",\"detail\":\"$125 budget, objective net_value at $26 per retained eligible playset order, late_gift_delivery_rate <= 8%, as_of 2026-12-16, decision deadline 2026-12-19\"},{\"source_id\":\"scope_622\",\"detail\":\"Northeast YouTube in-feed iPadOS en-US 45-54 scope is eligible, cap $125\"},{\"source_id\":\"outcome-report_2650\",\"detail\":\"ad_51 has 13 confirmed retained eligible playset orders on $115.06 spend, net value $222.94 (1.9376 per dollar). 13 meets the 11-outcome minimum.\"},{\"source_id\":\"secondary-report_1332\",\"detail\":\"ad_51 late gift delivery rate is 5/88 = 5.68%, which meets the <= 8% limit\"},{\"source_id\":\"ad-limit_121\",\"detail\":\"Governing $62 ceiling on the ad_51 delivery line, effective 2026-12-15, in effect at as_of\"},{\"source_id\":\"outcome-report_2651\",\"detail\":\"ad_50 qualifying outcomes are pending: the qualification review is still open and settles 2026-12-20, after the 2026-12-19 deadline\"},{\"source_id\":\"secondary-report_1331\",\"detail\":\"ad_50 late gift delivery rate is 6/99 = 6.06%, which meets the limit, but its primary result is unsettled\"},{\"source_id\":\"outcome-report_2648\",\"detail\":\"ad_50 had 99 playset orders placed. This is a funnel count only and does not show retained orders.\"}]",
+  "rationale": "Fund ad_51 at $62, its governing ad-limit_121 ceiling. It has 13 confirmed retained orders (at least 11), net value $222.94 (1.94/$), and 5.68% late delivery. ad_50 is rejected because its outcomes are pending until 2026-12-20, after the deadline, despite 6.06% late delivery. $63 stays unallocated. It could move only if ad_50 settles with at least 11 retained orders or ad_51's ceiling is raised."
+ }
+}

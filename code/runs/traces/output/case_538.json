@@ -1,0 +1,552 @@
+{
+ "case_id": "case_538",
+ "seconds": 17.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "cadbury.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_538"
+   },
+   "returned_ids": [
+    "scope_998",
+    "scope_999",
+    "scope_1000"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_998"
+   },
+   "returned_ids": [
+    "delivery_1832",
+    "delivery_1833"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_999"
+   },
+   "returned_ids": [
+    "delivery_1834",
+    "delivery_1835"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1000"
+   },
+   "returned_ids": [
+    "delivery_1836",
+    "delivery_1837"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1832"
+   },
+   "returned_ids": [
+    "outcome-report_3850",
+    "outcome-report_3851"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1832"
+   },
+   "returned_ids": [
+    "secondary-report_1901"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1833"
+   },
+   "returned_ids": [
+    "outcome-report_3852",
+    "outcome-report_3853"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1833"
+   },
+   "returned_ids": [
+    "secondary-report_1902"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1834"
+   },
+   "returned_ids": [
+    "outcome-report_3854",
+    "outcome-report_3855"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1834"
+   },
+   "returned_ids": [
+    "secondary-report_1903"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1835"
+   },
+   "returned_ids": [
+    "outcome-report_3856",
+    "outcome-report_3857"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1835"
+   },
+   "returned_ids": [
+    "secondary-report_1904"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1836"
+   },
+   "returned_ids": [
+    "outcome-report_3858",
+    "outcome-report_3859"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1836"
+   },
+   "returned_ids": [
+    "secondary-report_1905"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1837"
+   },
+   "returned_ids": [
+    "outcome-report_3860",
+    "outcome-report_3861"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1837"
+   },
+   "returned_ids": [
+    "secondary-report_1906"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "outcome-report_1053",
+    "outcome-report_1054"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": [
+    "secondary-report_588"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "outcome-report_1055",
+    "outcome-report_1056"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": [
+    "secondary-report_589"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": [
+    "outcome-report_4307",
+    "outcome-report_4308"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": [
+    "outcome-report_4403",
+    "outcome-report_4404"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_21"
+   },
+   "returned_ids": [
+    "ad_21"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_23"
+   },
+   "returned_ids": [
+    "ad_23"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_20"
+   },
+   "returned_ids": [
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1143",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1176",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_263",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_264",
+    "ad_id": "ad_20"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1000",
+    "ad_id": "ad_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_998",
+    "ad_id": "ad_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_999",
+    "ad_id": "ad_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1000",
+    "ad_id": "ad_23"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_998",
+    "ad_id": "ad_23"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_999",
+    "ad_id": "ad_23"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 10
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1832"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1833"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1834"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1835"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1836"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1837"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_726"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_727"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2050"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2096"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_538"
+   },
+   "returned_ids": [
+    "ad_21 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 3.3s [00:03] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 6.7s [00:06] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_23",
+   "scope_id": "scope_999",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_21 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 2.0s [00:02] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_21 (campaign) video frame at 4.0s [00:04] of media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "ad_23 (campaign) video frame at 0.5s [00:00] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 3.3s [00:03] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "ad_23 (campaign) video frame at 6.7s [00:06] of media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+   ],
+   "raw_reply_chars": 2734
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_538",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_998\"},\"spend_usd\":533.84,\"qualifying_outcomes\":136,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":4.92,\"unit\":\"percent\",\"numerator\":27,\"denominator\":549,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_998\"},\"spend_usd\":533.84,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.45,\"unit\":\"percent\",\"numerator\":8,\"denominator\":232,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_21\",\"scope\":{\"scope_id\":\"scope_999\"},\"spend_usd\":533.84,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":5.62,\"unit\":\"percent\",\"numerator\":40,\"denominator\":712,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_23\",\"scope\":{\"scope_id\":\"scope_999\"},\"spend_usd\":533.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.18,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"rejected_eligible_area_claim_rate\",\"value\":3.51,\"unit\":\"percent\",\"numerator\":16,\"denominator\":456,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_23\",\"element\":\"Shushing Santa end card with the full offer line\",\"reference\":\"00:03-00:06\",\"proposed_change\":\"Run ad_23 unchanged in Greater London desktop. Do not edit it based on the mobile result.\",\"reason\":\"ad_23 had the lowest settled cost per confirmed claim on desktop ($3.18). ad_21 (Jeff at the postal window, 00:00-00:04) was cheaper only on mobile ($3.93 vs $7.41). No A/B test isolates the creator, the Santa animation or the video length, so no single element earns credit. The ranking is specific to device.\",\"source_id\":\"outcome-report_3857\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_538\",\"detail\":\"$135 budget; objective cost_per_outcome; rejected_eligible_area_claim_rate <= 8%; as_of 2026-12-12; decision deadline 2026-12-14\"},{\"source_id\":\"scope_999\",\"detail\":\"Greater London Facebook feed, desktop/web, eligible, cap $135\"},{\"source_id\":\"scope_998\",\"detail\":\"Greater London Facebook feed, mobile/iOS, eligible but cap $0, so it cannot be funded\"},{\"source_id\":\"scope_1000\",\"detail\":\"West Midlands Android scope is not eligible, so it cannot be funded despite settled results\"},{\"source_id\":\"outcome-report_3857\",\"detail\":\"ad_23 on scope_999: 168 confirmed claims on $533.84 spend, $3.18 per claim\"},{\"source_id\":\"secondary-report_1904\",\"detail\":\"ad_23 on scope_999: rejected-area claim rate 16/456 = 3.51%, meets the 8% limit\"},{\"source_id\":\"outcome-report_3855\",\"detail\":\"ad_21 on scope_999: 64 confirmed claims on $533.84 spend, $8.34 per claim\"},{\"source_id\":\"secondary-report_1903\",\"detail\":\"ad_21 on scope_999: 40/712 = 5.62%, meets the limit but costs more per claim\"},{\"source_id\":\"outcome-report_3851\",\"detail\":\"ad_21 on scope_998 (mobile): $3.93 per claim, the reverse of the desktop ranking; capped at $0\"},{\"source_id\":\"outcome-report_3853\",\"detail\":\"ad_23 on scope_998 (mobile): $7.41 per claim\"},{\"source_id\":\"outcome-report_3861\",\"detail\":\"ad_23 on scope_1000: $4.35 per claim, but the scope is not eligible\"}]",
+  "rationale": "Fund ad_23 in Greater London desktop (scope_999) for the full $135. It has the lowest settled cost per confirmed claim there ($3.18 vs ad_21's $8.34), with a 3.51% rejected-area rate under the 8% limit. The device breakdown matters: the ranking reverses on mobile (ad_21 $3.93), but that scope is capped at $0. West Midlands is ineligible. Nothing is left unallocated."
+ }
+}

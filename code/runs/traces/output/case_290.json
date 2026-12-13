@@ -1,0 +1,203 @@
+{
+ "case_id": "case_290",
+ "seconds": 14.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": [
+    "hersheys.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_290"
+   },
+   "returned_ids": [
+    "scope_824",
+    "scope_825"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_824"
+   },
+   "returned_ids": [
+    "delivery_1582"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_825"
+   },
+   "returned_ids": [
+    "delivery_1583"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1582"
+   },
+   "returned_ids": [
+    "outcome-report_3328",
+    "outcome-report_3329"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1582"
+   },
+   "returned_ids": [
+    "secondary-report_1651"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1583"
+   },
+   "returned_ids": [
+    "outcome-report_3330",
+    "outcome-report_3331"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1583"
+   },
+   "returned_ids": [
+    "secondary-report_1652"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_127"
+   },
+   "returned_ids": [
+    "ad_127"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_128"
+   },
+   "returned_ids": [
+    "ad_128"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_824",
+    "ad_id": "ad_127"
+   },
+   "returned_ids": [
+    "ad-limit_252",
+    "ad-limit_253",
+    "ad-limit_254"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_825",
+    "ad_id": "ad_128"
+   },
+   "returned_ids": [
+    "ad-limit_255"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1582"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1583"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_290"
+   },
+   "returned_ids": [
+    "ad_127 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 10.0s [00:10] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_128 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 2.0s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 4.0s [00:04] of media/hersheys/creme-bars-6s-1071196952278470.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_128",
+   "scope_id": "scope_825",
+   "allocation_usd": 80.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_127 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 10.0s [00:10] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_128 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 2.0s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 4.0s [00:04] of media/hersheys/creme-bars-6s-1071196952278470.mp4"
+   ],
+   "raw_reply_chars": 2215
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_290",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"allocation_usd\":80}]",
+  "unallocated_budget_usd": 80,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_824\"},\"spend_usd\":1167.48,\"qualifying_outcomes\":216,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.41,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.38,\"unit\":\"percent\",\"numerator\":27,\"denominator\":423,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_825\"},\"spend_usd\":1167.48,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.59,\"unit\":\"percent\",\"numerator\":88,\"denominator\":1160,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_290\",\"detail\":\"$160 budget, objective cost_per_outcome, featured_bar_substitution_rate <= 10%, as_of 2026-05-06, decision deadline 2026-05-10\"},{\"source_id\":\"scope_824\",\"detail\":\"Northeast instagram_feed tablet scope is eligible, cap $160\"},{\"source_id\":\"scope_825\",\"detail\":\"Midwest instagram_feed Android mobile scope is eligible, cap $160\"},{\"source_id\":\"outcome-report_3329\",\"detail\":\"ad_127/scope_824 had 216 retained orders with a featured Creme Bar on $1,167.48 spend, $5.41 per outcome, confirmed\"},{\"source_id\":\"secondary-report_1651\",\"detail\":\"ad_127/scope_824 substitution rate was 27/423 = 6.38%, which meets the <= 10% limit\"},{\"source_id\":\"ad-limit_253\",\"detail\":\"Governing limit for ad_127, effective 2026-05-05, sets $0 with no remaining capacity; local stock cannot be transferred\"},{\"source_id\":\"ad-limit_252\",\"detail\":\"The earlier $160 provisional allocation for ad_127 is superseded by ad-limit_253\"},{\"source_id\":\"ad-limit_254\",\"detail\":\"The $160 release for ad_127 takes effect 2026-05-11, after as_of and after the 2026-05-10 decision deadline, so it cannot back spend before the cutoff\"},{\"source_id\":\"outcome-report_3331\",\"detail\":\"ad_128/scope_825 had 162 retained orders on $1,167.48 spend, $7.21 per outcome, confirmed\"},{\"source_id\":\"secondary-report_1652\",\"detail\":\"ad_128/scope_825 substitution rate was 88/1160 = 7.59%, which meets the <= 10% limit\"},{\"source_id\":\"ad-limit_255\",\"detail\":\"Governing limit for ad_128 approves $80 of local backup capacity, effective 2026-05-05\"}]",
+  "rationale": "We fund ad_128 in Midwest scope_825 with $80. That is its governing cap, at $7.21 per retained order and 7.59% substitution, within the limit. ad_127 is cheaper at $5.41 but cannot be funded: ad-limit_253 sets it to $0. Its $160 release under ad-limit_254 takes effect 2026-05-11, after the deadline. $80 stays unallocated."
+ }
+}

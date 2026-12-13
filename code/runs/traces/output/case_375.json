@@ -1,0 +1,208 @@
+{
+ "case_id": "case_375",
+ "seconds": 18.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned_ids": [
+    "lovable.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_375"
+   },
+   "returned_ids": [
+    "scope_1415",
+    "scope_1416"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1415"
+   },
+   "returned_ids": [
+    "delivery_2420"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1416"
+   },
+   "returned_ids": [
+    "delivery_2421"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2420"
+   },
+   "returned_ids": [
+    "outcome-report_5075",
+    "outcome-report_5076"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2420"
+   },
+   "returned_ids": [
+    "secondary-report_2431"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2421"
+   },
+   "returned_ids": [
+    "outcome-report_5077",
+    "outcome-report_5078"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2421"
+   },
+   "returned_ids": [
+    "secondary-report_2432"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_113"
+   },
+   "returned_ids": [
+    "ad_113"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_114"
+   },
+   "returned_ids": [
+    "ad_114"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1415",
+    "ad_id": "ad_113"
+   },
+   "returned_ids": [
+    "ad-limit_553",
+    "ad-limit_554",
+    "ad-limit_556"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1416",
+    "ad_id": "ad_114"
+   },
+   "returned_ids": [
+    "ad-limit_555"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2420"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2421"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_375"
+   },
+   "returned_ids": [
+    "ad_113 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope_id": "scope_1415",
+   "allocation_usd": 82.0
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope_id": "scope_1416",
+   "allocation_usd": 63.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_113 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_113 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_114 (campaign) video frame at 10.0s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+   ],
+   "raw_reply_chars": 3658
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_375",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1415\"},\"allocation_usd\":82},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1416\"},\"allocation_usd\":48}]",
+  "unallocated_budget_usd": 15,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_113\",\"scope\":{\"scope_id\":\"scope_1415\"},\"spend_usd\":664.2,\"qualifying_outcomes\":102,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":42,\"denominator\":546,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_114\",\"scope\":{\"scope_id\":\"scope_1416\"},\"spend_usd\":664.2,\"qualifying_outcomes\":66,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.06,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.45,\"unit\":\"percent\",\"numerator\":42,\"denominator\":564,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":null,\"element\":\"on-screen workflow check\",\"reference\":\"00:05-00:10\",\"proposed_change\":\"Add a visible 'verify the prescribed workflow, then check the published URL' step between the prompt frame (00:05) and the finished-schedule frame (00:10). Then test whether placing it early or late changes verified outcomes.\",\"reason\":\"Both ads use the same video. The sampled frames at 00:00, 00:05 and 00:10 show the group-chat hook, the prompt and the finished schedule, but no workflow check. The check appears only in the ad copy, so its on-screen timing is untested.\",\"source_id\":\"ad_113\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Workflow check shown early (before build, ~00:03)\",\"Workflow check shown late (before publish, ~00:10)\"],\"varied\":[\"timing of the on-screen workflow-check step\"],\"held_fixed\":[\"same video base media/lovable/tools-that-fit-15s-2671352843267916.mp4\",\"same ad copy\",\"same scope (single region/OS)\",\"youtube_in_feed mobile en-US\",\"same starter brief\",\"same 3-day verification window\"],\"decision_rule\":\"Switch to the late-check arm if its cost per verified first published working project is lower and its post_publish_verification_failure_rate stays <= 10% once both arms settle. Otherwise keep the early-check arm.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_375\",\"detail\":\"$145 budget, cost_per_outcome objective, failure rate <= 10%, as_of 2026-02-04\"},{\"source_id\":\"scope_1415\",\"detail\":\"Northeast iOS youtube_in_feed eligible, cap $110\"},{\"source_id\":\"scope_1416\",\"detail\":\"West Coast Android youtube_in_feed eligible, cap $90\"},{\"source_id\":\"ad-limit_554\",\"detail\":\"ad_113 governing cap $82, effective 2026-02-03 (supersedes ad-limit_553 $94)\"},{\"source_id\":\"ad-limit_556\",\"detail\":\"$145 limit for ad_113 effective 2026-02-08, after as_of, so it cannot back today's booking\"},{\"source_id\":\"ad-limit_555\",\"detail\":\"ad_114 governing cap $63; shared $130 cap reduces it to $48\"},{\"source_id\":\"outcome-report_5076\",\"detail\":\"ad_113: 102 verified outcomes on $664.20 spend, $6.51 per outcome\"},{\"source_id\":\"secondary-report_2431\",\"detail\":\"ad_113 failure rate 42/546 = 7.69%, meets the 10% limit\"},{\"source_id\":\"outcome-report_5078\",\"detail\":\"ad_114: 66 verified outcomes on $664.20 spend, $10.06 per outcome\"},{\"source_id\":\"secondary-report_2432\",\"detail\":\"ad_114 failure rate 42/564 = 7.45%, meets the 10% limit\"}]",
+  "rationale": "Fund ad_113 at its $82 cap because it has the lowest cost per outcome ($6.51, 7.69% failures). ad_114 ($10.06, 7.45%) gets $48, the remainder of the $130 shared cap effective 2026-02-03. $15 stays unallocated. The $145 limit from 2026-02-08 is not yet in effect. No completed test isolates when the workflow check appears; the proposed early-vs-late test addresses that question."
+ }
+}

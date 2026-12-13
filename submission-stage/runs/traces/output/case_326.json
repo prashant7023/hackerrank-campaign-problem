@@ -1,0 +1,227 @@
+{
+ "case_id": "case_326",
+ "seconds": 20.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": [
+    "fanout.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_326"
+   },
+   "returned_ids": [
+    "scope_1240",
+    "scope_1241"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1240"
+   },
+   "returned_ids": [
+    "delivery_2181",
+    "delivery_2182"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1241"
+   },
+   "returned_ids": [
+    "delivery_2183"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2181"
+   },
+   "returned_ids": [
+    "outcome-report_4581",
+    "outcome-report_4582"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2181"
+   },
+   "returned_ids": [
+    "secondary-report_2218"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2182"
+   },
+   "returned_ids": [
+    "outcome-report_4583",
+    "outcome-report_4584"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2182"
+   },
+   "returned_ids": [
+    "secondary-report_2219"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2183"
+   },
+   "returned_ids": [
+    "outcome-report_4585",
+    "outcome-report_4586"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2183"
+   },
+   "returned_ids": [
+    "secondary-report_2220"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_58"
+   },
+   "returned_ids": [
+    "ad_58"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_61"
+   },
+   "returned_ids": [
+    "ad_61"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_59"
+   },
+   "returned_ids": [
+    "ad_59"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1240",
+    "ad_id": "ad_58"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1241",
+    "ad_id": "ad_59"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1240",
+    "ad_id": "ad_61"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2181"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2182"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2183"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_326"
+   },
+   "returned_ids": []
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope_id": "scope_1240",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [],
+   "raw_reply_chars": 4558
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_326",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1240\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_58\",\"scope\":{\"scope_id\":\"scope_1240\"},\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":9.68,\"unit\":\"percent\",\"numerator\":18,\"denominator\":186,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_61\",\"scope\":{\"scope_id\":\"scope_1240\"},\"spend_usd\":216.54,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.81,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"two_channel_publication_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"numerator\":15,\"denominator\":183,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_61\",\"element\":\"Landing instruction line\",\"reference\":\"copy line: 'Open on the scheduled post preview'\",\"proposed_change\":\"Keep this line exactly as shipped. It is the scheduled-post preview wording that placement approval requires.\",\"reason\":\"Only the funded creative that names the preview passes the placement condition. ad_58 points to the calendar instead.\",\"source_id\":\"ad_61\"},{\"ad_variant_id\":\"ad_61\",\"element\":\"Checklist line\",\"reference\":\"copy line: 'Scheduling checklist'\",\"proposed_change\":\"Keep the checklist visible alongside the preview wording.\",\"reason\":\"Placement approval requires preview wording with a checklist. ad_61 ran at an 8.20% two-channel failure rate (15/183) against 9.68% for ad_58, at the same $4.81 cost per outcome. That gap is not isolated to the checklist, because the landing line also differs.\",\"source_id\":\"secondary-report_2219\"},{\"ad_variant_id\":\"ad_61\",\"element\":\"Pointer to both publishing statuses\",\"reference\":null,\"proposed_change\":\"Do not add a 'both publishing statuses' line to the funded creative yet. Test it first (see proposed comparison).\",\"reason\":\"No ad in the pack mentions per-channel publishing status, so there is no evidence it helps. Changing the approved copy now would also risk the placement review.\",\"source_id\":\"ad_61\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Preview + checklist (ad_61 as shipped)\",\"Preview + checklist + both channel publishing statuses\"],\"varied\":[\"instruction line pointing to both channels' publishing statuses\"],\"held_fixed\":[\"scheduled-post preview wording\",\"Scheduling checklist line\",\"CTA 'Schedule a test post'\",\"scope_1240 US Eastern workspace_prompt desktop macOS en-US 25-34\",\"3-day two-channel failure window\"],\"decision_rule\":\"Switch to the status-pointer arm if its cost per first confirmed two-channel cross-post is lower and its two_channel_publication_failure_rate stays <= 12% once both arms have settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_326\",\"detail\":\"$135 budget, cost_per_outcome objective, two_channel_publication_failure_rate <= 12%, as_of 2026-04-09\"},{\"source_id\":\"scope_1240\",\"detail\":\"US Eastern workspace_prompt is eligible, with a $135 cap\"},{\"source_id\":\"scope_1241\",\"detail\":\"US Pacific is not eligible, so ad_59 ($3.63/outcome) cannot be funded\"},{\"source_id\":\"ad_61\",\"detail\":\"Copy includes 'Open on the scheduled post preview' and 'Scheduling checklist', which meets the placement condition\"},{\"source_id\":\"ad_58\",\"detail\":\"Copy is 'Open on the calendar' with no checklist, which fails the placement condition\"},{\"source_id\":\"ad_59\",\"detail\":\"Has a checklist but uses calendar wording, and its only scope is ineligible\"},{\"source_id\":\"outcome-report_4584\",\"detail\":\"ad_61: 45 confirmed outcomes on $216.54 spend, $4.81 per outcome\"},{\"source_id\":\"secondary-report_2219\",\"detail\":\"ad_61: 15/183 = 8.20% failure rate, meets the 12% limit\"},{\"source_id\":\"outcome-report_4582\",\"detail\":\"ad_58: 45 outcomes on $216.54 spend, $4.81 per outcome\"},{\"source_id\":\"secondary-report_2218\",\"detail\":\"ad_58: 18/186 = 9.68% failure rate\"},{\"source_id\":\"outcome-report_4586\",\"detail\":\"ad_59: 63 outcomes, $3.63 per outcome, in ineligible scope_1241\"}]",
+  "rationale": "Fund ad_61 with $135 in scope_1240. It is the only eligible ad with the required preview wording and checklist, at $4.81 per outcome and 8.20% failure. Default ad_58 fails the placement condition, and ad_59's scope is ineligible. Nothing is left unallocated. Adding a pointer to both channel statuses is untested, so test it before changing the copy."
+ }
+}

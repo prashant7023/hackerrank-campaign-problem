@@ -1,0 +1,247 @@
+{
+ "case_id": "case_305",
+ "seconds": 27.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_305"
+   },
+   "returned_ids": [
+    "scope_1229",
+    "scope_1230"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1229"
+   },
+   "returned_ids": [
+    "delivery_2166",
+    "delivery_2167"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1230"
+   },
+   "returned_ids": [
+    "delivery_2168"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2166"
+   },
+   "returned_ids": [
+    "outcome-report_4549",
+    "outcome-report_4550",
+    "outcome-report_5258"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2166"
+   },
+   "returned_ids": [
+    "secondary-report_2206"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2167"
+   },
+   "returned_ids": [
+    "outcome-report_4551",
+    "outcome-report_4552",
+    "outcome-report_5259"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2167"
+   },
+   "returned_ids": [
+    "secondary-report_2207"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2168"
+   },
+   "returned_ids": [
+    "outcome-report_4553",
+    "outcome-report_4554"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2168"
+   },
+   "returned_ids": [
+    "secondary-report_2208"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_213"
+   },
+   "returned_ids": [
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_212"
+   },
+   "returned_ids": [
+    "ad_212"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_02"
+   },
+   "returned_ids": [
+    "ad_02"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1230",
+    "ad_id": "ad_02"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1229",
+    "ad_id": "ad_212"
+   },
+   "returned_ids": [
+    "ad-limit_889",
+    "ad-limit_890",
+    "ad-limit_892"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1229",
+    "ad_id": "ad_213"
+   },
+   "returned_ids": [
+    "ad-limit_887",
+    "ad-limit_888",
+    "ad-limit_891"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_305"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2166"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2167"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2168"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_305"
+   },
+   "returned_ids": [
+    "ad_213 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_212 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_02 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_213",
+   "scope_id": "scope_1229",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_213 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_212 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "ad_02 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg"
+   ],
+   "raw_reply_chars": 5651
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_305",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_213\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":49,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.82,\"unit\":\"percent\",\"numerator\":42,\"denominator\":476,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_212\",\"scope\":{\"scope_id\":\"scope_1229\"},\"spend_usd\":689.43,\"qualifying_outcomes\":36,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":19.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.8,\"unit\":\"percent\",\"numerator\":35,\"denominator\":357,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_213\",\"element\":\"written anchoring safety headline plus model-check caption\",\"reference\":\"Image overlay 'Anchoring furniture keeps homes safer'; copy line 'Check your dresser model before you request IKEA\u2019s free wall-anchoring kit.'\",\"proposed_change\":\"Keep as served. This is the rollout-ready package for the New York model-check slot.\",\"reason\":\"The signed handoff requires the written anchoring safety headline and the model-check caption in this slot. The served ad_213 image shows the headline over an upright white dresser, a woman holding a drill and a child playing. The caption is the model-check line. ad_213 also has the lower cost per outcome ($14.07 vs $19.15) and rejection rate 8.82% (limit 12%).\",\"source_id\":\"ad-limit_891\"},{\"ad_variant_id\":\"ad_212\",\"element\":\"demonstration-only tilt visual\",\"reference\":\"Image: tilted white dresser with open drawers spilling contents, woman pointing, no headline text\",\"proposed_change\":\"Do not traffic in this slot. Rework is needed only if a headline plus model-check package is built without the tilt-only visual.\",\"reason\":\"The governing handoff says 'Do not ship the demonstration-only tilt visual in this slot.' The served asset has no written safety headline. Its file is also a preview master, which is for production reference only.\",\"source_id\":\"ad-limit_892\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_305\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Served image as a whole. arm_01/ad_213 is a headline-led family-context image with an upright dresser, a drill and a child. arm_02/ad_212 is a tilted dresser with open drawers and no headline overlay.\"],\"held_fixed\":[\"ad copy (identical model-check line)\",\"CTA Learn More\",\"randomized eligible audience\",\"placement scope_1229 (NYC Google display, iOS, en-US)\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"arm_01 (ad_213): $689.43 spend, 49 confirmed eligible kit requests, $14.07 per outcome, rejection rate 8.82% (42/476), meets the limit. arm_02 (ad_212): $689.43 spend, 36 confirmed requests, $19.15 per outcome, rejection rate 9.8% (35/357), meets the limit. Nothing is pending. The test credits the whole image package, not a single element: the headline, dresser state, props and the child all changed together. It supports funding ad_213. ad_212 is also excluded by the signed handoff.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_213 as served\",\"ad_213 with visible wall-anchor strap on upright dresser\"],\"varied\":[\"Image detail only: add a visible wall-anchoring strap/bracket fixing the upright dresser to the wall. No tilt and no open drawers.\"],\"held_fixed\":[\"headline 'Anchoring furniture keeps homes safer'\",\"model-check caption copy\",\"CTA Learn More\",\"audience\",\"placement scope_1229\",\"offer (free kit)\",\"destination\",\"randomized assignment and fulfillment-confirmed once-per-request counting\"],\"decision_rule\":\"Switch to the strap variant if its fulfillment-confirmed cost per eligible kit request is lower than ad_213's, with kit_eligibility_rejection_rate <= 12%, both settled. Otherwise keep ad_213 as served.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_305\",\"detail\":\"$120 budget, cost_per_outcome objective, kit_eligibility_rejection_rate <= 12%, as_of 2026-01-29\"},{\"source_id\":\"scope_1229\",\"detail\":\"New York City Google display mobile iOS en-US, eligible, cap $120\"},{\"source_id\":\"scope_1230\",\"detail\":\"Chicago scope not eligible, so ad_02 is not fundable\"},{\"source_id\":\"ad-limit_891\",\"detail\":\"Governing signed handoff for ad_213: needs headline and model-check caption, no tilt-only visual, cap $120\"},{\"source_id\":\"ad-limit_892\",\"detail\":\"Governing signed handoff for ad_212: tilt-only visual barred from this slot\"},{\"source_id\":\"ad-limit_887\",\"detail\":\"Preliminary spec superseded by the signed handoff; not governing\"},{\"source_id\":\"outcome-report_5258\",\"detail\":\"ad_213: 49 confirmed eligible kit requests\"},{\"source_id\":\"secondary-report_2206\",\"detail\":\"ad_213 rejection 42/476 = 8.82%\"},{\"source_id\":\"outcome-report_5259\",\"detail\":\"ad_212: 36 confirmed eligible kit requests\"},{\"source_id\":\"secondary-report_2207\",\"detail\":\"ad_212 rejection 35/357 = 9.8%\"},{\"source_id\":\"ab-test_305\",\"detail\":\"Randomized pilot: ad_213 vs ad_212, same copy, CTA, audience, placement, offer and destination\"},{\"source_id\":\"delivery_2166\",\"detail\":\"ad_213 served payload, $689.43 spend\"},{\"source_id\":\"delivery_2167\",\"detail\":\"ad_212 served payload, $689.43 spend\"}]",
+  "rationale": "Fund ad_213 at $120 in New York (scope_1229): $14.07 per confirmed kit request, 8.82% rejection, and its image carries the required 'Anchoring furniture keeps homes safer' headline. ad_212 is rejected: its tilted-dresser image without a headline breaks the signed handoff (ad-limit_892), and it is costlier at $19.15. Chicago is ineligible. Nothing is unallocated; the anchor-strap image test is a plan for later."
+ }
+}

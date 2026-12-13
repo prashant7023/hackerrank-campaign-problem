@@ -1,0 +1,263 @@
+{
+ "case_id": "case_612",
+ "seconds": 32.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": [
+    "att.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_612"
+   },
+   "returned_ids": [
+    "scope_1371",
+    "scope_1372"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1371"
+   },
+   "returned_ids": [
+    "delivery_2360",
+    "delivery_2361"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1372"
+   },
+   "returned_ids": [
+    "delivery_2362"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2360"
+   },
+   "returned_ids": [
+    "outcome-report_4955",
+    "outcome-report_4956",
+    "outcome-report_5228"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2360"
+   },
+   "returned_ids": [
+    "secondary-report_2371"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2361"
+   },
+   "returned_ids": [
+    "outcome-report_4957",
+    "outcome-report_4958",
+    "outcome-report_5229"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2361"
+   },
+   "returned_ids": [
+    "secondary-report_2372"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2362"
+   },
+   "returned_ids": [
+    "outcome-report_4959",
+    "outcome-report_4960"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2362"
+   },
+   "returned_ids": [
+    "secondary-report_2373"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_196"
+   },
+   "returned_ids": [
+    "ad_196"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_197"
+   },
+   "returned_ids": [
+    "ad_197"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_151"
+   },
+   "returned_ids": [
+    "ad_151"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1372",
+    "ad_id": "ad_151"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1371",
+    "ad_id": "ad_196"
+   },
+   "returned_ids": [
+    "ad-limit_797",
+    "ad-limit_798",
+    "ad-limit_801"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1371",
+    "ad_id": "ad_197"
+   },
+   "returned_ids": [
+    "ad-limit_799",
+    "ad-limit_800",
+    "ad-limit_802"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_612"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2360"
+   },
+   "returned_ids": [
+    "video-segment_540",
+    "video-segment_541",
+    "video-segment_542"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2361"
+   },
+   "returned_ids": [
+    "video-segment_537",
+    "video-segment_538",
+    "video-segment_539"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2362"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_612"
+   },
+   "returned_ids": [
+    "ad_196 (campaign) video frame at 2.3s [00:02] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_196 (campaign) video frame at 3.6s [00:03] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_196 (campaign) video frame at 4.9s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_197 (campaign) video frame at 7.9s [00:07] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_197 (campaign) video frame at 9.5s [00:09] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_197 (campaign) video frame at 11.0s [00:10] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_151 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_197",
+   "scope_id": "scope_1371",
+   "allocation_usd": 145.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_196 (campaign) video frame at 2.3s [00:02] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_196 (campaign) video frame at 3.6s [00:03] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_196 (campaign) video frame at 4.9s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_197 (campaign) video frame at 7.9s [00:07] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_197 (campaign) video frame at 9.5s [00:09] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_197 (campaign) video frame at 11.0s [00:10] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_151 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg"
+   ],
+   "raw_reply_chars": 6324
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_612",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1371\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_196\",\"scope\":{\"scope_id\":\"scope_1371\"},\"spend_usd\":599.76,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":31.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"numerator\":25,\"denominator\":340,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_197\",\"scope\":{\"scope_id\":\"scope_1371\"},\"spend_usd\":599.76,\"qualifying_outcomes\":26,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":23.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"numerator\":24,\"denominator\":372,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_197\",\"element\":\"Price-led end card with the four-line qualifier\",\"reference\":\"00:09-00:11\",\"proposed_change\":\"Keep this end card as the rollout creative. It shows 'AT&T unlimited starting at $25 mo per line' together with 'for 4 lines' and the terms line.\",\"reason\":\"The signed handoff clears the slot only if the starting monthly price and the four-line qualifier are both legible on screen. Both are legible in the footage ad_197 played, which ran 7200-11600ms. The 8607-10323ms segment drew the most CTA clicks of any segment (66).\",\"source_id\":\"video-segment_538\"},{\"ad_variant_id\":\"ad_197\",\"element\":\"Timing of the four-line qualifier\",\"reference\":\"00:07-00:08\",\"proposed_change\":\"Test showing 'for 4 lines' from the first price frame rather than adding it later.\",\"reason\":\"In the frame at 7.9s, '$25 mo per line' appears without 'for 4 lines'. In that window 2,631 of 12,526 playbacks dropped off and the segment drew only 40 CTA clicks. This is a hypothesis to test, not a credited effect.\",\"source_id\":\"video-segment_537\"},{\"ad_variant_id\":\"ad_196\",\"element\":\"'Same phones. New plan.' opener with no price\",\"reference\":\"00:02-00:05\",\"proposed_change\":\"Do not traffic this cut in the price-led slot.\",\"reason\":\"The footage ad_196 played (1700-5400ms) shows only 'Same phones. New plan.' and a hand holding phones. No starting price or four-line qualifier appears, so it fails the governing condition in ad-limit_801.\",\"source_id\":\"ad-limit_801\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_612\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Footage window played: price-led end card at 7.2-11.6s (ad_197) vs the 'Same phones' opener at 1.7-5.4s (ad_196)\",\"CTA: Shop Now (ad_197) vs Learn More (ad_196)\"],\"held_fixed\":[\"Randomized eligible audience\",\"Placement (scope_1371 Instagram feed)\",\"Delivery date\",\"Qualifying cohort\",\"Offer\",\"Destination\",\"Ad copy\",\"Spend ($599.76 each)\"],\"finding\":\"Primary result: arm_01 (ad_197) produced 26 qualifying households at $23.07 each, against 19 at $31.57 for arm_02 (ad_196). Secondary result: transfer failure was 6.45% (24/372) for arm_01 and 7.35% (25/340) for arm_02, so both met the <=10% limit. Both results are settled and nothing is pending. Two things changed at once, presentation and CTA, so neither can be credited on its own. ad_196 started more switches (204 vs 186) but finished fewer. The test supports funding ad_197, which is also the only cut that passes the signed creative condition.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_197 as delivered (qualifier appears at ~00:09)\",\"ad_197 with 'for 4 lines' visible from the first price frame (00:07)\"],\"varied\":[\"Timing of the four-line qualifier on the price end card\"],\"held_fixed\":[\"$25/mo starting-price cue\",\"Audience\",\"Dallas\u2013Fort Worth Instagram feed placement\",\"Offer\",\"Destination\",\"Shop Now CTA\",\"Caption\"],\"decision_rule\":\"Switch to the early-qualifier cut if its cost per household with four active lines and completed ports, measured on cohorts whose 7-day window has closed, is lower than the current cut's and its number_transfer_failure_rate stays <=10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_612\",\"detail\":\"$145 budget, objective cost_per_outcome, number_transfer_failure_rate <=10%, as_of 2026-03-13\"},{\"source_id\":\"scope_1371\",\"detail\":\"Dallas\u2013Fort Worth Instagram feed is eligible, capped at $145\"},{\"source_id\":\"scope_1372\",\"detail\":\"Houston is not eligible; ad_151 ($7.28, 7.32%) is a benchmark only\"},{\"source_id\":\"ad-limit_802\",\"detail\":\"Governing signed handoff for ad_197: $145 cap; price and four-line qualifier must be legible in the footage played\"},{\"source_id\":\"ad-limit_801\",\"detail\":\"Governing signed handoff for ad_196: same condition, which ad_196's played footage fails\"},{\"source_id\":\"ad-limit_799\",\"detail\":\"Preliminary 'unpriced Same phones' spec, superseded and not governing\"},{\"source_id\":\"outcome-report_5229\",\"detail\":\"ad_197: 26 qualifying households\"},{\"source_id\":\"secondary-report_2372\",\"detail\":\"ad_197 transfer failure 24/372 = 6.45%\"},{\"source_id\":\"outcome-report_5228\",\"detail\":\"ad_196: 19 qualifying households\"},{\"source_id\":\"secondary-report_2371\",\"detail\":\"ad_196 transfer failure 25/340 = 7.35%\"},{\"source_id\":\"outcome-report_4955\",\"detail\":\"ad_196: 204 household switches started\"},{\"source_id\":\"outcome-report_4957\",\"detail\":\"ad_197: 186 household switches started\"},{\"source_id\":\"ab-test_612\",\"detail\":\"Randomized test of ad_197 vs ad_196; presentation and CTA both changed\"},{\"source_id\":\"video-segment_540\",\"detail\":\"ad_196 played from 1700ms, in the 'Same phones' opener\"},{\"source_id\":\"video-segment_542\",\"detail\":\"ad_196 played to 5400ms, still with no price or qualifier on screen\"},{\"source_id\":\"video-segment_537\",\"detail\":\"ad_197 played from 7200ms; the price shows without the qualifier at 7.9s\"},{\"source_id\":\"video-segment_538\",\"detail\":\"ad_197 8607-10323ms: '$25 mo per line' plus 'for 4 lines', 66 CTA clicks\"},{\"source_id\":\"video-segment_539\",\"detail\":\"ad_197 played to 11600ms with the price and qualifier legible\"}]",
+  "rationale": "Fund ad_197 in Dallas\u2013Fort Worth at the $145 cap. It costs $23.07 per household (26 outcomes) with 6.45% transfer failure, and its played footage shows '$25 mo per line' plus 'for 4 lines' (00:09-00:11). ad_196 ($31.57, 7.35%) is rejected because its played opener (00:02-00:05) shows no price or qualifier, as required by ad-limit_801. Houston is ineligible, and nothing is left unallocated."
+ }
+}

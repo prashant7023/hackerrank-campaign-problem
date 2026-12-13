@@ -1,0 +1,265 @@
+{
+ "case_id": "case_86",
+ "seconds": 28.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": [
+    "hersheys.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_86"
+   },
+   "returned_ids": [
+    "scope_1106",
+    "scope_1107"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1106"
+   },
+   "returned_ids": [
+    "delivery_1995",
+    "delivery_1996"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1107"
+   },
+   "returned_ids": [
+    "delivery_1997"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1995"
+   },
+   "returned_ids": [
+    "outcome-report_4191",
+    "outcome-report_4192",
+    "outcome-report_5250"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1995"
+   },
+   "returned_ids": [
+    "secondary-report_2059"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1996"
+   },
+   "returned_ids": [
+    "outcome-report_4193",
+    "outcome-report_4194",
+    "outcome-report_5251"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1996"
+   },
+   "returned_ids": [
+    "secondary-report_2060"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1997"
+   },
+   "returned_ids": [
+    "outcome-report_4195",
+    "outcome-report_4196"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1997"
+   },
+   "returned_ids": [
+    "secondary-report_2061"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_208"
+   },
+   "returned_ids": [
+    "ad_208"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_209"
+   },
+   "returned_ids": [
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_130"
+   },
+   "returned_ids": [
+    "ad_130"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1107",
+    "ad_id": "ad_130"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1106",
+    "ad_id": "ad_208"
+   },
+   "returned_ids": [
+    "ad-limit_863",
+    "ad-limit_864",
+    "ad-limit_867"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1106",
+    "ad_id": "ad_209"
+   },
+   "returned_ids": [
+    "ad-limit_865",
+    "ad-limit_866",
+    "ad-limit_868"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_86"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1995"
+   },
+   "returned_ids": [
+    "video-segment_606",
+    "video-segment_607",
+    "video-segment_608"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1996"
+   },
+   "returned_ids": [
+    "video-segment_603",
+    "video-segment_604",
+    "video-segment_605"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1997"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_86"
+   },
+   "returned_ids": [
+    "ad_208 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_208 (campaign) video frame at 1.6s [00:01] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_208 (campaign) video frame at 2.7s [00:02] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_209 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_209 (campaign) video frame at 1.6s [00:01] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_209 (campaign) video frame at 2.7s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_130 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_130 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_208",
+   "scope_id": "scope_1106",
+   "allocation_usd": 160.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_208 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_208 (campaign) video frame at 1.6s [00:01] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_208 (campaign) video frame at 2.7s [00:02] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_209 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_209 (campaign) video frame at 1.6s [00:01] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_209 (campaign) video frame at 2.7s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_130 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_130 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4"
+   ],
+   "raw_reply_chars": 5370
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_86",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_208\",\"scope\":{\"scope_id\":\"scope_1106\"},\"spend_usd\":791.44,\"qualifying_outcomes\":101,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":6.52,\"unit\":\"percent\",\"numerator\":24,\"denominator\":368,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_209\",\"scope\":{\"scope_id\":\"scope_1106\"},\"spend_usd\":791.44,\"qualifying_outcomes\":75,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.41,\"unit\":\"percent\",\"numerator\":32,\"denominator\":432,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_208\",\"element\":\"Opening shot: train rider visibly holding the bar\",\"reference\":\"00:00-00:01\",\"proposed_change\":\"Keep this opening for the Northeast commuter-story placement. A blonde rider in a yellow top is on a subway car holding a HERSHEY'S Creme Bar at 00:00, then takes a bite at 00:01.\",\"reason\":\"The governing signed handoff says the bar must be introduced with the train rider visibly holding it. ad_208's delivered footage meets that.\",\"source_id\":\"ad-limit_867\"},{\"ad_variant_id\":\"ad_209\",\"element\":\"Opening shot: isolated pack shot\",\"reference\":\"00:00-00:02\",\"proposed_change\":\"Do not traffic ad_209 in this placement. Its opening is an isolated hand holding a Salted Caramel Creme wrapper at 00:00, then an Affogato wrapper at 00:01-00:02, against a blurred train with no rider shown. If it is re-cut, it would need to open on a rider holding the bar.\",\"reason\":\"The governing signed handoff says an isolated pack shot cannot fill this reservation and that the limit applies to the footage that actually played.\",\"source_id\":\"ad-limit_868\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_86\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Video asset: ad_209 is the 6s cut (creme-bars-6s) and opens on an isolated pack shot at 00:00-00:02\",\"ad_208 is the 15s cut (creme-bars-15s) and opens on a train rider holding the bar at 00:00-00:01\"],\"held_fixed\":[\"Ad copy 'Check which featured HERSHEY'S Creme Bars are available at a participating retailer.'\",\"CTA Shop Now\",\"Randomized eligible audience\",\"Placement scope_1106\",\"Delivery date 2026-04-24\",\"Spend $791.44 per arm\",\"Offer and destination\"],\"finding\":\"arm_02 (ad_208): $791.44 spend, 101 retained orders, $7.84 per outcome, substitution 6.52% (24/368). arm_01 (ad_209): $791.44 spend, 75 retained orders, $10.55 per outcome, substitution 7.41% (32/432). Both arms are confirmed and both meet the 10% limit; nothing is pending. ad_209 drew more clicks (2059 vs 1581) and more orders placed (432 vs 368) but retained fewer qualifying orders. Hold in the first second was equal (about 79% for both: 11905/15070 vs 12391/15685). The test changed the opening and the cut length together, so neither element can be credited on its own. ad_209 also breaks the governing rider-holding condition. The plan is ad_208 at the $160 cap.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_208 current copy ('Check which featured\u2026')\",\"ad_208 with flavor-choice copy ('Salted Caramel or Affogato? Take your pick.')\"],\"varied\":[\"Ad copy/caption line only\"],\"held_fixed\":[\"ad_208 15s footage with rider-holding-bar opening at 00:00-00:01\",\"Audience of scope_1106 (Northeast, iOS, 55+, en-US)\",\"youtube_in_feed placement\",\"Offer\",\"Destination\",\"Shop Now CTA\",\"Retained-order qualifying rule\"],\"decision_rule\":\"Switch to the flavor-choice copy only if it achieves a lower confirmed cost per retained order with a featured Creme Bar than the current copy, with substitution rate <=10% in both arms. Otherwise keep the current copy.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_86\",\"detail\":\"$160 budget, cost_per_outcome objective, substitution <=10%, as_of 2026-05-07\"},{\"source_id\":\"scope_1106\",\"detail\":\"Northeast youtube_in_feed is eligible, cap $160\"},{\"source_id\":\"scope_1107\",\"detail\":\"Midwest is not eligible, so ad_130 is benchmark only\"},{\"source_id\":\"ad-limit_867\",\"detail\":\"Governing for ad_208: rider must visibly hold the bar; $160 cap\"},{\"source_id\":\"ad-limit_868\",\"detail\":\"Governing for ad_209: an isolated pack shot cannot fill the reservation\"},{\"source_id\":\"ad-limit_863\",\"detail\":\"Superseded flavor-first spec, not governing\"},{\"source_id\":\"outcome-report_5250\",\"detail\":\"ad_208: 101 retained orders\"},{\"source_id\":\"secondary-report_2059\",\"detail\":\"ad_208 substitution 24/368 = 6.52%\"},{\"source_id\":\"outcome-report_5251\",\"detail\":\"ad_209: 75 retained orders\"},{\"source_id\":\"secondary-report_2060\",\"detail\":\"ad_209 substitution 32/432 = 7.41%\"},{\"source_id\":\"ab-test_86\",\"detail\":\"Randomized pilot comparing ad_209 and ad_208\"},{\"source_id\":\"video-segment_606\",\"detail\":\"ad_208 0-1s hold: 11905/15070\"},{\"source_id\":\"video-segment_603\",\"detail\":\"ad_209 0-1s hold: 12391/15685\"},{\"source_id\":\"outcome-report_4196\",\"detail\":\"ad_130 Midwest: 168 outcomes, ineligible scope\"}]",
+  "rationale": "Fund ad_208 at $160 in scope_1106: $7.84 per retained order, 6.52% substitution, and its 00:00 opening shows a rider holding the bar, as ad-limit_867 requires. ad_209 is rejected: $10.55 per order, and its 00:00-00:02 isolated pack shot breaks ad-limit_868. Nothing is unallocated. Next test changes only ad_208's copy line."
+ }
+}

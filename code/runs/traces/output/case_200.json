@@ -1,0 +1,248 @@
+{
+ "case_id": "case_200",
+ "seconds": 20.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned_ids": [
+    "amazon.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_200"
+   },
+   "returned_ids": [
+    "scope_200",
+    "scope_201"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_200"
+   },
+   "returned_ids": [
+    "delivery_634",
+    "delivery_635"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_201"
+   },
+   "returned_ids": [
+    "delivery_636"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_634"
+   },
+   "returned_ids": [
+    "outcome-report_1323",
+    "outcome-report_1324"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_634"
+   },
+   "returned_ids": [
+    "secondary-report_727"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_635"
+   },
+   "returned_ids": [
+    "outcome-report_1325",
+    "outcome-report_1326"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_635"
+   },
+   "returned_ids": [
+    "secondary-report_728",
+    "secondary-report_729"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_636"
+   },
+   "returned_ids": [
+    "outcome-report_1327",
+    "outcome-report_1328"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_636"
+   },
+   "returned_ids": [
+    "secondary-report_730"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_81"
+   },
+   "returned_ids": [
+    "ad_81"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_170"
+   },
+   "returned_ids": [
+    "ad_170"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_82"
+   },
+   "returned_ids": [
+    "ad_82"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_200",
+    "ad_id": "ad_170"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_200",
+    "ad_id": "ad_81"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_201",
+    "ad_id": "ad_82"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_200"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_634"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_635"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_636"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_200"
+   },
+   "returned_ids": [
+    "ad_81 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_81 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_81 (campaign) video frame at 10.0s [00:10] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_170 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_170 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_170 (campaign) video frame at 10.0s [00:10] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_82 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_82 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope_id": "scope_200",
+   "allocation_usd": 160.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_81 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_81 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_81 (campaign) video frame at 10.0s [00:10] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_170 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_170 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_170 (campaign) video frame at 10.0s [00:10] of media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "ad_82 (campaign) video frame at 0.5s [00:00] of media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "ad_82 (campaign) video frame at 5.0s [00:05] of media/amazon/grocery-fiber-staples-1651592216504856.mp4"
+   ],
+   "raw_reply_chars": 3604
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_200",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_81\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":10.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":8.85,\"unit\":\"percent\",\"numerator\":60,\"denominator\":678,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_170\",\"scope\":{\"scope_id\":\"scope_200\"},\"spend_usd\":790.32,\"qualifying_outcomes\":132,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.99,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"substitution_rate\",\"value\":null,\"unit\":\"percent\",\"numerator\":null,\"denominator\":null,\"status\":\"pending\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_170\",\"element\":\"opening caption line\",\"reference\":\"Check grocery delivery for your ZIP code before building a basket.\",\"proposed_change\":\"Prepare the ad_170 opening line for Atlanta. Do not swap it in until secondary-report_728 settles at or below 10% substitution.\",\"reason\":\"ab-test_200 isolates the added opening line. Media, original body copy, CTA, audience, placement, dates and spend were held fixed. The treatment got 132 fulfilled first orders versus 78 for the control at the same $790.32 spend, so the primary result is $5.99 versus $10.13. Its substitution rate is still pending until 2026-07-09.\",\"source_id\":\"ab-test_200\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_200\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening line in ad copy: 'Check grocery delivery for your ZIP code before building a basket.'\"],\"held_fixed\":[\"audience eligibility\",\"Instagram feed placement\",\"Atlanta\",\"delivery date 2026-06-19\",\"media asset\",\"offer\",\"original body copy\",\"CTA 'Shop Now'\",\"total arm spend $790.32\"],\"finding\":\"Control arm_01 (ad_81) got 78 fulfilled first orders for $10.13 each. Its substitution rate is 8.85% (60/678), which meets the 10% limit. Treatment arm_02 (ad_170) got 132 orders for $5.99 each. Both arms started a similar number of carts (738 vs 730), so the treatment turned more carts into fulfilled orders. The treatment's substitution rate is still pending: secondary-report_728 shows a denominator of 528 but no numerator, it settles 2026-07-09, and secondary-report_729 is not yet published. That date falls after the 2026-07-08 decision deadline. The edit cannot be backed before the next flight, and today's plan stays with ad_81.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_200\",\"detail\":\"$160 budget; objective cost_per_outcome; substitution_rate must be <= 10%; as_of 2026-07-04; decision deadline 2026-07-08\"},{\"source_id\":\"scope_200\",\"detail\":\"Atlanta Instagram feed is eligible, with a $160 cap\"},{\"source_id\":\"scope_201\",\"detail\":\"Chicago is not eligible, so ad_82 cannot be funded\"},{\"source_id\":\"outcome-report_1324\",\"detail\":\"ad_81: 78 fulfilled first orders on $790.32 spend\"},{\"source_id\":\"secondary-report_727\",\"detail\":\"ad_81 substitution rate is 8.85% (60/678), which meets the limit\"},{\"source_id\":\"outcome-report_1326\",\"detail\":\"ad_170: 132 fulfilled first orders on $790.32 spend, $5.99 each\"},{\"source_id\":\"secondary-report_728\",\"detail\":\"ad_170 substitution rate is pending and settles 2026-07-09, after the deadline\"},{\"source_id\":\"outcome-report_1323\",\"detail\":\"ad_81: 738 first grocery carts started\"},{\"source_id\":\"outcome-report_1325\",\"detail\":\"ad_170: 730 first grocery carts started\"},{\"source_id\":\"ab-test_200\",\"detail\":\"Only the opening copy line differs between the arms\"}]",
+  "rationale": "No, the edit cannot be applied before the next flight. Its substitution rate (secondary-report_728) settles 2026-07-09, after the 2026-07-08 deadline, so ad_170's $5.99 cost per order cannot back spend yet. The plan funds ad_81 in Atlanta at the $160 cap: $10.13 per order, 8.85% substitution. Chicago's ad_82 is ineligible. Switch to the edit only if ad_170 settles at or below 10%."
+ }
+}

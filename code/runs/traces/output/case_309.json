@@ -1,0 +1,233 @@
+{
+ "case_id": "case_309",
+ "seconds": 15.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned_ids": [
+    "apple.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_309"
+   },
+   "returned_ids": [
+    "scope_484",
+    "scope_485"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_484"
+   },
+   "returned_ids": [
+    "delivery_1051",
+    "delivery_1052"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_485"
+   },
+   "returned_ids": [
+    "delivery_1053"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1051"
+   },
+   "returned_ids": [
+    "outcome-report_2174",
+    "outcome-report_2175"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1051"
+   },
+   "returned_ids": [
+    "secondary-report_1120"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1052"
+   },
+   "returned_ids": [
+    "outcome-report_2176",
+    "outcome-report_2177"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1052"
+   },
+   "returned_ids": [
+    "secondary-report_1121"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1053"
+   },
+   "returned_ids": [
+    "outcome-report_2178",
+    "outcome-report_2179"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1053"
+   },
+   "returned_ids": [
+    "secondary-report_1122"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_37"
+   },
+   "returned_ids": [
+    "ad_37"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_38"
+   },
+   "returned_ids": [
+    "ad_38"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_37"
+   },
+   "returned_ids": [
+    "ad_37"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_484",
+    "ad_id": "ad_37"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_485",
+    "ad_id": "ad_37"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_484",
+    "ad_id": "ad_38"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1051"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1052"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1053"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_309"
+   },
+   "returned_ids": [
+    "ad_37 (campaign) image media/apple/android-trade-in-1059952120380116.jpg",
+    "ad_38 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_38",
+   "scope_id": "scope_484",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_37 (campaign) image media/apple/android-trade-in-1059952120380116.jpg",
+    "ad_38 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg"
+   ],
+   "raw_reply_chars": 2911
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_309",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_484\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_484\"},\"spend_usd\":1450.96,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.45,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":9,\"unit\":\"percent\",\"numerator\":126,\"denominator\":1400,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":false}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_484\"},\"spend_usd\":1450.96,\"qualifying_outcomes\":196,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":6,\"unit\":\"percent\",\"numerator\":84,\"denominator\":1400,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_37\",\"element\":\"image vs copy/audience match\",\"reference\":\"Image 1: black iPhone shown front and back; copy line 'Save on a new iPhone 18 Pro by trading in your Android phone.'\",\"proposed_change\":\"Pair the Android trade-in copy with an image of an Android device beside the iPhone 18 Pro. Keep it out of scope_484, which targets iOS users.\",\"reason\":\"The copy asks people to trade in an Android phone, but the image shows only an iPhone. In the iOS California scope this pairing produced a 9.0% invalid estimate rate, which is over the 8% cap. This is an association, not an isolated test result.\",\"source_id\":\"secondary-report_1120\"},{\"ad_variant_id\":\"ad_38\",\"element\":\"CTA\",\"reference\":\"CTA 'Shop Now'\",\"proposed_change\":\"Consider testing 'Check trade-in value' as the CTA, so it matches the trade-in estimate goal.\",\"reason\":\"The objective is a completed trade-in estimate, and 'Shop Now' does not point to that action. No A/B test isolates the CTA, so treat this as a hypothesis only.\",\"source_id\":\"outcome-report_2177\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_309\",\"detail\":\"$155 budget, objective cost_per_outcome, invalid_estimate_rate <= 8%, as_of 2026-11-08\"},{\"source_id\":\"scope_484\",\"detail\":\"California facebook_feed (iOS) is eligible, with a $155 cap\"},{\"source_id\":\"scope_485\",\"detail\":\"New York facebook_feed (Android) is not eligible, so it cannot be funded\"},{\"source_id\":\"outcome-report_2177\",\"detail\":\"ad_38 in scope_484: 196 eligible estimates on $1,450.96, cost per outcome $7.40, confirmed\"},{\"source_id\":\"secondary-report_1121\",\"detail\":\"ad_38 in scope_484: invalid rate 6.0% (84/1400), meets the 8% limit\"},{\"source_id\":\"outcome-report_2175\",\"detail\":\"ad_37 in scope_484: 266 estimates, cost per outcome $5.45, cheaper than ad_38\"},{\"source_id\":\"secondary-report_1120\",\"detail\":\"ad_37 in scope_484: invalid rate 9.0% (126/1400), fails the 8% limit\"},{\"source_id\":\"outcome-report_2179\",\"detail\":\"ad_37 in scope_485: cost per outcome $5.18, but the scope is ineligible\"},{\"source_id\":\"secondary-report_1122\",\"detail\":\"ad_37 in scope_485: invalid rate 7.0% meets the limit, but the scope is ineligible\"}]",
+  "rationale": "The full $155 goes to ad_38 in California (scope_484): $7.40 per eligible estimate with a 6.0% invalid rate, within the 8% cap. ad_37 is cheaper there at $5.45 but is rejected because its 9.0% invalid rate breaks the cap. ad_37 in New York meets the limit at 7.0% but that scope is ineligible. Nothing is left unallocated."
+ }
+}

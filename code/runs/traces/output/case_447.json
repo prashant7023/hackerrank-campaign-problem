@@ -1,0 +1,374 @@
+{
+ "case_id": "case_447",
+ "seconds": 18.8,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_447"
+   },
+   "returned_ids": [
+    "scope_929",
+    "scope_930",
+    "scope_931"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_929"
+   },
+   "returned_ids": [
+    "delivery_1733",
+    "delivery_1734"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_930"
+   },
+   "returned_ids": [
+    "delivery_1735",
+    "delivery_1736"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_931"
+   },
+   "returned_ids": [
+    "delivery_1737",
+    "delivery_1738"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1733"
+   },
+   "returned_ids": [
+    "outcome-report_3643",
+    "outcome-report_3644"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1733"
+   },
+   "returned_ids": [
+    "secondary-report_1802"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1734"
+   },
+   "returned_ids": [
+    "outcome-report_3645",
+    "outcome-report_3646"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1734"
+   },
+   "returned_ids": [
+    "secondary-report_1803"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1735"
+   },
+   "returned_ids": [
+    "outcome-report_3647",
+    "outcome-report_3648"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1735"
+   },
+   "returned_ids": [
+    "secondary-report_1804"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1736"
+   },
+   "returned_ids": [
+    "outcome-report_3649",
+    "outcome-report_3650"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1736"
+   },
+   "returned_ids": [
+    "secondary-report_1805"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1737"
+   },
+   "returned_ids": [
+    "outcome-report_3651",
+    "outcome-report_3652"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1737"
+   },
+   "returned_ids": [
+    "secondary-report_1806"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1738"
+   },
+   "returned_ids": [
+    "outcome-report_3653",
+    "outcome-report_3654"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1738"
+   },
+   "returned_ids": [
+    "secondary-report_1807"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_929",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_930",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_931",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_929",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_930",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_931",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 6
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1733"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1734"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1735"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1736"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1737"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1738"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_447"
+   },
+   "returned_ids": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_05",
+   "scope_id": "scope_930",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ],
+   "raw_reply_chars": 2254
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_447",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_930\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_930\"},\"spend_usd\":259.88,\"qualifying_outcomes\":32,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.12,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.88,\"unit\":\"percent\",\"numerator\":51,\"denominator\":516,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_930\"},\"spend_usd\":259.88,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.09,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.47,\"unit\":\"percent\",\"numerator\":27,\"denominator\":258,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_447\",\"detail\":\"$120 budget, objective cost_per_outcome on confirmed_eligible_kit_request, kit_eligibility_rejection_rate <= 12%, cutoff 2026-01-30\"},{\"source_id\":\"scope_930\",\"detail\":\"NYC facebook_feed desktop/web, age 45-54: the only eligible scope, cap $120\"},{\"source_id\":\"scope_929\",\"detail\":\"NYC facebook_feed mobile/iOS is not eligible, so it cannot be funded\"},{\"source_id\":\"scope_931\",\"detail\":\"Chicago facebook_feed mobile/Android is not eligible, so it cannot be funded\"},{\"source_id\":\"outcome-report_3650\",\"detail\":\"ad_05 in scope_930: 84 confirmed eligible kit requests on $259.88 spend, $3.09 per outcome\"},{\"source_id\":\"secondary-report_1805\",\"detail\":\"ad_05 in scope_930: rejection rate 27/258 = 10.47%, which meets the 12% limit\"},{\"source_id\":\"outcome-report_3648\",\"detail\":\"ad_01 in scope_930: 32 confirmed eligible kit requests on $259.88 spend, $8.12 per outcome\"},{\"source_id\":\"secondary-report_1804\",\"detail\":\"ad_01 in scope_930: rejection rate 51/516 = 9.88%, which meets the limit\"},{\"source_id\":\"outcome-report_3644\",\"detail\":\"ad_01 in scope_929 (NYC mobile iOS): $3.82 per outcome, the reverse ranking of scope_930, but the scope is ineligible\"},{\"source_id\":\"outcome-report_3646\",\"detail\":\"ad_05 in scope_929: $7.22 per outcome on mobile iOS\"},{\"source_id\":\"outcome-report_3654\",\"detail\":\"ad_05 in scope_931 (Chicago Android): $4.23 per outcome, scope ineligible\"},{\"source_id\":\"outcome-report_3652\",\"detail\":\"ad_01 in scope_931: $8.66 per outcome, scope ineligible\"}]",
+  "rationale": "Fund ad_05 in desktop NYC (scope_930) with $120: $3.09 per confirmed eligible request, 10.47% rejection (limit 12%). ad_01 there costs $8.12. Device is the breakdown that matters: within NYC, ad_01 wins on iOS mobile ($3.82 vs $7.22), but mobile and Chicago scopes are ineligible. Nothing is unallocated; ad_05 could absorb only ~3 more rejections before breaching 12%."
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "case_id": "case_244",
+ "seconds": 19.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": [
+    "postman.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_244"
+   },
+   "returned_ids": [
+    "scope_146",
+    "scope_147"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_146"
+   },
+   "returned_ids": [
+    "delivery_552",
+    "delivery_553"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_147"
+   },
+   "returned_ids": [
+    "delivery_554"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_552"
+   },
+   "returned_ids": [
+    "outcome-report_1159",
+    "outcome-report_1160"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_552"
+   },
+   "returned_ids": [
+    "secondary-report_642"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_553"
+   },
+   "returned_ids": [
+    "outcome-report_1161",
+    "outcome-report_1162"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_553"
+   },
+   "returned_ids": [
+    "secondary-report_643"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_554"
+   },
+   "returned_ids": [
+    "outcome-report_1163",
+    "outcome-report_1164"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_554"
+   },
+   "returned_ids": [
+    "secondary-report_644"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad_24"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_150"
+   },
+   "returned_ids": [
+    "ad_150"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_25"
+   },
+   "returned_ids": [
+    "ad_25"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_146",
+    "ad_id": "ad_150"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_146",
+    "ad_id": "ad_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_147",
+    "ad_id": "ad_25"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_244"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_552"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_553"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_554"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_244"
+   },
+   "returned_ids": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_150 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_150",
+   "scope_id": "scope_146",
+   "allocation_usd": 140.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_150 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ],
+   "raw_reply_chars": 4438
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_244",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.73,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":7.45,\"unit\":\"percent\",\"numerator\":28,\"denominator\":376,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_150\",\"scope\":{\"scope_id\":\"scope_146\"},\"spend_usd\":484.32,\"qualifying_outcomes\":156,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.1,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6.84,\"unit\":\"percent\",\"numerator\":40,\"denominator\":585,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_150\",\"element\":\"added opening line + CTA change (bundled edit)\",\"reference\":\"copy line: \\\"Find out who owns each API before your next platform review.\\\" / CTA \\\"Learn More\\\"\",\"proposed_change\":\"Keep ad_150 as the running US variant. Do not report the gain as coming from one edit. Attribute it to the combined opening line and CTA package until a single-element test isolates each one.\",\"reason\":\"In ab-test_244, arm B changed two elements at once: it added an opening line and changed the CTA from Download to Learn More. The result was 156 vs 72 confirmed downloads at equal $484.32 spend, which means $3.10 vs $6.73 per download. Neither element can be credited alone.\",\"source_id\":\"ab-test_244\"},{\"ad_variant_id\":\"ad_25\",\"element\":\"FinServ edition guide image\",\"reference\":\"image detail: cover reads \\\"Platform Engineering for Financial Services: From API Sprawl to Governed by Default\\\"\",\"proposed_change\":\"Do not port the ad_150 opening line and CTA package to ad_25 / Canada now. Revisit only if scope_147 becomes eligible, and then as a test.\",\"reason\":\"Scope_147 (Canada) is not eligible. Ad_25 also advertises a different guide, the FinServ edition, so any repeat there is unproven.\",\"source_id\":\"scope_147\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_244\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening line added to ad copy\",\"CTA Download -> Learn More\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (LinkedIn feed, US)\",\"delivery dates (2026-01-16)\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"Arm A (ad_24) spent $484.32 for 72 confirmed downloads, $6.73 each, with a failed delivery rate of 7.45% (28/376). Arm B (ad_150) spent $484.32 for 156 confirmed downloads, $3.10 each, with a failed delivery rate of 6.84% (40/585). Both arms met the <=8% limit and both results are settled. Two elements changed together, so the improvement belongs to the bundle, not to a single edit. The test confirms funding ad_150 in scope_146.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_24 copy + opening line, CTA Download\",\"ad_24 copy without opening line, CTA Learn More\"],\"varied\":[\"opening line vs CTA (one element per arm against the ad_24 control)\"],\"held_fixed\":[\"scope_146 audience\",\"LinkedIn feed placement\",\"media asset\",\"original body copy\",\"offer\",\"equal arm spend\",\"delivery dates\"],\"decision_rule\":\"Credit the opening line (or the CTA) only if its single-element arm lowers cost per unique confirmed download versus control with a failed delivery rate <=8%. Otherwise keep crediting the bundle.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_244\",\"detail\":\"$140 budget, cost_per_outcome objective, failed_guide_delivery_rate <=8%, as_of 2026-02-21\"},{\"source_id\":\"scope_146\",\"detail\":\"US LinkedIn feed eligible, cap $140\"},{\"source_id\":\"scope_147\",\"detail\":\"Canada LinkedIn feed not eligible; ad_25 cannot be funded\"},{\"source_id\":\"ab-test_244\",\"detail\":\"Treatment changed both the opening line and the CTA, so no single edit is isolated\"},{\"source_id\":\"outcome-report_1162\",\"detail\":\"ad_150: 156 confirmed downloads on $484.32 spend\"},{\"source_id\":\"secondary-report_643\",\"detail\":\"ad_150 failed delivery 40/585 = 6.84%\"},{\"source_id\":\"outcome-report_1160\",\"detail\":\"ad_24: 72 confirmed downloads on $484.32 spend\"},{\"source_id\":\"secondary-report_642\",\"detail\":\"ad_24 failed delivery 28/376 = 7.45%\"},{\"source_id\":\"outcome-report_1164\",\"detail\":\"ad_25: 186 downloads in ineligible Canada scope, a different FinServ guide\"}]",
+  "rationale": "Fund ad_150 in US scope_146 at its $140 cap: it costs $3.10 per confirmed download versus $6.73 for ad_24, with failed delivery of 6.84% against the 8% limit. ab-test_244 changed both the opening line and the CTA, so only the combined edit can be credited. Canada (ad_25) is ineligible. A single-element test is proposed. Nothing is left unallocated."
+ }
+}

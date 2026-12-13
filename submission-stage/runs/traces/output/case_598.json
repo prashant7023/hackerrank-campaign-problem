@@ -1,0 +1,240 @@
+{
+ "case_id": "case_598",
+ "seconds": 21.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned_ids": [
+    "dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_598"
+   },
+   "returned_ids": [
+    "scope_303",
+    "scope_304"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_303"
+   },
+   "returned_ids": [
+    "delivery_774",
+    "delivery_776"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_304"
+   },
+   "returned_ids": [
+    "delivery_775"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_774"
+   },
+   "returned_ids": [
+    "outcome-report_1548",
+    "outcome-report_1547"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_774"
+   },
+   "returned_ids": [
+    "secondary-report_843"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_776"
+   },
+   "returned_ids": [
+    "outcome-report_1552",
+    "outcome-report_1551"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_776"
+   },
+   "returned_ids": [
+    "secondary-report_845"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_775"
+   },
+   "returned_ids": [
+    "outcome-report_1550",
+    "outcome-report_1549"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_775"
+   },
+   "returned_ids": [
+    "secondary-report_844"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_33"
+   },
+   "returned_ids": [
+    "ad_33"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_34"
+   },
+   "returned_ids": [
+    "ad_34"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_34"
+   },
+   "returned_ids": [
+    "ad_34"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_303",
+    "ad_id": "ad_33"
+   },
+   "returned_ids": [
+    "ad-limit_33",
+    "ad-limit_34",
+    "ad-limit_35"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_303",
+    "ad_id": "ad_34"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_304",
+    "ad_id": "ad_34"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_774"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_776"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_775"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_598"
+   },
+   "returned_ids": [
+    "ad_34 (campaign) image media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_303",
+   "allocation_usd": 60.0
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_304",
+   "allocation_usd": 82.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_34 (campaign) image media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+   ],
+   "raw_reply_chars": 3625
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_598",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_303\"},\"allocation_usd\":60},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_304\"},\"allocation_usd\":82}]",
+  "unallocated_budget_usd": 65,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_303\"},\"spend_usd\":100,\"qualifying_outcomes\":20,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.38,\"unit\":\"percent\",\"numerator\":3,\"denominator\":47,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_304\"},\"spend_usd\":100,\"qualifying_outcomes\":14,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.14,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":6.82,\"unit\":\"percent\",\"numerator\":3,\"denominator\":44,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_303\"},\"spend_usd\":100,\"qualifying_outcomes\":27,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":12.73,\"unit\":\"percent\",\"numerator\":7,\"denominator\":55,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_34\",\"element\":\"compatibility cue in the image\",\"reference\":\"Image: hand holding a burgundy Stack Leatherette case with a triple-camera cutout; no phone model name or compatibility label is visible\",\"proposed_change\":\"In the test arm, add an on-image 'Choose your iPhone model' label before the colour cue, and keep everything else the same.\",\"reason\":\"In Mumbai, ad_34 returned 7/55 eligible orders (12.73%), which breaks the 10% limit. The image leads with colour and finish only. This is a hypothesis to test, not a proven effect: no comparison isolates this element.\",\"source_id\":\"secondary-report_845\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Compatibility-first: 'Select your iPhone model' leads, colour second\",\"Colour-first: 'Pick your colour' leads, model check second\"],\"varied\":[\"order of copy and headline: phone-model compatibility vs colour as the lead message\"],\"held_fixed\":[\"same image (stack-leatherette-fit-and-finish-03.jpg)\",\"scope_303 Mumbai facebook_feed, iOS mobile, en-IN copy and audience language\",\"audience: shoppers with compatible iPhones\",\"same CTA\",\"equal spend per arm\",\"same delivery dates\",\"same 7-day return window and retained-order definition\"],\"decision_rule\":\"Switch Mumbai rollout to compatibility-first if, after returns settle, its cost per retained eligible Stack Leatherette order is lower than colour-first and its eligible_case_return_rate is <= 10%. If its return rate is lower but its cost is higher, keep colour-first.\",\"estimated_cost_usd\":56,\"available_for_test_usd\":65,\"fits_budget\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_598\",\"detail\":\"$207 budget, cost_per_outcome objective, eligible_case_return_rate <= 10%, as_of 2026-05-13\"},{\"source_id\":\"scope_303\",\"detail\":\"Mumbai facebook_feed eligible, cap $106\"},{\"source_id\":\"scope_304\",\"detail\":\"Delhi NCR facebook_feed eligible, cap $82\"},{\"source_id\":\"ad-limit_34\",\"detail\":\"Signed placement clearance caps ad_33 at $60 (governing, effective 2026-05-12); supersedes provisional ad-limit_33 at $98\"},{\"source_id\":\"outcome-report_1547\",\"detail\":\"ad_33 Mumbai: 20 retained orders on $100, $5.00 per outcome\"},{\"source_id\":\"secondary-report_843\",\"detail\":\"ad_33 Mumbai return rate 3/47 = 6.38%, meets limit\"},{\"source_id\":\"outcome-report_1549\",\"detail\":\"ad_34 Delhi NCR: 14 retained orders on $100, $7.14 per outcome\"},{\"source_id\":\"secondary-report_844\",\"detail\":\"ad_34 Delhi NCR return rate 3/44 = 6.82%, meets limit\"},{\"source_id\":\"outcome-report_1551\",\"detail\":\"ad_34 Mumbai: 27 orders on $100, $3.70 per outcome\"},{\"source_id\":\"secondary-report_845\",\"detail\":\"ad_34 Mumbai return rate 7/55 = 12.73%, fails 10% limit, not fundable\"}]",
+  "rationale": "Fund ad_33 in Mumbai at its signed $60 cap (ad-limit_34; $5.00/order, 6.38% returns) and ad_34 in Delhi NCR at $82 ($7.14, 6.82%). Reject ad_34 in Mumbai: its 12.73% return rate fails the 10% limit. ad_33 and ad_34 share the same copy, so no existing comparison isolates compatibility. The proposed $56 test fits the $65 balance. No review date was stated, so deadline fit is not assessed."
+ }
+}

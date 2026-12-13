@@ -1,0 +1,241 @@
+{
+ "case_id": "case_294",
+ "seconds": 21.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": [
+    "att.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_294"
+   },
+   "returned_ids": [
+    "scope_150",
+    "scope_151"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_150"
+   },
+   "returned_ids": [
+    "delivery_558",
+    "delivery_559"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_151"
+   },
+   "returned_ids": [
+    "delivery_560"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_558"
+   },
+   "returned_ids": [
+    "outcome-report_1171",
+    "outcome-report_1172"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_558"
+   },
+   "returned_ids": [
+    "secondary-report_648"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_559"
+   },
+   "returned_ids": [
+    "outcome-report_1173",
+    "outcome-report_1174"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_559"
+   },
+   "returned_ids": [
+    "secondary-report_649"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_560"
+   },
+   "returned_ids": [
+    "outcome-report_1175",
+    "outcome-report_1176"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_560"
+   },
+   "returned_ids": [
+    "secondary-report_650"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_152"
+   },
+   "returned_ids": [
+    "ad_152"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad_29"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_150",
+    "ad_id": "ad_152"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_150",
+    "ad_id": "ad_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_151",
+    "ad_id": "ad_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_294"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_558"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_559"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_560"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_294"
+   },
+   "returned_ids": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_152 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_152",
+   "scope_id": "scope_150",
+   "allocation_usd": 145.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_152 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ],
+   "raw_reply_chars": 4742
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_294",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":78,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.57,\"unit\":\"percent\",\"numerator\":21,\"denominator\":245,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_152\",\"scope\":{\"scope_id\":\"scope_150\"},\"spend_usd\":621.54,\"qualifying_outcomes\":162,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.84,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":8.66,\"unit\":\"percent\",\"numerator\":33,\"denominator\":381,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_152\",\"element\":\"caption opening line plus CTA (bundled edit)\",\"reference\":\"Check all four devices before you start switching your household.\",\"proposed_change\":\"Keep ad_152 as-is in Dallas\u2013Fort Worth. Do not describe the opening line alone as the cause of the lift. Report the gain as coming from the combined edit: the added opening line plus the CTA change from 'Shop Now' to 'Learn More'.\",\"reason\":\"ab-test_294 changed two elements at once: an added opening line and the CTA. Arm B reached 162 qualifying households at $3.84 each, against 78 at $7.97 for Arm A, on equal spend. The lift belongs to the bundle, not to one edit.\",\"source_id\":\"ab-test_294\"},{\"ad_variant_id\":\"ad_29\",\"element\":\"repeating the edit in Houston\",\"reference\":null,\"proposed_change\":\"Do not port the opening line or CTA edit to Houston under this case. scope_151 is not eligible and has no cap.\",\"reason\":\"ad_29 is a different creative from the tested ad. It is a video rather than the still image, has different copy, and already uses 'Learn More'. It also runs on Android in a different region. None of the tested conditions carry over.\",\"source_id\":\"scope_151\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_294\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening caption line 'Check all four devices before you start switching your household.'\",\"CTA 'Shop Now' -> 'Learn More'\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Instagram feed)\",\"region Dallas\u2013Fort Worth\",\"delivery date 2026-03-01\",\"media asset (same still image)\",\"offer\",\"original body copy\",\"total arm spend $621.54\"],\"finding\":\"Arm A (ad_28): 78 four-line households at $7.97 each, transfer failure 21/245 = 8.57%, within the 10% limit. Arm B (ad_152): 162 households at $3.84 each, transfer failure 33/381 = 8.66%, also within the limit. Both results are settled. Arm B is clearly better on cost per outcome, so we fund ad_152 in scope_150. Two elements changed together, so neither the opening line nor the CTA can be credited on its own. Nothing is pending.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_152 copy with 'Learn More' (opening line + new CTA)\",\"ad_28 body copy with 'Learn More' (no opening line)\"],\"varied\":[\"added opening caption line\"],\"held_fixed\":[\"CTA 'Learn More'\",\"same still image\",\"body copy\",\"offer\",\"Dallas\u2013Fort Worth Instagram feed audience\",\"delivery dates\",\"equal spend\",\"7-day activation and port-completion window\"],\"decision_rule\":\"Credit the opening line only if the arm with it shows a lower cost per four-line household with completed ports, and its number_transfer_failure_rate stays at or below 10%. Otherwise attribute the lift to the CTA change and run a CTA-only follow-up.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_294\",\"detail\":\"$145 budget, cost_per_outcome objective, number_transfer_failure_rate <= 10%, as_of 2026-03-14\"},{\"source_id\":\"scope_150\",\"detail\":\"Dallas\u2013Fort Worth Instagram feed is eligible, with a $145 cap\"},{\"source_id\":\"scope_151\",\"detail\":\"Houston Instagram feed is not eligible, so the edit cannot be repeated or funded there\"},{\"source_id\":\"ab-test_294\",\"detail\":\"Test varied both the opening line and the CTA; all other elements held fixed\"},{\"source_id\":\"outcome-report_1174\",\"detail\":\"ad_152: 162 qualifying households on $621.54 spend\"},{\"source_id\":\"secondary-report_649\",\"detail\":\"ad_152 transfer failure 33/381 = 8.66%\"},{\"source_id\":\"outcome-report_1172\",\"detail\":\"ad_28: 78 qualifying households on $621.54 spend\"},{\"source_id\":\"secondary-report_648\",\"detail\":\"ad_28 transfer failure 21/245 = 8.57%\"},{\"source_id\":\"outcome-report_1176\",\"detail\":\"ad_29 in Houston: 192 households at $2.75 each, but the scope is ineligible\"},{\"source_id\":\"secondary-report_650\",\"detail\":\"ad_29 transfer failure 48/564 = 8.51%\"}]",
+  "rationale": "We fund ad_152 in Dallas\u2013Fort Worth at the full $145 cap: $3.84 per four-line household versus $7.97 for ad_28, with transfer failure at 8.66%, under the 10% limit. The lift can only be credited to the combined opening-line-plus-CTA edit, because ab-test_294 changed both. Houston (scope_151) is ineligible, so the edit is not repeated there. Nothing is left unallocated."
+ }
+}

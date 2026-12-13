@@ -1,0 +1,241 @@
+{
+ "case_id": "case_38",
+ "seconds": 18.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned_ids": [
+    "red-bull.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_38"
+   },
+   "returned_ids": [
+    "scope_329",
+    "scope_330"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_329"
+   },
+   "returned_ids": [
+    "delivery_814",
+    "delivery_815"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_330"
+   },
+   "returned_ids": [
+    "delivery_816"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_814"
+   },
+   "returned_ids": [
+    "outcome-report_1627",
+    "outcome-report_1628"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_814"
+   },
+   "returned_ids": [
+    "secondary-report_883"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_815"
+   },
+   "returned_ids": [
+    "outcome-report_1629",
+    "outcome-report_1630"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_815"
+   },
+   "returned_ids": [
+    "secondary-report_884"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_816"
+   },
+   "returned_ids": [
+    "outcome-report_1631",
+    "outcome-report_1632"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_816"
+   },
+   "returned_ids": [
+    "secondary-report_885"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_67"
+   },
+   "returned_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_68"
+   },
+   "returned_ids": [
+    "ad_68"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_67"
+   },
+   "returned_ids": [
+    "ad_67"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_329",
+    "ad_id": "ad_67"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_330",
+    "ad_id": "ad_67"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_329",
+    "ad_id": "ad_68"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_814"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_815"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_816"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_38"
+   },
+   "returned_ids": [
+    "ad_67 (campaign) video frame at 0.5s [00:00] of media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "ad_67 (campaign) video frame at 2.0s [00:02] of media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "ad_67 (campaign) video frame at 4.0s [00:04] of media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "ad_68 (campaign) video frame at 0.5s [00:00] of media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "ad_68 (campaign) video frame at 2.0s [00:02] of media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "ad_68 (campaign) video frame at 4.0s [00:04] of media/red-bull/festive-plans-2-4732549503647523.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope_id": "scope_329",
+   "allocation_usd": 145.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_67 (campaign) video frame at 0.5s [00:00] of media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "ad_67 (campaign) video frame at 2.0s [00:02] of media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "ad_67 (campaign) video frame at 4.0s [00:04] of media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "ad_68 (campaign) video frame at 0.5s [00:00] of media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "ad_68 (campaign) video frame at 2.0s [00:02] of media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "ad_68 (campaign) video frame at 4.0s [00:04] of media/red-bull/festive-plans-2-4732549503647523.mp4"
+   ],
+   "raw_reply_chars": 2845
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_38",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_329\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_67\",\"scope\":{\"scope_id\":\"scope_329\"},\"spend_usd\":1007.36,\"qualifying_outcomes\":384,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":2.62,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":8,\"unit\":\"percent\",\"numerator\":82,\"denominator\":1025,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_68\",\"scope\":{\"scope_id\":\"scope_329\"},\"spend_usd\":1007.36,\"qualifying_outcomes\":304,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.31,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"stock_related_cancellation_rate\",\"value\":6,\"unit\":\"percent\",\"numerator\":48,\"denominator\":800,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_67\",\"element\":\"brand end-frame legibility\",\"reference\":\"00:04\",\"proposed_change\":\"At 00:04 the reindeer's back covers the closing 'Red Bul\u2026' wordmark. Pull the wordmark and the featured multipack into full view on the last frame.\",\"reason\":\"Neither the brand name nor the featured pack is readable at the close of the ad. No completed A/B test isolates this element, so treat it as a hygiene fix, not a credited driver.\",\"source_id\":\"ad_67\"},{\"ad_variant_id\":\"ad_68\",\"element\":\"brand end-frame legibility\",\"reference\":\"00:04\",\"proposed_change\":\"The same truncated 'Red Bull g\u2026' wordmark appears at 00:04. Show the full wordmark and the featured multipack.\",\"reason\":\"The frames at 00:00-00:02 match ad_67's animation, so the creatives differ mainly in copy. The truncated end card applies to both ads, and nothing isolates its effect.\",\"source_id\":\"ad_68\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_38\",\"detail\":\"$145 budget, objective cost_per_outcome, stock_related_cancellation_rate <= 8%, cutoff 2026-12-20\"},{\"source_id\":\"scope_329\",\"detail\":\"Greater London youtube_in_feed is eligible and has no cap\"},{\"source_id\":\"scope_330\",\"detail\":\"West Midlands youtube_in_feed is not eligible, so ad_67's $2.62 there cannot be funded\"},{\"source_id\":\"outcome-report_1628\",\"detail\":\"ad_67 in scope_329: 384 fulfilled featured multipack orders on $1007.36 spend, $2.62 per order, confirmed\"},{\"source_id\":\"secondary-report_883\",\"detail\":\"ad_67 in scope_329: stock-related cancellations 82/1025 = 8.0%, meets <=8% exactly; one more cancellation (83/1025) would breach\"},{\"source_id\":\"outcome-report_1630\",\"detail\":\"ad_68 in scope_329: 304 orders on $1007.36 spend, $3.31 per order, confirmed\"},{\"source_id\":\"secondary-report_884\",\"detail\":\"ad_68 in scope_329: cancellations 48/800 = 6.0%, meets the limit\"},{\"source_id\":\"outcome-report_1632\",\"detail\":\"ad_67 in scope_330: 480 orders, $2.62 per order, but the scope is ineligible\"},{\"source_id\":\"secondary-report_885\",\"detail\":\"ad_67 in scope_330: cancellations 49/700 = 7.0%, but the scope is ineligible\"}]",
+  "rationale": "Fund ad_67 in Greater London with the full $145: $2.62 per fulfilled multipack order versus $3.31 for ad_68, and its 8.0% cancellation rate (82/1025) meets the 8% cap. That margin is zero; one more cancellation would breach it, and ad_68 (6.0%) would then become the fallback. West Midlands is ineligible. Nothing is left unallocated."
+ }
+}

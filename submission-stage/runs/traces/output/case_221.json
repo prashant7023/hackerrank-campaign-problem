@@ -1,0 +1,208 @@
+{
+ "case_id": "case_221",
+ "seconds": 21.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_221"
+   },
+   "returned_ids": [
+    "scope_1396",
+    "scope_1397"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1396"
+   },
+   "returned_ids": [
+    "delivery_2395"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1397"
+   },
+   "returned_ids": [
+    "delivery_2396"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2395"
+   },
+   "returned_ids": [
+    "outcome-report_5025",
+    "outcome-report_5026"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2395"
+   },
+   "returned_ids": [
+    "secondary-report_2406"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2396"
+   },
+   "returned_ids": [
+    "outcome-report_5027",
+    "outcome-report_5028"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2396"
+   },
+   "returned_ids": [
+    "secondary-report_2407"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad_140"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1396",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad-limit_517",
+    "ad-limit_518",
+    "ad-limit_520"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1397",
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad-limit_519"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2395"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2396"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_221"
+   },
+   "returned_ids": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_1396",
+   "allocation_usd": 75.0
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_1397",
+   "allocation_usd": 55.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ],
+   "raw_reply_chars": 4403
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_221",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1396\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1397\"},\"allocation_usd\":40}]",
+  "unallocated_budget_usd": 15,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1396\"},\"spend_usd\":717,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.15,\"unit\":\"percent\",\"numerator\":70,\"denominator\":765,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1397\"},\"spend_usd\":717,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.93,\"unit\":\"percent\",\"numerator\":25,\"denominator\":280,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_139\",\"element\":\"closing result-verification cue\",\"reference\":\"00:07\",\"proposed_change\":\"After the Changelog draft run screen, add a short end frame that shows the generated release-note draft being checked against the expected output in the practice organization.\",\"reason\":\"The frame at 00:07 shows the run starting ('I'll review PRs merged since Monday...') but never shows the result being checked. The copy line 'check the result in your practice organization' asks for verification without demonstrating it. This is a hypothesis to test, not a proven effect.\",\"source_id\":\"ad_139\"},{\"ad_variant_id\":\"ad_140\",\"element\":\"verification step shown on screen\",\"reference\":\"00:10\",\"proposed_change\":\"Extend the end of the video past 'Both implementations are now running in parallel' to show the output being verified, matching the copy line 'verify its output'.\",\"reason\":\"The copy promises verification, but the visuals at 00:10 stop at sessions running in parallel. Untested; candidate for the second test arm later.\",\"source_id\":\"ad_140\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 current cut (no verification cue)\",\"ad_139 + result-verification end cue\"],\"varied\":[\"presence of a closing result-verification cue after 00:07\"],\"held_fixed\":[\"scope_1396 (US Northeast, YouTube in-feed, iOS mobile, en-US)\",\"ad copy\",\"CTA Download\",\"audience\",\"3-day verification window\",\"outcome definition: first assigned workflow after attributed new install whose output matches the expected result\"],\"decision_rule\":\"Switch to the cue version if its cost per first verified assigned workflow is lower than the current cut and its workflow_verification_failure_rate stays <= 12%, both settled after the verification window. Run only after the test is approved; the same design can later be repeated on ad_140 in scope_1397.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_221\",\"detail\":\"$130 budget, cost_per_outcome objective, workflow_verification_failure_rate <= 12%, as_of 2026-11-11\"},{\"source_id\":\"scope_1396\",\"detail\":\"Northeast YouTube in-feed iOS, eligible, scope cap $90\"},{\"source_id\":\"scope_1397\",\"detail\":\"West Coast YouTube in-feed Android, eligible, scope cap $75\"},{\"source_id\":\"ad-limit_518\",\"detail\":\"ad_139 governing signed clearance $75, effective 2026-11-10 (supersedes ad-limit_517 $87)\"},{\"source_id\":\"ad-limit_520\",\"detail\":\"ad_139 $130 limit effective 2026-11-15, after as_of; cannot back today's booking\"},{\"source_id\":\"ad-limit_519\",\"detail\":\"ad_140 governing signed clearance $55, effective 2026-11-10\"},{\"source_id\":\"outcome-report_5026\",\"detail\":\"ad_139: 120 first verified assigned workflows on $717 spend, $5.97 per outcome\"},{\"source_id\":\"secondary-report_2406\",\"detail\":\"ad_139 verification failure rate 70/765 = 9.15%, meets <= 12%\"},{\"source_id\":\"outcome-report_5025\",\"detail\":\"ad_139: 765 attributed new installs\"},{\"source_id\":\"outcome-report_5028\",\"detail\":\"ad_140: 90 first verified assigned workflows on $717 spend, $7.97 per outcome\"},{\"source_id\":\"secondary-report_2407\",\"detail\":\"ad_140 verification failure rate 25/280 = 8.93%, meets <= 12%\"},{\"source_id\":\"outcome-report_5027\",\"detail\":\"ad_140: 280 attributed new installs\"}]",
+  "rationale": "The $115 shared cap for ad_139 and ad_140 (effective 2026-11-10) governs. ad_139 is funded at its $75 clearance because it has the lowest cost per outcome ($5.97, 9.15% failure rate). ad_140 gets $40 ($7.97, 8.93%) instead of its $55 clearance. $15 is unallocated. No completed A/B test isolates a verification cue, so a same-scope ad_139 cue test is proposed for after approval."
+ }
+}

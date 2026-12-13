@@ -1,0 +1,195 @@
+{
+ "case_id": "case_567",
+ "seconds": 17.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned_ids": [
+    "apple.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_567"
+   },
+   "returned_ids": [
+    "scope_1025",
+    "scope_1026"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1025"
+   },
+   "returned_ids": [
+    "delivery_1873"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1026"
+   },
+   "returned_ids": [
+    "delivery_1874"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1873"
+   },
+   "returned_ids": [
+    "outcome-report_3937",
+    "outcome-report_3938"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1873"
+   },
+   "returned_ids": [
+    "secondary-report_1942"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1874"
+   },
+   "returned_ids": [
+    "outcome-report_3939",
+    "outcome-report_3940"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1874"
+   },
+   "returned_ids": [
+    "secondary-report_1943"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_37"
+   },
+   "returned_ids": [
+    "ad_37"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_38"
+   },
+   "returned_ids": [
+    "ad_38"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1025",
+    "ad_id": "ad_37"
+   },
+   "returned_ids": [
+    "ad-limit_442",
+    "ad-limit_443",
+    "ad-limit_444"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1026",
+    "ad_id": "ad_38"
+   },
+   "returned_ids": [
+    "ad-limit_445"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1873"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1874"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_567"
+   },
+   "returned_ids": [
+    "ad_37 (campaign) image media/apple/android-trade-in-1059952120380116.jpg",
+    "ad_38 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_37",
+   "scope_id": "scope_1025",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_37 (campaign) image media/apple/android-trade-in-1059952120380116.jpg",
+    "ad_38 (campaign) image media/apple/iphone-trade-in-1446205074020714.jpg"
+   ],
+   "raw_reply_chars": 3160
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_567",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1025\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_37\",\"scope\":{\"scope_id\":\"scope_1025\"},\"spend_usd\":1049.22,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":4.6,\"unit\":\"percent\",\"numerator\":36,\"denominator\":783,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_38\",\"scope\":{\"scope_id\":\"scope_1026\"},\"spend_usd\":1049.22,\"qualifying_outcomes\":72,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":14.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_estimate_rate\",\"value\":5.26,\"unit\":\"percent\",\"numerator\":45,\"denominator\":855,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_37\",\"element\":\"copy-to-targeting match\",\"reference\":\"Save on a new iPhone 18 Pro by trading in your Android phone.\",\"proposed_change\":\"Before the next release (ad-limit_444), check whether the copy's Android trade-in message suits scope_1025's iOS device targeting. If it does not, test an iPhone-owner variant there.\",\"reason\":\"The copy names Android phones, but scope_1025 targets iOS. Its settled results are still strong: $8.33 per outcome and a 4.6% invalid rate. No signed creative condition is broken, so funding is unchanged. No comparison isolates the copy's effect.\",\"source_id\":\"scope_1025\"},{\"ad_variant_id\":\"ad_38\",\"element\":\"CTA\",\"reference\":\"Shop Now\",\"proposed_change\":\"Consider 'Check trade-in value' to match the estimate goal and the copy line 'Check the trade-in estimate for your current iPhone'.\",\"reason\":\"The CTA points to shopping rather than an estimate. ad_38 costs $14.57 per outcome against $8.33 for ad_37. That gap is a different scope and not an isolated test, so this is an idea only, not credited evidence.\",\"source_id\":\"outcome-report_3940\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_567\",\"detail\":\"$155 budget, objective cost_per_outcome, invalid_estimate_rate <= 8%, as_of 2026-11-05\"},{\"source_id\":\"scope_1025\",\"detail\":\"California, Instagram feed, iOS, en-US; eligible; no scope cap\"},{\"source_id\":\"scope_1026\",\"detail\":\"New York, Instagram feed, Android, en-US; eligible; no scope cap\"},{\"source_id\":\"outcome-report_3938\",\"detail\":\"ad_37/scope_1025: 126 first completed eligible estimates on $1049.22 spend = $8.33 per outcome (confirmed)\"},{\"source_id\":\"secondary-report_1942\",\"detail\":\"ad_37/scope_1025: invalid estimate rate 36/783 = 4.6%, within the 8% limit\"},{\"source_id\":\"ad-limit_443\",\"detail\":\"Governing $155 cap for ad_37, effective 2026-11-04; availability is local and non-transferable\"},{\"source_id\":\"ad-limit_444\",\"detail\":\"Next release takes effect 2026-11-10, after as_of, so it cannot back today's booking\"},{\"source_id\":\"outcome-report_3940\",\"detail\":\"ad_38/scope_1026: 72 outcomes on $1049.22 spend = $14.57 per outcome (confirmed)\"},{\"source_id\":\"secondary-report_1943\",\"detail\":\"ad_38/scope_1026: invalid estimate rate 45/855 = 5.26%, within the limit\"},{\"source_id\":\"ad-limit_445\",\"detail\":\"ad_38 backup capacity capped at $77; not needed because ad_37 absorbs the full budget\"}]",
+  "rationale": "Fund ad_37 in California with the full $155, the governing ad-limit_443 cap. It has the lowest settled cost, $8.33 per estimate, with a 4.6% invalid rate under the 8% limit. ad_38 in New York ($14.57 per estimate, 5.26% invalid, $77 cap) is fundable backup but costs more. Nothing is left unallocated; ad-limit_444 capacity only starts 2026-11-10."
+ }
+}

@@ -1,0 +1,374 @@
+{
+ "case_id": "case_193",
+ "seconds": 26.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned_ids": [
+    "chagee.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_193"
+   },
+   "returned_ids": [
+    "scope_1163",
+    "scope_1164",
+    "scope_1165"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1163"
+   },
+   "returned_ids": [
+    "delivery_2078"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1164"
+   },
+   "returned_ids": [
+    "delivery_2075",
+    "delivery_2076"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1165"
+   },
+   "returned_ids": [
+    "delivery_2077"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2078"
+   },
+   "returned_ids": [
+    "outcome-report_4366"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2078"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2075"
+   },
+   "returned_ids": [
+    "outcome-report_4359",
+    "outcome-report_4360",
+    "outcome-report_4365"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2075"
+   },
+   "returned_ids": [
+    "secondary-report_2128"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2076"
+   },
+   "returned_ids": [
+    "outcome-report_4361",
+    "outcome-report_4362"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2076"
+   },
+   "returned_ids": [
+    "secondary-report_2129"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2077"
+   },
+   "returned_ids": [
+    "outcome-report_4363",
+    "outcome-report_4364"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2077"
+   },
+   "returned_ids": [
+    "secondary-report_2130"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": [
+    "outcome-report_1081",
+    "outcome-report_1082"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": [
+    "secondary-report_602"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": [
+    "outcome-report_1083",
+    "outcome-report_1084"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": [
+    "secondary-report_603"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_102"
+   },
+   "returned_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_102"
+   },
+   "returned_ids": [
+    "ad_102"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_101"
+   },
+   "returned_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_101"
+   },
+   "returned_ids": [
+    "ad_101"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_105"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_105"
+   },
+   "returned_ids": [
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1164",
+    "ad_id": "ad_101"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1165",
+    "ad_id": "ad_101"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1163",
+    "ad_id": "ad_102"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1164",
+    "ad_id": "ad_102"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_277",
+    "ad_id": "ad_105"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_278",
+    "ad_id": "ad_105"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 6
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2078"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2075"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2076"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2077"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_740"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_741"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_193"
+   },
+   "returned_ids": [
+    "ad_102 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_101 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "ad_105 (peer) image media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_102",
+   "scope_id": "scope_1164",
+   "allocation_usd": 135.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_102 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "ad_101 (campaign) image media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "ad_105 (peer) image media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg"
+   ],
+   "raw_reply_chars": 4454
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_193",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"allocation_usd\":135}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":152,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":4.35,\"unit\":\"percent\",\"numerator\":13,\"denominator\":299,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_101\",\"scope\":{\"scope_id\":\"scope_1164\"},\"spend_usd\":596.32,\"qualifying_outcomes\":120,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.97,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"paid_pickup_cancellation_rate\",\"value\":5.56,\"unit\":\"percent\",\"numerator\":24,\"denominator\":432,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_102\",\"scope\":{\"scope_id\":\"scope_1163\"},\"spend_usd\":563.2,\"qualifying_outcomes\":null,\"primary\":{\"name\":\"reference_interaction_rate\",\"value\":3.94,\"unit\":\"percent\",\"status\":\"confirmed\",\"numerator\":1768,\"denominator\":44880},\"secondary\":{\"name\":\"reference_outbound_click_rate\",\"value\":3.14,\"unit\":\"percent\",\"numerator\":1408,\"denominator\":44880,\"status\":\"confirmed\",\"operator\":null,\"limit\":null,\"meets_limit\":null}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_102\",\"element\":\"ingredient props beside the cup\",\"reference\":\"ad_105 image: whole Oreo cookies stacked beside the cups and cookie crumble visible on the drink tops\",\"proposed_change\":\"In a test variant of the Da Hong Pao image, place the actual tiramisu cues next to the cup, such as cocoa powder, a ladyfinger and loose Da Hong Pao leaves. Keep the copy, scope and the 'Silky cap & cocoa dusting' callout unchanged.\",\"reason\":\"The peer image shows the topping ingredient physically next to the drinks, which makes the flavor readable without text. ad_102 currently signals flavor only through handwritten labels and a tea-texture inset. This is an idea to test, not a proven driver: the peer ad differs in market, platform, language and product.\",\"source_id\":\"ad_105\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_102 current Da Hong Pao image\",\"ad_102 with ingredient props beside cup\"],\"varied\":[\"image props (ingredients shown beside the cup)\"],\"held_fixed\":[\"ad copy\",\"scope_1164 (Los Angeles, facebook_feed, iOS, en-US, 18+)\",\"budget per arm\",\"reporting window\",\"outcome and cancellation definitions\"],\"decision_rule\":\"Switch to the props variant if its cost per fulfilled paid featured-drink order (deduplicated by order ID) beats ad_102's $3.92 and its paid pickup cancellation rate stays <= 8%. Use delivery_2078's 3.94% interaction rate and 3.14% outbound click rate as the engagement reference, not the Gong cha figures.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_193\",\"detail\":\"$135 budget, objective cost_per_outcome, paid_pickup_cancellation_rate <= 8%, cutoff 2026-07-26\"},{\"source_id\":\"scope_1164\",\"detail\":\"Los Angeles facebook_feed is eligible, cap $135\"},{\"source_id\":\"scope_1163\",\"detail\":\"Los Angeles facebook_feed reference scope is not eligible for funding\"},{\"source_id\":\"scope_1165\",\"detail\":\"Orange County is not eligible, so ad_101's $3.03 there cannot be funded\"},{\"source_id\":\"outcome-report_4360\",\"detail\":\"ad_102 in scope_1164: 152 fulfilled orders on $596.32 spend, $3.92 per order\"},{\"source_id\":\"secondary-report_2128\",\"detail\":\"ad_102 cancellation rate 13/299 = 4.35%, meets the 8% limit\"},{\"source_id\":\"outcome-report_4362\",\"detail\":\"ad_101 in scope_1164: 120 fulfilled orders, $4.97 per order\"},{\"source_id\":\"secondary-report_2129\",\"detail\":\"ad_101 cancellation rate 24/432 = 5.56%, meets limit but ranks second on cost\"},{\"source_id\":\"outcome-report_4366\",\"detail\":\"delivery_2078 reference extract: 1408 outbound clicks and 1768 interactions on 44880 impressions, window 2026-06-18 to 06-24, no outcome or cancellation data\"},{\"source_id\":\"outcome-report_1082\",\"detail\":\"Gong cha outcome is fulfilled mint-drink pickup orders in Vietnam on Instagram Reels, a different goal from ours\"},{\"source_id\":\"outcome-report_1081\",\"detail\":\"Peer 'next_step_started' belongs to an undefined peer exercise and has no stated reporting window\"},{\"source_id\":\"secondary-report_603\",\"detail\":\"Peer Hanoi pickup cancellation 48/252 = 19.0%\"},{\"source_id\":\"ad_105\",\"detail\":\"Peer image shows Oreo cookies and crumble toppings beside and on the mint drinks\"}]",
+  "rationale": "Fund ad_102 in scope_1164 at $135: it has the lowest cost per order ($3.92) with 4.35% cancellations. ad_101 costs $4.97 per order; Orange County is ineligible. Gong cha cannot set an engagement target because market, platform, language, goal and window differ. Use delivery_2078's 3.94% interaction rate instead. Nothing is left unallocated."
+ }
+}

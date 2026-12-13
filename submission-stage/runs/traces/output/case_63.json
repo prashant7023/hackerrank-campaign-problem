@@ -1,0 +1,248 @@
+{
+ "case_id": "case_63",
+ "seconds": 17.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": [
+    "att.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_63"
+   },
+   "returned_ids": [
+    "scope_345",
+    "scope_346"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_345"
+   },
+   "returned_ids": [
+    "delivery_837",
+    "delivery_838"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_346"
+   },
+   "returned_ids": [
+    "delivery_839"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_837"
+   },
+   "returned_ids": [
+    "outcome-report_1678",
+    "outcome-report_1679",
+    "outcome-report_1682"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_837"
+   },
+   "returned_ids": [
+    "secondary-report_906"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_838"
+   },
+   "returned_ids": [
+    "outcome-report_1680",
+    "outcome-report_1681"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_838"
+   },
+   "returned_ids": [
+    "secondary-report_907"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_839"
+   },
+   "returned_ids": [
+    "outcome-report_1683",
+    "outcome-report_1684"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_839"
+   },
+   "returned_ids": [
+    "secondary-report_908"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad_29"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_345",
+    "ad_id": "ad_28"
+   },
+   "returned_ids": [
+    "ad-limit_707",
+    "ad-limit_708"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_346",
+    "ad_id": "ad_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_345",
+    "ad_id": "ad_29"
+   },
+   "returned_ids": [
+    "ad-limit_709"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_837"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_838"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_839"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_63"
+   },
+   "returned_ids": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_345",
+   "allocation_usd": 62.0
+  },
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_345",
+   "allocation_usd": 83.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_28 (campaign) image media/att/bring-your-phone-still-1448495016928983.jpg",
+    "ad_29 (campaign) video frame at 0.5s [00:00] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 4.0s [00:04] of media/att/bring-your-phone-video-1001434886017838.mp4",
+    "ad_29 (campaign) video frame at 8.0s [00:08] of media/att/bring-your-phone-video-1001434886017838.mp4"
+   ],
+   "raw_reply_chars": 3774
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_63",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"allocation_usd\":131}]",
+  "unallocated_budget_usd": 14,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":48,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":48,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":36,\"denominator\":468,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":414.16,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"max_confirmed_outcomes\",\"value\":64,\"unit\":\"count\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"numerator\":20,\"denominator\":268,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_28\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":131,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"projected_qualifying_outcomes\",\"value\":15,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":36,\"denominator\":468,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_29\",\"scope\":{\"scope_id\":\"scope_345\"},\"spend_usd\":62,\"qualifying_outcomes\":9,\"primary\":{\"name\":\"projected_qualifying_outcomes\",\"value\":9,\"unit\":\"count\",\"status\":\"projected\"},\"secondary\":{\"name\":\"number_transfer_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"numerator\":20,\"denominator\":268,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_29\",\"element\":\"end-card price qualifier\",\"reference\":\"00:08\",\"proposed_change\":\"Show the 'for 4 lines' qualifier clearly next to '$25/mo per line' on the end card, as the ad_28 still does.\",\"reason\":\"The 00:08 frame shows '$25 mo per line' with no legible four-line condition. The offer only applies to households activating four lines, and a clear qualifier may reduce non-qualifying switch starts. This is a hygiene suggestion; no test isolates its effect.\",\"source_id\":\"ad_29\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_63\",\"detail\":\"$145 budget, objective max_confirmed_outcomes, number_transfer_failure_rate <= 10%, cutoff 2026-03-13\"},{\"source_id\":\"scope_345\",\"detail\":\"Dallas\u2013Fort Worth Instagram feed is the eligible scope\"},{\"source_id\":\"scope_346\",\"detail\":\"Monterrey is not eligible, so ad_28's 108 outcomes there cannot back spend\"},{\"source_id\":\"ad-limit_707\",\"detail\":\"Signed indivisible ad_28 block, $131, no partial placement; it supersedes provisional quote ad-limit_708 ($137)\"},{\"source_id\":\"ad-limit_708\",\"detail\":\"Provisional ad_28 quote of $137, superseded by the signed quote\"},{\"source_id\":\"ad-limit_709\",\"detail\":\"Signed indivisible ad_29 block, $62, no partial placement\"},{\"source_id\":\"delivery_837\",\"detail\":\"ad_28 historical spend $414.16 in scope_345\"},{\"source_id\":\"outcome-report_1682\",\"detail\":\"ad_28: 48 qualifying households (signed review) on $414.16\"},{\"source_id\":\"secondary-report_906\",\"detail\":\"ad_28 transfer failure 36/468 = 7.69%, meets the 10% limit\"},{\"source_id\":\"delivery_838\",\"detail\":\"ad_29 historical spend $414.16 in scope_345\"},{\"source_id\":\"outcome-report_1681\",\"detail\":\"ad_29: 64 qualifying households on $414.16\"},{\"source_id\":\"secondary-report_907\",\"detail\":\"ad_29 transfer failure 20/268 = 7.46%, meets the 10% limit\"}]",
+  "rationale": "Book one complete ad_28 Dallas\u2013Fort Worth block at the signed $131 (ad-limit_707). It projects 15 four-line households versus 9 for ad_29's $62 block, and its transfer failure of 7.69% is within the 10% ceiling. Ad_29 is not booked because only one block is allowed. The remaining $14 is unallocated because partial blocks are not permitted, and Monterrey is ineligible."
+ }
+}

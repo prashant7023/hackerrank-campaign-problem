@@ -1,0 +1,237 @@
+{
+ "case_id": "case_55",
+ "seconds": 19.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": [
+    "nvidia.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_55"
+   },
+   "returned_ids": [
+    "scope_338",
+    "scope_339"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_338"
+   },
+   "returned_ids": [
+    "delivery_828",
+    "delivery_829"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_339"
+   },
+   "returned_ids": [
+    "delivery_830"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_828"
+   },
+   "returned_ids": [
+    "outcome-report_1657",
+    "outcome-report_1660",
+    "outcome-report_1661",
+    "outcome-report_1664"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_828"
+   },
+   "returned_ids": [
+    "secondary-report_897"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_829"
+   },
+   "returned_ids": [
+    "outcome-report_1658",
+    "outcome-report_1659"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_829"
+   },
+   "returned_ids": [
+    "secondary-report_898"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_830"
+   },
+   "returned_ids": [
+    "outcome-report_1662",
+    "outcome-report_1663"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_830"
+   },
+   "returned_ids": [
+    "secondary-report_899"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad_47"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_46"
+   },
+   "returned_ids": [
+    "ad_46"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_338",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_339",
+    "ad_id": "ad_46"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_338",
+    "ad_id": "ad_47"
+   },
+   "returned_ids": [
+    "ad-limit_72"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_828"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_829"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_830"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_55"
+   },
+   "returned_ids": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_338",
+   "allocation_usd": 60.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_46 (campaign) image media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "ad_47 (campaign) image media/nvidia/ai-factory-roi-1124811817134233.jpg"
+   ],
+   "raw_reply_chars": 3555
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_55",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"allocation_usd\":60}]",
+  "unallocated_budget_usd": 60,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_46\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":266.9,\"qualifying_outcomes\":0,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":null,\"unit\":\"USD\",\"status\":\"unavailable\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.52,\"unit\":\"percent\",\"numerator\":40,\"denominator\":725,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_47\",\"scope\":{\"scope_id\":\"scope_338\"},\"spend_usd\":316.95,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.28,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":5.31,\"unit\":\"percent\",\"numerator\":30,\"denominator\":565,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_46\",\"element\":\"CTA and offer framing\",\"reference\":\"copy line: 'Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you\u2019ll need to make.' / CTA 'Learn more'\",\"proposed_change\":\"Test a revised ad_46 with a direct 'Download' CTA and the assigned AI factory guide named explicitly. Keep the image of the engineer handling DGX rack hardware unchanged.\",\"reason\":\"ad_46 drove 725 guide form submissions but 0 settled unique confirmed downloads in scope_338, after $266.90 of spend. ad_47 uses a 'Download' CTA with cost and capacity framing and got 60. Copy, CTA and image all differ between the two ads, so no single element can be credited yet. A test is needed to isolate the cause.\",\"source_id\":\"outcome-report_1661\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_46 current ('Learn more', overview copy)\",\"ad_46 revised ('Download' CTA, assigned-guide copy)\"],\"varied\":[\"CTA and copy framing\"],\"held_fixed\":[\"image (engineer at DGX rack)\",\"scope_338 Northeast facebook_feed iOS en-US 25-44\",\"success event: first confirmed delivery of the assigned guide after an eligible click\",\"3-day failed_guide_delivery_rate window\"],\"decision_rule\":\"Switch ad_46 to the revised creative if the revised arm records settled unique confirmed downloads with cost per outcome at or below ad_47's $5.28 and failed_guide_delivery_rate <= 8%. Otherwise retire ad_46 and keep ad_47.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_55\",\"detail\":\"$120 budget, objective cost_per_outcome, failed_guide_delivery_rate <= 8%, cutoff 2026-08-19\"},{\"source_id\":\"scope_338\",\"detail\":\"Northeast facebook_feed eligible, cap $120\"},{\"source_id\":\"scope_339\",\"detail\":\"West Coast scope not eligible, so ad_46's $13.34 cost per outcome there cannot back spend\"},{\"source_id\":\"ad-limit_72\",\"detail\":\"ad_47 governing ceiling $60, effective 2026-08-18, in effect at as_of\"},{\"source_id\":\"outcome-report_1659\",\"detail\":\"ad_47 scope_338: 60 confirmed downloads on $316.95, cost per outcome $5.28\"},{\"source_id\":\"secondary-report_898\",\"detail\":\"ad_47 failed delivery rate 5.31% (30/565), meets the 8% limit\"},{\"source_id\":\"outcome-report_1661\",\"detail\":\"ad_46 scope_338 settled final reconciled count of 0 on $266.90, reported 2026-08-19; this triggers the account-note test condition\"},{\"source_id\":\"outcome-report_1664\",\"detail\":\"Dashboard placeholder count of 0; the signed outcome report controls the decision\"},{\"source_id\":\"outcome-report_1657\",\"detail\":\"ad_46 had 725 guide form submissions but no qualifying downloads\"},{\"source_id\":\"secondary-report_897\",\"detail\":\"ad_46 failed delivery rate 5.52% (40/725), meets the limit, but there are no outcomes to fund\"},{\"source_id\":\"outcome-report_1663\",\"detail\":\"ad_46 scope_339: 10 outcomes, $13.34 cost per outcome, in an ineligible scope\"}]",
+  "rationale": "Fund ad_47 in scope_338 at $60, its ad-limit_72 ceiling. It costs $5.28 per confirmed download with a 5.31% failure rate. ad_46 has a settled count of 0 downloads in scope_338 on $266.90, so it is unfundable. Per the account note, we propose a follow-up creative test for it. The remaining $60 stays unallocated. Scope_339 is ineligible."
+ }
+}

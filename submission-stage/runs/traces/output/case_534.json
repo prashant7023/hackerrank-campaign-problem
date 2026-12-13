@@ -1,0 +1,285 @@
+{
+ "case_id": "case_534",
+ "seconds": 15.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": [
+    "linkedin.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_534"
+   },
+   "returned_ids": [
+    "scope_1330",
+    "scope_1331",
+    "scope_1332"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1330"
+   },
+   "returned_ids": [
+    "delivery_2308"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1331"
+   },
+   "returned_ids": [
+    "delivery_2305",
+    "delivery_2306"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1332"
+   },
+   "returned_ids": [
+    "delivery_2307"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2308"
+   },
+   "returned_ids": [
+    "outcome-report_4848",
+    "outcome-report_4849"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2308"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2305"
+   },
+   "returned_ids": [
+    "outcome-report_4841",
+    "outcome-report_4842",
+    "outcome-report_4847"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2305"
+   },
+   "returned_ids": [
+    "secondary-report_2323"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2306"
+   },
+   "returned_ids": [
+    "outcome-report_4843",
+    "outcome-report_4844"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2306"
+   },
+   "returned_ids": [
+    "secondary-report_2324"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2307"
+   },
+   "returned_ids": [
+    "outcome-report_4845",
+    "outcome-report_4846"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2307"
+   },
+   "returned_ids": [
+    "secondary-report_2325"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1330",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1331",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1331",
+    "ad_id": "ad_132"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1332",
+    "ad_id": "ad_132"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2308"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2305"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2306"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2307"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_534"
+   },
+   "returned_ids": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_1331",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ],
+   "raw_reply_chars": 2456
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_534",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1331\"},\"spend_usd\":678.9,\"qualifying_outcomes\":90,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.54,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"numerator\":20,\"denominator\":240,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1331\"},\"spend_usd\":678.9,\"qualifying_outcomes\":70,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":9.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":20,\"denominator\":260,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_534\",\"detail\":\"$120 budget, objective cost_per_outcome, success event verified_first_sandbox_campaign_published, first_sandbox_publish_failure_rate <= 10%, as_of 2026-08-29\"},{\"source_id\":\"scope_1331\",\"detail\":\"Texas facebook_feed, eligible, cap $120\"},{\"source_id\":\"scope_1330\",\"detail\":\"Texas facebook_feed scope of the reference extract delivery_2308 is not eligible\"},{\"source_id\":\"scope_1332\",\"detail\":\"New York facebook_feed is not eligible, so ad_132's $5.71 result there cannot back spend\"},{\"source_id\":\"delivery_2308\",\"detail\":\"Reference extract: ad_131 in scope_1330, $641.20 spend, no qualifying-outcome or failure-rate report\"},{\"source_id\":\"outcome-report_4848\",\"detail\":\"delivery_2308 counts 185 engaged sessions, not verified first publishes; window 2026-07-22 to 07-28 and the final day is a partial export\"},{\"source_id\":\"outcome-report_4849\",\"detail\":\"delivery_2308 counts 5,315 landing sessions as its denominator, a different measure; the final day is incomplete\"},{\"source_id\":\"outcome-report_4842\",\"detail\":\"ad_131 in scope_1331: 90 verified first publishes on $678.90, $7.54 per outcome\"},{\"source_id\":\"secondary-report_2323\",\"detail\":\"ad_131 in scope_1331: failure rate 20/240 = 8.33%, meets the 10% limit\"},{\"source_id\":\"outcome-report_4844\",\"detail\":\"ad_132 in scope_1331: 70 verified first publishes on $678.90, $9.70 per outcome\"},{\"source_id\":\"secondary-report_2324\",\"detail\":\"ad_132 in scope_1331: failure rate 20/260 = 7.69%, meets the limit\"},{\"source_id\":\"outcome-report_4846\",\"detail\":\"ad_132 in scope_1332 (New York, ineligible): 140 outcomes, $5.71 per outcome\"},{\"source_id\":\"secondary-report_2325\",\"detail\":\"ad_132 in scope_1332: failure rate 38/475 = 8.0%\"}]",
+  "rationale": "The reference extract delivery_2308 is not a usable benchmark: it reports engaged sessions in ineligible scope_1330, with a partial final day and no verified first publishes. Fund ad_131 in scope_1331 at $120, the cap ($7.54 per outcome, 8.33% failure). ad_132 there costs $9.70. Its $5.71 New York result is in ineligible scope_1332. Nothing is unallocated."
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "case_id": "case_604",
+ "seconds": 25.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned_ids": [
+    "amul.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_604"
+   },
+   "returned_ids": [
+    "scope_643",
+    "scope_644",
+    "scope_645"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_643"
+   },
+   "returned_ids": [
+    "delivery_1295"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_644"
+   },
+   "returned_ids": [
+    "delivery_1296"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_645"
+   },
+   "returned_ids": [
+    "delivery_1297"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1295"
+   },
+   "returned_ids": [
+    "outcome-report_2722",
+    "outcome-report_2723",
+    "outcome-report_2726"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1295"
+   },
+   "returned_ids": [
+    "secondary-report_1364"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1296"
+   },
+   "returned_ids": [
+    "outcome-report_2724",
+    "outcome-report_2725"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1296"
+   },
+   "returned_ids": [
+    "secondary-report_1365"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1297"
+   },
+   "returned_ids": [
+    "outcome-report_2727",
+    "outcome-report_2728"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1297"
+   },
+   "returned_ids": [
+    "secondary-report_1366"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_72"
+   },
+   "returned_ids": [
+    "ad_72"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_71"
+   },
+   "returned_ids": [
+    "ad_71"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_72"
+   },
+   "returned_ids": [
+    "ad_72"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_644",
+    "ad_id": "ad_71"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_643",
+    "ad_id": "ad_72"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_645",
+    "ad_id": "ad_72"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1295"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1296"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1297"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_604"
+   },
+   "returned_ids": [
+    "ad_72 (campaign) image media/amul/parbhani-parlour-1705825387657865.jpg",
+    "ad_71 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_71",
+   "scope_id": "scope_644",
+   "allocation_usd": 150.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_72 (campaign) image media/amul/parbhani-parlour-1705825387657865.jpg",
+    "ad_71 (campaign) image media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+   ],
+   "raw_reply_chars": 3916
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_604",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_643\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_72\",\"scope\":{\"scope_id\":\"scope_643\"},\"spend_usd\":165.21,\"qualifying_outcomes\":30,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":8,\"unit\":\"percent\",\"numerator\":16,\"denominator\":200,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_71\",\"scope\":{\"scope_id\":\"scope_644\"},\"spend_usd\":165.21,\"qualifying_outcomes\":42,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"invalid_campaign_code_rate\",\"value\":6.67,\"unit\":\"percent\",\"numerator\":15,\"denominator\":225,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_71\",\"element\":\"store address in image\",\"reference\":\"Image line: 'PLOT NO.-29, GUTTA NO-170, MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR, SAMBHAJINAGAR, MAHARASHTRA-431136'\",\"proposed_change\":\"Replace it with the address of the participating Panchvati, Nashik scooping parlour named in the copy.\",\"reason\":\"The copy says 'In Panchvati, Nashik?' but the image sends shoppers to a Sambhajinagar store. That store is outside the brief's participating Parbhani/Nashik parlours, and receipts from it would fail the 'wrong parlour' exclusion.\",\"source_id\":\"outcome-report_2726\"},{\"ad_variant_id\":\"ad_72\",\"element\":\"address line and copy match\",\"reference\":\"Image line: 'AMUL PARLOUR NOW OPEN AT VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401'\",\"proposed_change\":\"Keep the Parbhani address, and add the campaign-code instruction next to it.\",\"reason\":\"The address matches the Parbhani copy and the participating market. 16 of 200 taps (8%) produced invalid codes, so adding code guidance could protect the 10% limit.\",\"source_id\":\"secondary-report_1364\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_604\",\"detail\":\"$150 budget, cost_per_outcome objective, invalid_campaign_code_rate <= 10%, outcome must be a receipt-verified eligible purchase\"},{\"source_id\":\"scope_643\",\"detail\":\"Parbhani instagram_feed is eligible with a $150 cap\"},{\"source_id\":\"scope_644\",\"detail\":\"Nashik instagram_feed is eligible with no cap\"},{\"source_id\":\"scope_645\",\"detail\":\"Nonparticipating catchment is not eligible, so its 75 outcomes at $2.20 are excluded\"},{\"source_id\":\"outcome-report_2726\",\"detail\":\"Signed review for ad_72/scope_643: 30 receipt-verified purchases on $165.21 ($5.51 each), excluding repeat codes, wrong parlour and missing receipts\"},{\"source_id\":\"outcome-report_2722\",\"detail\":\"200 parlour directions taps for ad_72. Taps are a funnel stage, not purchases, which is why taps and the final result disagree\"},{\"source_id\":\"secondary-report_1364\",\"detail\":\"ad_72 invalid code rate is 16/200 = 8%, which meets the 10% limit\"},{\"source_id\":\"outcome-report_2725\",\"detail\":\"ad_71/scope_644 reports 42 outcomes with no definition, so receipt verification is not shown\"},{\"source_id\":\"outcome-report_2724\",\"detail\":\"225 directions taps for ad_71\"},{\"source_id\":\"secondary-report_1365\",\"detail\":\"ad_71 invalid code rate is 15/225 = 6.67%\"},{\"source_id\":\"delivery_1296\",\"detail\":\"ad_71's image gives a Waluj, Sambhajinagar address while its copy names Panchvati, Nashik\"}]",
+  "rationale": "Taps are a funnel step: ad_72's 200 taps became 30 receipt-verified purchases. I fund ad_72 in Parbhani with $150, at $5.51 per purchase and an 8% invalid-code rate. I reject ad_71's cheaper $3.93 because its 42 are not shown to be receipt-verified and its image names a Sambhajinagar parlour. Nothing is left unallocated. A signed receipt review for ad_71 would reopen Nashik."
+ }
+}

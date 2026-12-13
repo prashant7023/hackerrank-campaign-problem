@@ -1,0 +1,235 @@
+{
+ "case_id": "case_572",
+ "seconds": 22.6,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": [
+    "linkedin.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_572"
+   },
+   "returned_ids": [
+    "scope_1337",
+    "scope_1338"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1337"
+   },
+   "returned_ids": [
+    "delivery_2315",
+    "delivery_2316"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1338"
+   },
+   "returned_ids": [
+    "delivery_2317"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2315"
+   },
+   "returned_ids": [
+    "outcome-report_4862",
+    "outcome-report_4863"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2315"
+   },
+   "returned_ids": [
+    "secondary-report_2332"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2316"
+   },
+   "returned_ids": [
+    "outcome-report_4864",
+    "outcome-report_4865"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2316"
+   },
+   "returned_ids": [
+    "secondary-report_2333"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2317"
+   },
+   "returned_ids": [
+    "outcome-report_4866",
+    "outcome-report_4867"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2317"
+   },
+   "returned_ids": [
+    "secondary-report_2334"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_131"
+   },
+   "returned_ids": [
+    "ad_131"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_132"
+   },
+   "returned_ids": [
+    "ad_132"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_134"
+   },
+   "returned_ids": [
+    "ad_134"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1337",
+    "ad_id": "ad_131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1337",
+    "ad_id": "ad_132"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1338",
+    "ad_id": "ad_134"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2315"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2316"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2317"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_572"
+   },
+   "returned_ids": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "ad_134 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_1337",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_131 (campaign) image media/linkedin/designed-to-work-1117316390974202.jpg",
+    "ad_132 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "ad_134 (campaign) image media/linkedin/views-without-conversions-1132163459198338.jpg"
+   ],
+   "raw_reply_chars": 3848
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_572",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1337\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_131\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":7.84,\"unit\":\"percent\",\"numerator\":24,\"denominator\":306,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_132\",\"scope\":{\"scope_id\":\"scope_1337\"},\"spend_usd\":457.8,\"qualifying_outcomes\":54,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.48,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_sandbox_publish_failure_rate\",\"value\":6.35,\"unit\":\"percent\",\"numerator\":24,\"denominator\":378,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_131\",\"element\":\"walkthrough ad copy\",\"reference\":\"New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.\",\"proposed_change\":\"Ship this copy line unchanged and keep it fully visible above the CTA. Do not truncate the 'from draft to published' clause.\",\"reason\":\"Placement approval requires the shipped creative to use first sandbox publish walkthrough copy. This line is the only walkthrough copy among the client ads, so it is what qualifies ad_131 for funding.\",\"source_id\":\"ad_131\"},{\"ad_variant_id\":\"ad_131\",\"element\":\"image headline overlay\",\"reference\":\"image detail: 'Cut the bullspend.' with LinkedIn logo over person reclining on green chair\",\"proposed_change\":\"Keep the image as shipped. Do not swap in or add the '3M+ views and no conversions?' copy line used by ad_132 and ad_134.\",\"reason\":\"The overlay is a high-level benefit line, and the walkthrough step lives in the ad copy. No record isolates step-first versus benefit-first ordering, so no ordering change is credited.\",\"source_id\":\"ad_131\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Draft-to-publish step first\",\"High-level benefit first\"],\"varied\":[\"order of walkthrough step line vs benefit line in the ad copy/overlay\"],\"held_fixed\":[\"ad_131 image\",\"Learn More CTA\",\"scope_1337 Texas linkedin_feed desktop en-US audience\",\"verified_first_sandbox_campaign_published definition\",\"3-day failure-rate window\"],\"decision_rule\":\"Switch to benefit-first only if its cost per verified first sandbox campaign published is lower than step-first's and its first_sandbox_publish_failure_rate stays <= 10%. Both arms must keep the walkthrough copy to stay placement-compliant.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_572\",\"detail\":\"$120 budget, cost_per_outcome objective, failure rate <= 10%, as_of 2026-08-27\"},{\"source_id\":\"scope_1337\",\"detail\":\"Texas linkedin_feed eligible, cap $120\"},{\"source_id\":\"scope_1338\",\"detail\":\"New York scope not eligible, so ad_134 cannot be funded\"},{\"source_id\":\"outcome-report_4863\",\"detail\":\"ad_131: 54 verified first sandbox publishes on $457.80 spend, $8.48 per outcome\"},{\"source_id\":\"secondary-report_2332\",\"detail\":\"ad_131 failure rate 24/306 = 7.84%, meets the 10% limit\"},{\"source_id\":\"outcome-report_4865\",\"detail\":\"ad_132: 54 outcomes, $8.48 per outcome (tie with ad_131)\"},{\"source_id\":\"secondary-report_2333\",\"detail\":\"ad_132 failure rate 6.35%, meets limit, but copy is not walkthrough copy\"},{\"source_id\":\"ad_131\",\"detail\":\"copy: 'take your first campaign from draft to published', satisfying the walkthrough-copy placement condition\"},{\"source_id\":\"ad_132\",\"detail\":\"copy: '3M+ views and no conversions? Smells a lot like bullspend.' This is not walkthrough copy, so ad_132 fails placement review\"},{\"source_id\":\"outcome-report_4867\",\"detail\":\"ad_134 at $6.20 per outcome, but only in ineligible scope_1338\"}]",
+  "rationale": "Fund ad_131 at $120 in Texas (scope_1337): $8.48 per verified publish, 7.84% failure rate, and its copy is the required draft-to-published walkthrough. Reject ad_132, which ties at $8.48 and has a 6.35% failure rate, because its bullspend copy fails placement review. Reject ad_134, whose New York scope is ineligible. Nothing is unallocated. No test isolates step-before-benefit ordering, so a test is proposed instead."
+ }
+}

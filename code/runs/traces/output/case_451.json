@@ -1,0 +1,245 @@
+{
+ "case_id": "case_451",
+ "seconds": 28.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned_ids": [
+    "barnes-and-noble.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_451"
+   },
+   "returned_ids": [
+    "scope_1294",
+    "scope_1295"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1294"
+   },
+   "returned_ids": [
+    "delivery_2256",
+    "delivery_2257"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1295"
+   },
+   "returned_ids": [
+    "delivery_2258"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2256"
+   },
+   "returned_ids": [
+    "outcome-report_4740",
+    "outcome-report_4741"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2256"
+   },
+   "returned_ids": [
+    "secondary-report_2281"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2257"
+   },
+   "returned_ids": [
+    "outcome-report_4742",
+    "outcome-report_4743"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2257"
+   },
+   "returned_ids": [
+    "secondary-report_2282"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2258"
+   },
+   "returned_ids": [
+    "outcome-report_4744",
+    "outcome-report_4745"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2258"
+   },
+   "returned_ids": [
+    "secondary-report_2283"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_50"
+   },
+   "returned_ids": [
+    "ad_50"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_51"
+   },
+   "returned_ids": [
+    "ad_51"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_53"
+   },
+   "returned_ids": [
+    "ad_53"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1294",
+    "ad_id": "ad_50"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1294",
+    "ad_id": "ad_51"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1295",
+    "ad_id": "ad_53"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2256"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2257"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2258"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_451"
+   },
+   "returned_ids": [
+    "ad_50 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 5.0s [00:05] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_51 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 20.0s [00:20] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_53 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_53 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope_id": "scope_1294",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_50 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 5.0s [00:05] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_50 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "ad_51 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_51 (campaign) video frame at 20.0s [00:20] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_53 (campaign) video frame at 0.5s [00:00] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "ad_53 (campaign) video frame at 10.0s [00:10] of media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4"
+   ],
+   "raw_reply_chars": 4759
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_451",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_50\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":5.77,\"unit\":\"percent\",\"numerator\":24,\"denominator\":416,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_51\",\"scope\":{\"scope_id\":\"scope_1294\"},\"spend_usd\":719.12,\"qualifying_outcomes\":88,\"primary\":{\"name\":\"net_value\",\"value\":1568.88,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"late_gift_delivery_rate\",\"value\":4.92,\"unit\":\"percent\",\"numerator\":24,\"denominator\":488,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_50\",\"element\":\"Gift-focused copy (placement approval condition)\",\"reference\":\"Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.\",\"proposed_change\":\"Ship this copy line unchanged. It is the line that meets the condition requiring gift-focused copy, and it names the Cozy Cottage.\",\"reason\":\"Placement approval requires Cozy Cottage unboxing or gift-focused copy. This line addresses a gift shopper ('Shopping for a Calico Critters fan?'), and its 'check delivery' prompt matches the late-gift-delivery guardrail. The ad's late_gift_delivery_rate is 5.77% (24/416), which is within the 8% limit.\",\"source_id\":\"secondary-report_2281\"},{\"ad_variant_id\":\"ad_50\",\"element\":\"Cozy Cottage product reveal with Calico Critters logo\",\"reference\":\"00:00-00:05\",\"proposed_change\":\"Keep the opening shot visible and uncropped in the feed placement. It shows the Calico Critters logo, the red-roof Cozy Cottage and the critter family, followed by the child presenting the Cozy Cottage at 00:05.\",\"reason\":\"These frames tie the creative to the Cozy Cottage product that the placement condition names. The on-screen disclaimer 'Actual product may differ in design and specifications' at 00:05 should also stay legible.\",\"source_id\":\"outcome-report_4741\"},{\"ad_variant_id\":\"ad_51\",\"element\":\"Copy and product do not meet placement condition\",\"reference\":\"Set the scene for a new story with the Calico Critters Country Home playset. See what comes in the set at Barnes & Noble.\",\"proposed_change\":\"Do not ship ad_51 under this placement review. If it is reused later, rewrite the copy to be gift-focused.\",\"reason\":\"The ad shows Country Home, not Cozy Cottage unboxing, and the copy is storytelling rather than gift-focused. The holiday tree and gifts frame at 00:20 is imagery only and does not satisfy a copy condition.\",\"source_id\":\"outcome-report_4743\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_50 current copy\",\"ad_50 + delivery-promise callout\"],\"varied\":[\"delivery-promise callout (e.g., 'order by [date] for gift delivery') added to copy/end card\"],\"held_fixed\":[\"ad_50 Cozy Cottage video\",\"gift-focused copy line\",\"CTA 'Shop now'\",\"scope_1294 Northeast instagram_feed tablet 55+ en-US\",\"measurement: retained_eligible_playset_order and 3-day late_gift_delivery_rate\"],\"decision_rule\":\"Switch to the callout arm only if its settled net value per dollar beats the current arm and its late_gift_delivery_rate stays <= 8%. A callout that raises late deliveries fails even if it lifts orders.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_451\",\"detail\":\"$125 budget, objective net_value at $26 per retained order, late_gift_delivery_rate <= 8%, as_of 2026-12-18\"},{\"source_id\":\"scope_1294\",\"detail\":\"Northeast instagram_feed is eligible, with a cap of $125\"},{\"source_id\":\"scope_1295\",\"detail\":\"Midwest scope is not eligible, so ad_53 cannot be funded\"},{\"source_id\":\"outcome-report_4741\",\"detail\":\"ad_50 had 88 retained orders on $719.12 spend, net value $1,568.88 (2.18 per $)\"},{\"source_id\":\"secondary-report_2281\",\"detail\":\"ad_50 late_gift_delivery_rate 5.77% (24/416), meets the limit\"},{\"source_id\":\"outcome-report_4743\",\"detail\":\"ad_51 had 88 retained orders, net value $1,568.88. It is blocked by the placement condition (Country Home, non-gift copy)\"},{\"source_id\":\"secondary-report_2282\",\"detail\":\"ad_51 late_gift_delivery_rate 4.92% (24/488)\"},{\"source_id\":\"outcome-report_4745\",\"detail\":\"ad_53 had 136 retained orders, but its scope is ineligible\"},{\"source_id\":\"secondary-report_2283\",\"detail\":\"ad_53 late_gift_delivery_rate 6.09% (49/805)\"}]",
+  "rationale": "Fund ad_50 in scope_1294 for the full $125 cap. It is the only eligible ad whose creative meets the placement condition: Cozy Cottage reveal at 00:00-00:05 and gift-focused copy. Net value is 2.18 per $ and late delivery is 5.77%, within the 8% limit. ad_51 ties on value but fails the condition; ad_53's scope is ineligible. The delivery-callout effect is untested, so a test is proposed only."
+ }
+}

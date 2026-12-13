@@ -1,0 +1,417 @@
+{
+ "case_id": "case_78",
+ "seconds": 25.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned_ids": [
+    "nike.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_78"
+   },
+   "returned_ids": [
+    "scope_1104",
+    "scope_1105"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1104"
+   },
+   "returned_ids": [
+    "delivery_1992",
+    "delivery_1993"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1105"
+   },
+   "returned_ids": [
+    "delivery_1994"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1992"
+   },
+   "returned_ids": [
+    "outcome-report_4185",
+    "outcome-report_4186",
+    "outcome-report_5270"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1992"
+   },
+   "returned_ids": [
+    "secondary-report_2056"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1993"
+   },
+   "returned_ids": [
+    "outcome-report_4187",
+    "outcome-report_4188",
+    "outcome-report_5271"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1993"
+   },
+   "returned_ids": [
+    "secondary-report_2057"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1994"
+   },
+   "returned_ids": [
+    "outcome-report_4189",
+    "outcome-report_4190"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1994"
+   },
+   "returned_ids": [
+    "secondary-report_2058"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": [
+    "outcome-report_1077",
+    "outcome-report_1078"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": [
+    "secondary-report_600"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": [
+    "outcome-report_1079",
+    "outcome-report_1080"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": [
+    "secondary-report_601"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": [
+    "outcome-report_4154",
+    "outcome-report_4155"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": [
+    "outcome-report_4676",
+    "outcome-report_4677"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_219"
+   },
+   "returned_ids": [
+    "ad_219"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_218"
+   },
+   "returned_ids": [
+    "ad_218"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_173"
+   },
+   "returned_ids": [
+    "ad_173"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_95"
+   },
+   "returned_ids": [
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1105",
+    "ad_id": "ad_173"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1104",
+    "ad_id": "ad_218"
+   },
+   "returned_ids": [
+    "ad-limit_925",
+    "ad-limit_926",
+    "ad-limit_928"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1104",
+    "ad_id": "ad_219"
+   },
+   "returned_ids": [
+    "ad-limit_923",
+    "ad-limit_924",
+    "ad-limit_927"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1091",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1270",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_275",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_276",
+    "ad_id": "ad_95"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 7
+   },
+   "returned_ids": [
+    "ab-test_78"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1992"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1993"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1994"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_738"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_739"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1977"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2225"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_78"
+   },
+   "returned_ids": [
+    "ad_219 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_218 (campaign) image media/nike/air-monarch-work-3422506447952881.jpg",
+    "ad_173 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_219",
+   "scope_id": "scope_1104",
+   "allocation_usd": 125.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_219 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "ad_218 (campaign) image media/nike/air-monarch-work-3422506447952881.jpg",
+    "ad_173 (campaign) image media/nike/air-monarch-on-and-off-field-1362780035846833.jpg"
+   ],
+   "raw_reply_chars": 4875
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_78",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"allocation_usd\":125}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_219\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.57,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.02,\"unit\":\"percent\",\"numerator\":28,\"denominator\":399,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_218\",\"scope\":{\"scope_id\":\"scope_1104\"},\"spend_usd\":518.14,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.51,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_air_monarch_iv_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"numerator\":23,\"denominator\":322,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_219\",\"element\":\"ad copy (single line), image and CTA unchanged\",\"reference\":\"copy line: \\\"See available sizes for the Nike Air Monarch IV before ordering.\\\"\",\"proposed_change\":\"Test a copy-only variant that adds a use-case line, for example \\\"A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.\\\" Keep the served white-SKU still (white leather upper, navy/silver contrasting Swoosh, navy heel 'AIR' tab and outsole), the Shop Now CTA, the offer and the destination unchanged.\",\"reason\":\"The signed handoff approves only the white SKU presentation, so the still cannot change. The copy is the only element left to test. The use-case line comes from ad_173 as an idea only. ad_173 ran in New York on Android tablet, a scope that is not eligible and not comparable, so its results are not used as a benchmark.\",\"source_id\":\"ad-limit_927\"},{\"ad_variant_id\":\"ad_218\",\"element\":\"image (SKU shown)\",\"reference\":\"image detail: all-black upper with tonal black Swoosh and black midsole/outsole\",\"proposed_change\":\"Do not traffic ad_218 in scope_1104. Its still is the black SKU.\",\"reason\":\"The governing signed handoff requires a light upper and a contrasting Swoosh. The black-on-black Swoosh on the black upper fails both conditions. The preliminary black-SKU spec was superseded.\",\"source_id\":\"ad-limit_928\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_78\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"product presentation in the still: arm_01/ad_218 all-black SKU vs arm_02/ad_219 white SKU with contrasting navy Swoosh\"],\"held_fixed\":[\"copy \\\"See available sizes for the Nike Air Monarch IV before ordering.\\\"\",\"CTA Shop Now\",\"randomized eligible audience\",\"placement scope_1104\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"Both arms spent $518.14 and both results are settled. arm_02 (ad_219, white SKU): 93 retained orders, cost per outcome $5.57, return rate 7.02% (28/399), meets the 10% limit. arm_01 (ad_218, black SKU): 69 retained orders, $7.51 per outcome, return rate 7.14% (23/322), also meets the limit. Only the SKU image changed, so the white presentation gets the credit. Nothing is pending. The test confirms funding ad_219, which is also the only handoff-compliant still.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_219 current copy\",\"ad_219 + on-and-off-field use-case line\"],\"varied\":[\"ad copy line only\"],\"held_fixed\":[\"white SKU still (light upper, contrasting Swoosh)\",\"audience: CA everyday-trainer shoppers, iOS mobile, en-US, 25-34\",\"placement scope_1104 Google Display\",\"offer\",\"destination\",\"CTA Shop Now\"],\"decision_rule\":\"Switch to the new copy if its cost per retained eligible Air Monarch IV order is lower than ad_219's after the returns window settles, and its eligible return rate stays at or below 10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_78\",\"detail\":\"$125 budget, cost_per_outcome objective, eligible return rate <= 10%, as_of 2026-09-25\"},{\"source_id\":\"scope_1104\",\"detail\":\"California Google Display, eligible, cap $125\"},{\"source_id\":\"scope_1105\",\"detail\":\"New York not eligible, so ad_173 cannot be funded\"},{\"source_id\":\"ad-limit_927\",\"detail\":\"Governing for ad_219: white SKU only, light upper and contrasting Swoosh, $125 cap\"},{\"source_id\":\"ad-limit_928\",\"detail\":\"Governing for ad_218: same signed condition; the black still fails it\"},{\"source_id\":\"ad-limit_923\",\"detail\":\"Preliminary black-SKU spec superseded by the signed handoff\"},{\"source_id\":\"outcome-report_5270\",\"detail\":\"ad_219: 93 retained orders on $518.14, $5.57 per outcome\"},{\"source_id\":\"secondary-report_2056\",\"detail\":\"ad_219 return rate 7.02% (28/399)\"},{\"source_id\":\"outcome-report_5271\",\"detail\":\"ad_218: 69 retained orders, $7.51 per outcome\"},{\"source_id\":\"secondary-report_2057\",\"detail\":\"ad_218 return rate 7.14% (23/322)\"},{\"source_id\":\"ab-test_78\",\"detail\":\"Randomized test isolating SKU presentation; the white SKU won\"}]",
+  "rationale": "Fund ad_219 at the $125 California cap. Its still shows a white upper with a contrasting navy Swoosh, as the signed handoff requires. It costs $5.57 per retained order with a 7.02% return rate. ad_218 is rejected: the black still breaks ad-limit_928, and it costs $7.51 per outcome. ad_173's scope is ineligible. Nothing is left unallocated."
+ }
+}

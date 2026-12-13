@@ -1,0 +1,246 @@
+{
+ "case_id": "case_224",
+ "seconds": 18.2,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": [
+    "puma.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_224"
+   },
+   "returned_ids": [
+    "scope_1398",
+    "scope_1399"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1398"
+   },
+   "returned_ids": [
+    "delivery_2397",
+    "delivery_2399"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1399"
+   },
+   "returned_ids": [
+    "delivery_2398"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2397"
+   },
+   "returned_ids": [
+    "outcome-report_5029",
+    "outcome-report_5030"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2397"
+   },
+   "returned_ids": [
+    "secondary-report_2408"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2399"
+   },
+   "returned_ids": [
+    "outcome-report_5033",
+    "outcome-report_5034"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2399"
+   },
+   "returned_ids": [
+    "secondary-report_2410"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2398"
+   },
+   "returned_ids": [
+    "outcome-report_5031",
+    "outcome-report_5032"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2398"
+   },
+   "returned_ids": [
+    "secondary-report_2409"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_99"
+   },
+   "returned_ids": [
+    "ad_99"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1398",
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad-limit_521",
+    "ad-limit_522",
+    "ad-limit_524"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1399",
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad-limit_523"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1398",
+    "ad_id": "ad_99"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2397"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2399"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2398"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_224"
+   },
+   "returned_ids": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_99 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_1398",
+   "allocation_usd": 45.0
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope_id": "scope_1399",
+   "allocation_usd": 75.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_99 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ],
+   "raw_reply_chars": 3604
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_224",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"allocation_usd\":45},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"allocation_usd\":75}]",
+  "unallocated_budget_usd": 10,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_1398\"},\"spend_usd\":880.64,\"qualifying_outcomes\":160,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.5,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":24,\"denominator\":312,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_1399\"},\"spend_usd\":880.64,\"qualifying_outcomes\":104,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.76,\"unit\":\"percent\",\"numerator\":35,\"denominator\":518,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_99\",\"scope\":{\"scope_id\":\"scope_1398\"},\"spend_usd\":880.64,\"qualifying_outcomes\":224,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.93,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":15,\"unit\":\"percent\",\"numerator\":48,\"denominator\":320,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_97\",\"element\":\"position of the first-order cue in the ad copy\",\"reference\":\"Looking for early-access drops? Check what\u2019s available in the PUMA app before placing your first order.\",\"proposed_change\":\"Test a version that opens with the first-order cue. Keep the image, the 'Install Now' CTA and the scope unchanged.\",\"reason\":\"The cue currently comes last. No completed comparison isolates where it sits, so it gets no credit yet. Ad_97 already meets the uninstall limit at 7.69% (24/312), which makes it the cleanest base for the draft test.\",\"source_id\":\"secondary-report_2408\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_97 current copy (first-order cue last)\",\"ad_97 copy with first-order cue first\"],\"varied\":[\"position of the first-order cue in the ad copy\"],\"held_fixed\":[\"image (app-early-access-1829335934289583.jpg)\",\"CTA Install Now\",\"scope_1398 Colorado instagram_feed iOS en-US 18-24\",\"7-day uninstall window\",\"fulfilled first app order definition\"],\"decision_rule\":\"Switch to the cue-first copy if its settled 7-day uninstall rate is below 7.69%, it stays at or under 10%, and its cost per fulfilled first app order is no worse than $5.50. The test is awaiting approval and does not change today's allocation.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_224\",\"detail\":\"$130 budget; objective is cost per fulfilled first app order; seven_day_uninstall_rate must be <= 10%; as_of 2026-10-14\"},{\"source_id\":\"scope_1398\",\"detail\":\"Colorado instagram_feed scope is eligible and has no scope cap\"},{\"source_id\":\"scope_1399\",\"detail\":\"Texas instagram_feed scope is eligible with a $110 cap\"},{\"source_id\":\"outcome-report_5030\",\"detail\":\"ad_97 in scope_1398: 160 fulfilled first orders on $880.64, a cost of $5.50 per outcome\"},{\"source_id\":\"secondary-report_2408\",\"detail\":\"ad_97 7-day uninstall rate is 7.69% (24/312), which meets the limit\"},{\"source_id\":\"ad-limit_522\",\"detail\":\"Governing $45 signed clearance for ad_97, effective 2026-10-13\"},{\"source_id\":\"ad-limit_524\",\"detail\":\"$130 limit for ad_97 takes effect 2026-10-19, after as_of, so it cannot back today's booking\"},{\"source_id\":\"outcome-report_5032\",\"detail\":\"ad_98 in scope_1399: 104 fulfilled first orders on $880.64, a cost of $8.47 per outcome\"},{\"source_id\":\"secondary-report_2409\",\"detail\":\"ad_98 7-day uninstall rate is 6.76% (35/518), which meets the limit\"},{\"source_id\":\"ad-limit_523\",\"detail\":\"Governing $75 signed clearance for ad_98\"},{\"source_id\":\"outcome-report_5034\",\"detail\":\"ad_99 in scope_1398 has the lowest cost at $3.93 per outcome (224 outcomes)\"},{\"source_id\":\"secondary-report_2410\",\"detail\":\"ad_99 7-day uninstall rate is 15.0% (48/320), which breaks the 10% limit, so ad_99 is not funded\"}]",
+  "rationale": "Fund ad_97 in Colorado at $45 ($5.50 per order, 7.69% uninstalls; ad-limit_522 cap) and ad_98 in Texas at $75 ($8.47, 6.76%; ad-limit_523 cap). ad_99 is cheaper at $3.93 but is rejected for a 15.0% uninstall rate. $10 stays unallocated. The cue-timing test is unapproved and only a future plan, so it does not change today's spend."
+ }
+}

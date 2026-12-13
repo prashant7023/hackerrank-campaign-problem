@@ -1,0 +1,208 @@
+{
+ "case_id": "case_165",
+ "seconds": 31.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": [
+    "cursor.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_165"
+   },
+   "returned_ids": [
+    "scope_1388",
+    "scope_1389"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1388"
+   },
+   "returned_ids": [
+    "delivery_2385"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1389"
+   },
+   "returned_ids": [
+    "delivery_2386"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2385"
+   },
+   "returned_ids": [
+    "outcome-report_5005",
+    "outcome-report_5006"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2385"
+   },
+   "returned_ids": [
+    "secondary-report_2396"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2386"
+   },
+   "returned_ids": [
+    "outcome-report_5007",
+    "outcome-report_5008"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2386"
+   },
+   "returned_ids": [
+    "secondary-report_2397"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad_135"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad_136"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1388",
+    "ad_id": "ad_135"
+   },
+   "returned_ids": [
+    "ad-limit_501",
+    "ad-limit_502",
+    "ad-limit_504"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1389",
+    "ad_id": "ad_136"
+   },
+   "returned_ids": [
+    "ad-limit_503"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2385"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2386"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_165"
+   },
+   "returned_ids": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_1388",
+   "allocation_usd": 72.0
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope_id": "scope_1389",
+   "allocation_usd": 53.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_135 (campaign) video frame at 0.5s [00:00] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 9.3s [00:09] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_135 (campaign) video frame at 18.6s [00:18] of media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "ad_136 (campaign) video frame at 0.5s [00:00] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 8.8s [00:08] of media/cursor/demo-first-review-1533986461599660.mp4",
+    "ad_136 (campaign) video frame at 17.6s [00:17] of media/cursor/demo-first-review-1533986461599660.mp4"
+   ],
+   "raw_reply_chars": 2912
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_165",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"allocation_usd\":72},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"allocation_usd\":53}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_135\",\"scope\":{\"scope_id\":\"scope_1388\"},\"spend_usd\":438.06,\"qualifying_outcomes\":96,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":9.09,\"unit\":\"percent\",\"numerator\":46,\"denominator\":506,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_136\",\"scope\":{\"scope_id\":\"scope_1389\"},\"spend_usd\":438.06,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_exercise_test_failure_rate\",\"value\":10.47,\"unit\":\"percent\",\"numerator\":27,\"denominator\":258,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Passing test result shown before demo preview\",\"Demo preview first, no passing-test card\"],\"varied\":[\"order: passing exercise-test result card placed before the demo preview\"],\"held_fixed\":[\"ad_136 base creative and copy\",\"CTA\",\"scope (one scope, randomized split)\",\"LinkedIn feed desktop macOS en-US audience\",\"success event first_submitted_review_of_passing_agent_change\",\"3-day first_exercise_test_failure_rate window\"],\"decision_rule\":\"Switch to the passing-test-first arm if its confirmed cost per first submitted review of a passing agent change is lower and its settled first_exercise_test_failure_rate stays <= 12%. Do not use it until the test is approved and both arms have settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_165\",\"detail\":\"$125 budget, cost_per_outcome objective, first_exercise_test_failure_rate <= 12%, as_of 2026-10-06\"},{\"source_id\":\"scope_1388\",\"detail\":\"Northeast LinkedIn feed scope is eligible, with a $125 scope cap\"},{\"source_id\":\"scope_1389\",\"detail\":\"West Coast LinkedIn feed scope is eligible, with a $125 scope cap\"},{\"source_id\":\"ad-limit_502\",\"detail\":\"The governing $72 signed clearance for ad_135 has been effective since 2026-10-05\"},{\"source_id\":\"ad-limit_501\",\"detail\":\"The earlier $84 provisional limit for ad_135 is superseded\"},{\"source_id\":\"ad-limit_504\",\"detail\":\"The $125 limit for ad_135 takes effect 2026-10-10, after as_of, so it cannot back today's booking\"},{\"source_id\":\"ad-limit_503\",\"detail\":\"The governing $53 signed clearance for ad_136 has been effective since 2026-10-05\"},{\"source_id\":\"outcome-report_5006\",\"detail\":\"ad_135: 96 qualifying reviews on $438.06 spend, $4.56 per outcome\"},{\"source_id\":\"secondary-report_2396\",\"detail\":\"ad_135: failure rate 46/506 = 9.09%, which meets the 12% limit\"},{\"source_id\":\"outcome-report_5008\",\"detail\":\"ad_136: 60 qualifying reviews on $438.06 spend, $7.30 per outcome\"},{\"source_id\":\"secondary-report_2397\",\"detail\":\"ad_136: failure rate 27/258 = 10.47%, which meets the 12% limit\"}]",
+  "rationale": "Fund ad_135 at $72 (governing ad-limit_502; $4.56 per review, 9.09% failure rate) and ad_136 at $53 (ad-limit_503; $7.30, 10.47%). The combined $125 equals the shared cap effective 2026-10-05, which supersedes the earlier $133 cap. Nothing is left unallocated. No completed A/B test isolates showing a passing test before the demo, so the proposed test is for later, once approved."
+ }
+}

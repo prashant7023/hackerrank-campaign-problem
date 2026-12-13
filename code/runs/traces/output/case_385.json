@@ -1,0 +1,195 @@
+{
+ "case_id": "case_385",
+ "seconds": 11.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": [
+    "puma.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_385"
+   },
+   "returned_ids": [
+    "scope_890",
+    "scope_891"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_890"
+   },
+   "returned_ids": [
+    "delivery_1679"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_891"
+   },
+   "returned_ids": [
+    "delivery_1680"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1679"
+   },
+   "returned_ids": [
+    "outcome-report_3529",
+    "outcome-report_3530"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1679"
+   },
+   "returned_ids": [
+    "secondary-report_1748"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1680"
+   },
+   "returned_ids": [
+    "outcome-report_3531",
+    "outcome-report_3532"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1680"
+   },
+   "returned_ids": [
+    "secondary-report_1749"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad_97"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad_98"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_890",
+    "ad_id": "ad_97"
+   },
+   "returned_ids": [
+    "ad-limit_314",
+    "ad-limit_315",
+    "ad-limit_316"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_891",
+    "ad_id": "ad_98"
+   },
+   "returned_ids": [
+    "ad-limit_317"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1679"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1680"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_385"
+   },
+   "returned_ids": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_98",
+   "scope_id": "scope_891",
+   "allocation_usd": 65.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_97 (campaign) image media/puma/app-early-access-1829335934289583.jpg",
+    "ad_98 (campaign) image media/puma/app-exclusive-drops-1080446293931056.jpg"
+   ],
+   "raw_reply_chars": 2283
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_385",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"allocation_usd\":65}]",
+  "unallocated_budget_usd": 65,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_97\",\"scope\":{\"scope_id\":\"scope_890\"},\"spend_usd\":1435.56,\"qualifying_outcomes\":252,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.7,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.12,\"unit\":\"percent\",\"numerator\":36,\"denominator\":588,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_98\",\"scope\":{\"scope_id\":\"scope_891\"},\"spend_usd\":1435.56,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.98,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":6.45,\"unit\":\"percent\",\"numerator\":48,\"denominator\":744,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_385\",\"detail\":\"$130 budget, objective cost_per_outcome, seven_day_uninstall_rate <= 10%, as_of 2026-10-15, decision deadline 2026-10-19\"},{\"source_id\":\"scope_890\",\"detail\":\"Colorado, Google Display, iOS. Eligible, no scope cap\"},{\"source_id\":\"scope_891\",\"detail\":\"Texas, Google Display, Android. Eligible, scope cap $115\"},{\"source_id\":\"outcome-report_3530\",\"detail\":\"ad_97/scope_890: 252 fulfilled first app orders on $1,435.56 spend, $5.70 per order, confirmed\"},{\"source_id\":\"secondary-report_1748\",\"detail\":\"ad_97/scope_890: 7-day uninstall rate 6.12% (36/588), meets the <=10% limit\"},{\"source_id\":\"outcome-report_3529\",\"detail\":\"ad_97/scope_890: 588 attributed new installs\"},{\"source_id\":\"ad-limit_314\",\"detail\":\"ad_97: provisional $130 cap, superseded by ad-limit_315\"},{\"source_id\":\"ad-limit_315\",\"detail\":\"ad_97: governing operations approval sets $0 for eligible first-order stock. Availability is local and cannot be transferred\"},{\"source_id\":\"ad-limit_316\",\"detail\":\"ad_97: next $130 release takes effect 2026-10-20, after as_of and after the 2026-10-19 deadline, so it cannot back spend now\"},{\"source_id\":\"outcome-report_3532\",\"detail\":\"ad_98/scope_891: 180 fulfilled first app orders on $1,435.56 spend, $7.98 per order, confirmed\"},{\"source_id\":\"secondary-report_1749\",\"detail\":\"ad_98/scope_891: 7-day uninstall rate 6.45% (48/744), meets the <=10% limit\"},{\"source_id\":\"outcome-report_3531\",\"detail\":\"ad_98/scope_891: 744 attributed new installs\"},{\"source_id\":\"ad-limit_317\",\"detail\":\"ad_98: governing approved local backup capacity of $65\"}]",
+  "rationale": "Fund ad_98 in Texas at $65, its governing cap (ad-limit_317): $7.98 per fulfilled first order, 6.45% uninstall rate. ad_97 in Colorado is cheaper ($5.70) but ad-limit_315 caps it at $0. Its $130 release (ad-limit_316) starts 2026-10-20, after the 10-19 cutoff, and stock cannot transfer. The remaining $65 stays unallocated."
+ }
+}

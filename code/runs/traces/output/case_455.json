@@ -1,0 +1,504 @@
+{
+ "case_id": "case_455",
+ "seconds": 28.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned_ids": [
+    "flipkart.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_455"
+   },
+   "returned_ids": [
+    "scope_1301",
+    "scope_1302"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1301"
+   },
+   "returned_ids": [
+    "delivery_2265",
+    "delivery_2266"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1302"
+   },
+   "returned_ids": [
+    "delivery_2267"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned_ids": [
+    "ad_88",
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2265"
+   },
+   "returned_ids": [
+    "outcome-report_4758",
+    "outcome-report_4759",
+    "outcome-report_5268"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2265"
+   },
+   "returned_ids": [
+    "secondary-report_2290"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2266"
+   },
+   "returned_ids": [
+    "outcome-report_4760",
+    "outcome-report_4761",
+    "outcome-report_5269"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2266"
+   },
+   "returned_ids": [
+    "secondary-report_2291"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2267"
+   },
+   "returned_ids": [
+    "outcome-report_4762",
+    "outcome-report_4763"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2267"
+   },
+   "returned_ids": [
+    "secondary-report_2292"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_734"
+   },
+   "returned_ids": [
+    "outcome-report_1069",
+    "outcome-report_1070"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_734"
+   },
+   "returned_ids": [
+    "secondary-report_596"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_735"
+   },
+   "returned_ids": [
+    "outcome-report_1071",
+    "outcome-report_1072"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_735"
+   },
+   "returned_ids": [
+    "secondary-report_597"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_736"
+   },
+   "returned_ids": [
+    "outcome-report_1073",
+    "outcome-report_1074"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_736"
+   },
+   "returned_ids": [
+    "secondary-report_598"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_737"
+   },
+   "returned_ids": [
+    "outcome-report_1075",
+    "outcome-report_1076"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_737"
+   },
+   "returned_ids": [
+    "secondary-report_599"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1984"
+   },
+   "returned_ids": [
+    "outcome-report_4169",
+    "outcome-report_4170"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1984"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2187"
+   },
+   "returned_ids": [
+    "outcome-report_4594",
+    "outcome-report_4595"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2187"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_216"
+   },
+   "returned_ids": [
+    "ad_216"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_217"
+   },
+   "returned_ids": [
+    "ad_217"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_90"
+   },
+   "returned_ids": [
+    "ad_90"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_88"
+   },
+   "returned_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_88"
+   },
+   "returned_ids": [
+    "ad_88"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_91"
+   },
+   "returned_ids": [
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1301",
+    "ad_id": "ad_216"
+   },
+   "returned_ids": [
+    "ad-limit_917",
+    "ad-limit_918",
+    "ad-limit_921"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1301",
+    "ad_id": "ad_217"
+   },
+   "returned_ids": [
+    "ad-limit_919",
+    "ad-limit_920",
+    "ad-limit_922"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_271",
+    "ad_id": "ad_88"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_272",
+    "ad_id": "ad_88"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1302",
+    "ad_id": "ad_90"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1096",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1242",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_273",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_274",
+    "ad_id": "ad_91"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 9
+   },
+   "returned_ids": [
+    "ab-test_455"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2265"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2266"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2267"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_734"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_735"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_736"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_737"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1984"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2187"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_455"
+   },
+   "returned_ids": [
+    "ad_216 (campaign) image media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "ad_217 (campaign) image media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "ad_90 (campaign) image media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_216",
+   "scope_id": "scope_1301",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_216 (campaign) image media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "ad_217 (campaign) image media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "ad_90 (campaign) image media/flipkart/pet-accessory-first-order-4829636330599991.jpg"
+   ],
+   "raw_reply_chars": 5746
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_455",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1301\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_216\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":93,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.47,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.46,\"unit\":\"percent\",\"numerator\":35,\"denominator\":469,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_217\",\"scope\":{\"scope_id\":\"scope_1301\"},\"spend_usd\":509.04,\"qualifying_outcomes\":69,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.38,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"first_order_delivery_failure_rate\",\"value\":7.81,\"unit\":\"percent\",\"numerator\":35,\"denominator\":448,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_216\",\"element\":\"body copy language\",\"reference\":\"copy line: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'\",\"proposed_change\":\"Do not traffic in Hyderabad scope_1301. Its lower cost per outcome cannot be used under the current handoff.\",\"reason\":\"The signed handoff requires the offer explanation in Telugu body copy. The image (man in a black polo with a small white chest logo, no text overlay) and the English 'Shop Now' button do not satisfy that requirement.\",\"source_id\":\"ad-limit_921\"},{\"ad_variant_id\":\"ad_217\",\"element\":\"Telugu body copy with shared apparel image and Shop Now CTA\",\"reference\":\"copy line: '\u0c2b\u0c4d\u0c32\u0c3f\u0c2a\u0c4d\u200c\u0c15\u0c3e\u0c30\u0c4d\u0c1f\u0c4d\u200c\u0c32\u0c4b \u0c15\u0c4a\u0c24\u0c4d\u0c24\u0c35\u0c3e\u0c30\u0c3e? \u0c2f\u0c3e\u0c2a\u0c4d\u200c\u0c32\u0c4b \u0c2e\u0c4a\u0c26\u0c1f\u0c3f \u0c06\u0c30\u0c4d\u0c21\u0c30\u0c4d \u0c06\u0c2b\u0c30\u0c4d \u0c1a\u0c42\u0c38\u0c3f, \u0c2e\u0c40 \u0c2a\u0c3f\u0c28\u0c4d\u200c\u0c15\u0c4b\u0c21\u0c4d\u200c\u0c15\u0c41 \u0c21\u0c46\u0c32\u0c3f\u0c35\u0c30\u0c40 \u0c05\u0c2f\u0c4d\u0c2f\u0c47 \u0c38\u0c4d\u0c1f\u0c48\u0c32\u0c4d\u0c38\u0c4d\u200c\u0c28\u0c41 \u0c0e\u0c02\u0c1a\u0c41\u0c15\u0c4b\u0c02\u0c21\u0c3f.'\",\"proposed_change\":\"Run as delivered: same asset, caption and CTA. Test only Telugu copy wording next.\",\"reason\":\"This is the only creative that matches the approved package (delivered ad, associated asset, caption and CTA). It has 69 confirmed first orders at $7.38 each and a 7.81% delivery failure rate.\",\"source_id\":\"ad-limit_922\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_455\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"body copy (caption) language: English (ad_216) vs Telugu (ad_217)\"],\"held_fixed\":[\"image asset (same apparel jpg)\",\"Shop Now CTA\",\"first-order offer\",\"destination\",\"randomized eligible audience\",\"audience language setting en-IN\",\"placement facebook_feed iOS Hyderabad\",\"delivery dates\",\"qualifying cohort\"],\"finding\":\"Both arms spent $509.04. arm_01 (English, ad_216) had 93 first orders at $5.47 and a 7.46% failure rate (35/469). arm_02 (Telugu, ad_217) had 69 orders at $7.38 and a 7.81% failure rate (35/448). Both met the 10% limit, and nothing is pending. Only the copy language differed, since the audience language setting was en-IN in both arms, so English copy is credited with the lower cost in an en-IN audience. The current signed handoff requires Telugu body copy, so the plan funds ad_217 rather than the cheaper arm.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_217 current Telugu copy (question-led)\",\"ad_217 Telugu copy leading with the first-order offer and PIN-code delivery\"],\"varied\":[\"Telugu body copy wording/order only\"],\"held_fixed\":[\"Telugu body-copy language\",\"shared apparel image\",\"Shop Now CTA\",\"first-order offer\",\"app destination\",\"eligible first-order audience, en-IN setting\",\"Hyderabad facebook_feed iOS placement\",\"qualifying outcome rule and 3-day failure window\"],\"decision_rule\":\"Switch to the offer-led Telugu copy if its cost per first paid, delivered, eligible app order is lower than $7.38 and its first_order_delivery_failure_rate stays <= 10%, both settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_455\",\"detail\":\"$120 budget, cost_per_outcome objective, first_order_delivery_failure_rate <= 10%, as_of 2026-11-19\"},{\"source_id\":\"scope_1301\",\"detail\":\"Hyderabad facebook_feed iOS en-IN, eligible, cap $120\"},{\"source_id\":\"scope_1302\",\"detail\":\"Pune scope not eligible; ad_90 not fundable\"},{\"source_id\":\"ad-limit_921\",\"detail\":\"Governing signed handoff for ad_216: Telugu body copy required, $120 cap\"},{\"source_id\":\"ad-limit_922\",\"detail\":\"Governing signed handoff for ad_217: Telugu body copy required, $120 cap\"},{\"source_id\":\"ad-limit_917\",\"detail\":\"Preliminary English-only spec, superseded\"},{\"source_id\":\"ad-limit_919\",\"detail\":\"Preliminary English-only spec, superseded\"},{\"source_id\":\"outcome-report_5269\",\"detail\":\"ad_217: 69 qualifying first orders on $509.04\"},{\"source_id\":\"secondary-report_2291\",\"detail\":\"ad_217 delivery failure 35/448 = 7.81%\"},{\"source_id\":\"outcome-report_5268\",\"detail\":\"ad_216: 93 qualifying first orders on $509.04\"},{\"source_id\":\"secondary-report_2290\",\"detail\":\"ad_216 delivery failure 35/469 = 7.46%\"},{\"source_id\":\"ab-test_455\",\"detail\":\"Randomized pilot in which only the caption language differed\"},{\"source_id\":\"ad_216\",\"detail\":\"English body copy\"},{\"source_id\":\"ad_217\",\"detail\":\"Telugu body copy, same image and CTA\"}]",
+  "rationale": "Funds ad_217 (Telugu copy) at the $120 Hyderabad cap: $7.38 per first order, 7.81% failure rate, within the 10% limit. ad_216 is cheaper ($5.47) but its English body copy breaks the governing handoff ad-limit_921, which requires Telugu, so it is rejected. Pune is ineligible and peer ads are benchmarks only. Nothing is left unallocated; next, test Telugu copy wording."
+ }
+}

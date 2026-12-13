@@ -1,0 +1,233 @@
+{
+ "case_id": "case_417",
+ "seconds": 277.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": [
+    "postman.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_417"
+   },
+   "returned_ids": [
+    "scope_540",
+    "scope_541"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_540"
+   },
+   "returned_ids": [
+    "delivery_1136",
+    "delivery_1137"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_541"
+   },
+   "returned_ids": [
+    "delivery_1138"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1136"
+   },
+   "returned_ids": [
+    "outcome-report_2367",
+    "outcome-report_2368"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1136"
+   },
+   "returned_ids": [
+    "secondary-report_1205"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1137"
+   },
+   "returned_ids": [
+    "outcome-report_2369",
+    "outcome-report_2370"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1137"
+   },
+   "returned_ids": [
+    "secondary-report_1206"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1138"
+   },
+   "returned_ids": [
+    "outcome-report_2371",
+    "outcome-report_2372"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1138"
+   },
+   "returned_ids": [
+    "secondary-report_1207"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad_24"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_25"
+   },
+   "returned_ids": [
+    "ad_25"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_24"
+   },
+   "returned_ids": [
+    "ad_24"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_540",
+    "ad_id": "ad_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_541",
+    "ad_id": "ad_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_540",
+    "ad_id": "ad_25"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1136"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1137"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1138"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_417"
+   },
+   "returned_ids": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope_id": "scope_540",
+   "allocation_usd": 140.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_24 (campaign) image media/postman/api-platform-guide-908447204974668.jpg",
+    "ad_25 (campaign) image media/postman/api-platform-finserv-guide-4126846444292440.jpg"
+   ],
+   "raw_reply_chars": 2657
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_417",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_540\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_24\",\"scope\":{\"scope_id\":\"scope_540\"},\"spend_usd\":335.84,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":8,\"unit\":\"percent\",\"numerator\":20,\"denominator\":250,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_25\",\"scope\":{\"scope_id\":\"scope_540\"},\"spend_usd\":335.84,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"failed_guide_delivery_rate\",\"value\":6,\"unit\":\"percent\",\"numerator\":9,\"denominator\":150,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_25\",\"element\":\"image headline\",\"reference\":\"Image 2 headline 'A faster way to tame API sprawl.' and body 'Platform engineering tips for a growing API footprint.'; the cover shows 'Platform Engineering for Financial Services'\",\"proposed_change\":\"Name the financial-services edition in the image headline or body, not only on the guide cover, so that it matches the copy line 'Get the FinServ edition'.\",\"reason\":\"ad_25 costs $5.25 per confirmed download, against $4.00 for ad_24 in scope_540. Its image reuses the generic ad_24 headline, so the FinServ targeting appears only in the small cover art. This is an idea to test later, not an isolated finding.\",\"source_id\":\"outcome-report_2370\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_417\",\"detail\":\"$140 budget; objective cost_per_outcome on unique confirmed intended guide downloads; failed_guide_delivery_rate must be <= 8%; as_of 2026-02-22\"},{\"source_id\":\"scope_540\",\"detail\":\"United States LinkedIn feed scope; eligible; no spend cap\"},{\"source_id\":\"scope_541\",\"detail\":\"Canada scope is not eligible, so the ad_24 result there ($3.89 per download, 7% failed delivery) cannot be funded\"},{\"source_id\":\"outcome-report_2368\",\"detail\":\"ad_24 in scope_540: 84 confirmed downloads on $335.84 spend, $4.00 per download\"},{\"source_id\":\"secondary-report_1205\",\"detail\":\"ad_24 in scope_540: 20 of 250 guide deliveries failed (8.0%), which meets the <= 8% limit\"},{\"source_id\":\"outcome-report_2370\",\"detail\":\"ad_25 in scope_540: 64 confirmed downloads on $335.84 spend, $5.25 per download\"},{\"source_id\":\"secondary-report_1206\",\"detail\":\"ad_25 in scope_540: 9 of 150 guide deliveries failed (6.0%), which meets the limit\"},{\"source_id\":\"outcome-report_2372\",\"detail\":\"ad_24 in scope_541: 108 confirmed downloads on $419.76; this scope is ineligible\"},{\"source_id\":\"secondary-report_1207\",\"detail\":\"ad_24 in scope_541: 21 of 300 deliveries failed (7.0%); this scope is ineligible\"}]",
+  "rationale": "All $140 goes to ad_24 in the US scope, the lowest settled cost per confirmed download ($4.00) with failed delivery at 8.0%, exactly on the limit. ad_25 ($5.25, 6.0%) is rejected on cost. Canada is ineligible. Stress test: one more failure (21/251, 8.4%) would breach the limit, so a fresh delivery report could change the plan."
+ }
+}

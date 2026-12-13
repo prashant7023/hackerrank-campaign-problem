@@ -1,0 +1,265 @@
+{
+ "case_id": "case_126",
+ "seconds": 28.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned_ids": [
+    "lovable.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_126"
+   },
+   "returned_ids": [
+    "scope_1120",
+    "scope_1121"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1120"
+   },
+   "returned_ids": [
+    "delivery_2015",
+    "delivery_2016"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1121"
+   },
+   "returned_ids": [
+    "delivery_2017"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2015"
+   },
+   "returned_ids": [
+    "outcome-report_4233",
+    "outcome-report_4234",
+    "outcome-report_5230"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2015"
+   },
+   "returned_ids": [
+    "secondary-report_2077"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2016"
+   },
+   "returned_ids": [
+    "outcome-report_4235",
+    "outcome-report_4236",
+    "outcome-report_5231"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2016"
+   },
+   "returned_ids": [
+    "secondary-report_2078"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2017"
+   },
+   "returned_ids": [
+    "outcome-report_4237",
+    "outcome-report_4238"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2017"
+   },
+   "returned_ids": [
+    "secondary-report_2079"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_199"
+   },
+   "returned_ids": [
+    "ad_199"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_198"
+   },
+   "returned_ids": [
+    "ad_198"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_116"
+   },
+   "returned_ids": [
+    "ad_116"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1121",
+    "ad_id": "ad_116"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1120",
+    "ad_id": "ad_198"
+   },
+   "returned_ids": [
+    "ad-limit_805",
+    "ad-limit_806",
+    "ad-limit_808"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1120",
+    "ad_id": "ad_199"
+   },
+   "returned_ids": [
+    "ad-limit_803",
+    "ad-limit_804",
+    "ad-limit_807"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_126"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2015"
+   },
+   "returned_ids": [
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2016"
+   },
+   "returned_ids": [
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2017"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_126"
+   },
+   "returned_ids": [
+    "ad_199 (campaign) video frame at 0.8s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_199 (campaign) video frame at 2.7s [00:02] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_199 (campaign) video frame at 4.4s [00:04] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_198 (campaign) video frame at 7.1s [00:07] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_198 (campaign) video frame at 9.0s [00:08] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_198 (campaign) video frame at 10.7s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_116 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_116 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_199",
+   "scope_id": "scope_1120",
+   "allocation_usd": 145.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_199 (campaign) video frame at 0.8s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_199 (campaign) video frame at 2.7s [00:02] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_199 (campaign) video frame at 4.4s [00:04] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_198 (campaign) video frame at 7.1s [00:07] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_198 (campaign) video frame at 9.0s [00:08] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_198 (campaign) video frame at 10.7s [00:10] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_116 (campaign) video frame at 0.5s [00:00] of media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "ad_116 (campaign) video frame at 5.0s [00:05] of media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+   ],
+   "raw_reply_chars": 5769
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_126",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"allocation_usd\":145}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_199\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":53,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":15.13,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":6.45,\"unit\":\"percent\",\"numerator\":36,\"denominator\":558,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_198\",\"scope\":{\"scope_id\":\"scope_1120\"},\"spend_usd\":801.9,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":20.56,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"post_publish_verification_failure_rate\",\"value\":7.35,\"unit\":\"percent\",\"numerator\":45,\"denominator\":612,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_199\",\"element\":\"Group-chat problem opener\",\"reference\":\"00:00-00:01\",\"proposed_change\":\"Keep the opener unchanged in the reserved Northeast creative. It shows the headline 'Still sorting shifts in the group chat?' over the 'Damson & Rye crew \u00b7 10' chat ('Anyone take my Thu close?', 'Running 10 late', 'Off Fri\u2013Mon?').\",\"reason\":\"The governing signed handoff requires the group-chat problem to be visible before any build workflow. ad_199's delivered window (0-5200ms) shows the chat first. The prompt 'Create a shared shift schedule with attendance and leave' appears only after it, at 00:02-00:04.\",\"source_id\":\"ad-limit_807\"},{\"ad_variant_id\":\"ad_198\",\"element\":\"Delivered playback window\",\"reference\":\"00:06-00:11\",\"proposed_change\":\"Do not traffic this cut in the awareness slot unless it is re-cut to open on the group-chat problem.\",\"reason\":\"ad_198's footage that actually ran (6300-11500ms) opens on the populated 'This week' Damson & Rye schedule and the time-off approval. It ends on 'One schedule the whole team can see'. The group-chat problem never appears before this workflow, so the cut breaks the governing handoff ad-limit_808.\",\"source_id\":\"ad-limit_808\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_126\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Portion of the same master video that played: arm_01/ad_198 ran 6300-11500ms (populated schedule and approval); arm_02/ad_199 ran 0-5200ms (group-chat problem then prompt)\"],\"held_fixed\":[\"Ad copy (identical)\",\"Eligible randomized audience\",\"Placement\",\"Delivery dates\",\"Qualifying cohort\",\"Offer\",\"Destination\"],\"finding\":\"Both arms spent $801.90. arm_02 (ad_199) had 53 verified first published projects, $15.13 per outcome, and a 6.45% verification failure rate (36/558), which meets the <=10% limit. arm_01 (ad_198) had 39 outcomes, $20.56 per outcome, and 7.35% failures (45/612), which also meets the limit. Both results are settled and nothing is pending. The only real difference is which segment of the master played, not the copy. The test therefore credits the early problem-first cut, not a 'presentation' element in the abstract. Retention ended at about 55% for both arms (7204/13099 vs 9514/17299), but ad_198 had more CTA clicks (269 vs 157). The test confirms funding ad_199. ad_198 is also excluded because its played footage breaks ad-limit_808.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_199 current cut (00:00-00:05: group chat then prompt)\",\"ad_199 extended cut (same 00:00-00:05 opener plus populated weekly schedule ending)\"],\"varied\":[\"Adding the populated weekly shift schedule end card after the prompt\"],\"held_fixed\":[\"Group-chat problem opener at 00:00-00:01\",\"Ad copy\",\"Audience scope_1120\",\"Facebook feed placement\",\"Offer\",\"Destination\",\"CTA\",\"Qualifying outcome rule\"],\"decision_rule\":\"Switch to the extended cut if its cost per verified first published project is lower than the current cut's, with the post-publish verification failure rate at or below 10% and both arms settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_126\",\"detail\":\"$145 budget, cost_per_outcome objective, verification failure rate <=10%, as_of 2026-02-06\"},{\"source_id\":\"scope_1120\",\"detail\":\"Northeast Facebook feed is eligible, with a $145 cap\"},{\"source_id\":\"scope_1121\",\"detail\":\"West Coast is not eligible, so ad_116 cannot be funded\"},{\"source_id\":\"ad-limit_807\",\"detail\":\"Governing signed handoff for ad_199: group-chat problem must be visible before the build workflow; $145 cap\"},{\"source_id\":\"ad-limit_808\",\"detail\":\"Governing signed handoff for ad_198, applied to the footage that actually played\"},{\"source_id\":\"ad-limit_803\",\"detail\":\"Preliminary populated-schedule spec, superseded by the signed handoff\"},{\"source_id\":\"outcome-report_5230\",\"detail\":\"ad_199: 53 qualifying outcomes\"},{\"source_id\":\"secondary-report_2077\",\"detail\":\"ad_199: 36/558 verification failures (6.45%)\"},{\"source_id\":\"outcome-report_5231\",\"detail\":\"ad_198: 39 qualifying outcomes\"},{\"source_id\":\"secondary-report_2078\",\"detail\":\"ad_198: 45/612 verification failures (7.35%)\"},{\"source_id\":\"ab-test_126\",\"detail\":\"Randomized test of ad_198 vs ad_199 with audience, placement, dates, offer and destination held fixed\"},{\"source_id\":\"video-segment_546\",\"detail\":\"ad_199 played from 0ms; 13099 playbacks at start\"},{\"source_id\":\"video-segment_548\",\"detail\":\"ad_199 window ends at 5200ms with 7204 playbacks\"},{\"source_id\":\"video-segment_543\",\"detail\":\"ad_198 played from 6300ms, skipping the group-chat opener\"},{\"source_id\":\"video-segment_545\",\"detail\":\"ad_198 window ends at 11500ms with 9514 playbacks\"}]",
+  "rationale": "Fund ad_199 at $145 in Northeast: $15.13 per verified published project with 6.45% failures, and its played footage shows the group chat (00:00-00:01) before the prompt, as handoff ad-limit_807 requires. ad_198 is rejected: $20.56 per outcome, and its 6.3-11.5s cut skips the group chat. ad_116 is in ineligible West Coast. Nothing is left unallocated."
+ }
+}

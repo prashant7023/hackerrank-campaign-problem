@@ -1,0 +1,503 @@
+{
+ "case_id": "case_106",
+ "seconds": 22.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_25"
+   },
+   "returned_ids": [
+    "jbl.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_106"
+   },
+   "returned_ids": [
+    "scope_1118",
+    "scope_1119"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1118"
+   },
+   "returned_ids": [
+    "delivery_2011",
+    "delivery_2012"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1119"
+   },
+   "returned_ids": [
+    "delivery_2013"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_25"
+   },
+   "returned_ids": [
+    "ad_122",
+    "ad_119"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2011"
+   },
+   "returned_ids": [
+    "outcome-report_4224",
+    "outcome-report_4225",
+    "outcome-report_4230"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2011"
+   },
+   "returned_ids": [
+    "secondary-report_2074"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2012"
+   },
+   "returned_ids": [
+    "outcome-report_4226",
+    "outcome-report_4227"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2012"
+   },
+   "returned_ids": [
+    "secondary-report_2075"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2013"
+   },
+   "returned_ids": [
+    "outcome-report_4228",
+    "outcome-report_4229"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2013"
+   },
+   "returned_ids": [
+    "secondary-report_2076"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2014"
+   },
+   "returned_ids": [
+    "outcome-report_4231",
+    "outcome-report_4232"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2014"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_746"
+   },
+   "returned_ids": [
+    "outcome-report_1093",
+    "outcome-report_1094"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_746"
+   },
+   "returned_ids": [
+    "secondary-report_608"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_747"
+   },
+   "returned_ids": [
+    "outcome-report_1095",
+    "outcome-report_1096"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_747"
+   },
+   "returned_ids": [
+    "secondary-report_609"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_748"
+   },
+   "returned_ids": [
+    "outcome-report_1097",
+    "outcome-report_1098"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_748"
+   },
+   "returned_ids": [
+    "secondary-report_610"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_749"
+   },
+   "returned_ids": [
+    "outcome-report_1099",
+    "outcome-report_1100"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_749"
+   },
+   "returned_ids": [
+    "secondary-report_611"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2203"
+   },
+   "returned_ids": [
+    "outcome-report_4628",
+    "outcome-report_4629"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2203"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_117"
+   },
+   "returned_ids": [
+    "ad_117"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_118"
+   },
+   "returned_ids": [
+    "ad_118"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_118"
+   },
+   "returned_ids": [
+    "ad_118"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_122"
+   },
+   "returned_ids": [
+    "ad_122"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_119"
+   },
+   "returned_ids": [
+    "ad_119"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_119"
+   },
+   "returned_ids": [
+    "ad_119"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_122"
+   },
+   "returned_ids": [
+    "ad_122"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_122"
+   },
+   "returned_ids": [
+    "ad_122"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_122"
+   },
+   "returned_ids": [
+    "ad_122"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1118",
+    "ad_id": "ad_117"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1118",
+    "ad_id": "ad_118"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1119",
+    "ad_id": "ad_118"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_283",
+    "ad_id": "ad_119"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_284",
+    "ad_id": "ad_119"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1117",
+    "ad_id": "ad_122"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1254",
+    "ad_id": "ad_122"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_285",
+    "ad_id": "ad_122"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_286",
+    "ad_id": "ad_122"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 9
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2011"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2012"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2013"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2014"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_746"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_747"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_748"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_749"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2203"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_106"
+   },
+   "returned_ids": [
+    "ad_117 (campaign) video frame at 0.5s [00:00] of media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_117 (campaign) video frame at 14.4s [00:14] of media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_117 (campaign) video frame at 28.7s [00:28] of media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_118 (campaign) video frame at 0.5s [00:00] of media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "ad_118 (campaign) video frame at 18.0s [00:17] of media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "ad_118 (campaign) video frame at 36.0s [00:35] of media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "ad_122 (peer) image media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "ad_119 (peer) image media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_117",
+   "scope_id": "scope_1118",
+   "allocation_usd": 150.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_117 (campaign) video frame at 0.5s [00:00] of media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_117 (campaign) video frame at 14.4s [00:14] of media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_117 (campaign) video frame at 28.7s [00:28] of media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "ad_118 (campaign) video frame at 0.5s [00:00] of media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "ad_118 (campaign) video frame at 18.0s [00:17] of media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "ad_118 (campaign) video frame at 36.0s [00:35] of media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "ad_122 (peer) image media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "ad_119 (peer) image media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg"
+   ],
+   "raw_reply_chars": 4214
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_106",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"allocation_usd\":150}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":195,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.15,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":8.33,\"unit\":\"percent\",\"numerator\":29,\"denominator\":348,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_118\",\"scope\":{\"scope_id\":\"scope_1118\"},\"spend_usd\":1003.99,\"qualifying_outcomes\":143,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.02,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_soundgear_clips_return_rate\",\"value\":7.14,\"unit\":\"percent\",\"numerator\":18,\"denominator\":252,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_122\",\"scope\":{\"scope_id\":\"scope_1117\"},\"name\":\"peer_outbound_click_rate_benchmark\",\"value\":3.4,\"unit\":\"percent\",\"numerator\":1104,\"denominator\":32484,\"status\":\"confirmed\"},{\"ad_variant_id\":\"ad_117\",\"scope\":{\"scope_id\":\"scope_1118\"},\"name\":\"client_outbound_click_rate\",\"value\":2.27,\"unit\":\"percent\",\"numerator\":1872,\"denominator\":82589,\"status\":\"confirmed\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_117\",\"element\":\"opening hook / product visibility\",\"reference\":\"00:00-00:01\",\"proposed_change\":\"Open on a reviewer-style shot: hold a Soundgear Clips earbud toward the camera in sharp focus with the face blurred behind it. Add a short on-screen fit/clear-calls caption. This replaces the airport walk whose caption reads 'Being a long' and shows no product.\",\"reason\":\"The peer image ad_122 uses this device: the presenter holds the AeroClip toward the lens with the caption 'The Anker', and the copy says 'Mrwhosetheboss Tested\u2026 Clear calls, open ears'. delivery_2014 earned a 3.40% outbound click rate, compared with 2.27% for ad_117. This is only an idea to test, not credited to the element, because the two ads differ in brand, format and copy.\",\"source_id\":\"delivery_2014\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_117 current opening\",\"ad_117 with product close-up reviewer hook\"],\"varied\":[\"first-second visual and caption (product held to camera with fit/clear-calls text)\"],\"held_fixed\":[\"scope_1118 (California, Facebook feed, iOS, en-US, 18+)\",\"ad copy and CTA 'Shop now'\",\"rest of video\",\"budget split\",\"measurement window\"],\"decision_rule\":\"Switch to the close-up hook if its outbound click rate reaches at least the 3.40% delivery_2014 benchmark, its settled cost per retained Soundgear Clips order is at or below $5.15, and its return rate stays at or below 10%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_106\",\"detail\":\"$150 budget, objective cost_per_outcome, eligible_soundgear_clips_return_rate <= 10%, cutoff 2026-07-18\"},{\"source_id\":\"scope_1118\",\"detail\":\"California facebook_feed eligible, cap $150\"},{\"source_id\":\"scope_1119\",\"detail\":\"Florida scope not eligible, so ad_118's $3.64 cost per outcome there cannot be funded\"},{\"source_id\":\"outcome-report_4225\",\"detail\":\"ad_117 in scope_1118: 195 retained orders on $1,003.99, $5.15 per outcome\"},{\"source_id\":\"secondary-report_2074\",\"detail\":\"ad_117 return rate 29/348 = 8.33%, meets the 10% limit\"},{\"source_id\":\"outcome-report_4227\",\"detail\":\"ad_118 in scope_1118: 143 retained orders, $7.02 per outcome (ranked second)\"},{\"source_id\":\"secondary-report_2075\",\"detail\":\"ad_118 return rate 18/252 = 7.14%\"},{\"source_id\":\"outcome-report_4231\",\"detail\":\"delivery_2014 reference: 1,104 paid outbound clicks on 32,484 impressions, window 2026-07-01 to 07-07\"},{\"source_id\":\"outcome-report_4230\",\"detail\":\"ad_117 outbound clicks 1,872, same 2026-07-01 to 07-07 window, so the benchmark is comparable\"},{\"source_id\":\"outcome-report_4232\",\"detail\":\"Anker retained AeroClip orders 32; this is a different product with no return-rate record, so it is used only as an engagement benchmark\"},{\"source_id\":\"outcome-report_4628\",\"detail\":\"delivery_2203 engagement counts include reactions and use the 06-24 to 07-07 window, so it is not used as the benchmark\"}]",
+  "rationale": "We fund ad_117 in California (scope_1118) with the full $150. It has the lowest eligible cost per retained order at $5.15, with an 8.33% return rate. ad_118 costs $7.02 per order, and Florida is ineligible. Using delivery_2014 as the reference, Anker's 3.40% outbound click rate is a valid engagement target against ad_117's 2.27%. Nothing is left unallocated."
+ }
+}

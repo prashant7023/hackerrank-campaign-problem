@@ -1,0 +1,289 @@
+{
+ "case_id": "case_364",
+ "seconds": 16.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": [
+    "bose.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_364"
+   },
+   "returned_ids": [
+    "scope_1257",
+    "scope_1258",
+    "scope_1259"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1257"
+   },
+   "returned_ids": [
+    "delivery_2207"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1258"
+   },
+   "returned_ids": [
+    "delivery_2204",
+    "delivery_2205"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1259"
+   },
+   "returned_ids": [
+    "delivery_2206"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2207"
+   },
+   "returned_ids": [
+    "outcome-report_4637",
+    "outcome-report_4638"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2207"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2204"
+   },
+   "returned_ids": [
+    "outcome-report_4630",
+    "outcome-report_4631",
+    "outcome-report_4636"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2204"
+   },
+   "returned_ids": [
+    "secondary-report_2236"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2205"
+   },
+   "returned_ids": [
+    "outcome-report_4632",
+    "outcome-report_4633"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2205"
+   },
+   "returned_ids": [
+    "secondary-report_2237"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2206"
+   },
+   "returned_ids": [
+    "outcome-report_4634",
+    "outcome-report_4635"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2206"
+   },
+   "returned_ids": [
+    "secondary-report_2238"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_123"
+   },
+   "returned_ids": [
+    "ad_123"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_124"
+   },
+   "returned_ids": [
+    "ad_124"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1257",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1258",
+    "ad_id": "ad_123"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1258",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1259",
+    "ad_id": "ad_124"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2207"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2204"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2205"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2206"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_364"
+   },
+   "returned_ids": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_1258",
+   "allocation_usd": 155.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_123 (campaign) image media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "ad_124 (campaign) video frame at 0.5s [00:00] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 4.4s [00:04] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "ad_124 (campaign) video frame at 8.7s [00:08] of media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4"
+   ],
+   "raw_reply_chars": 2938
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_364",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1258\"},\"allocation_usd\":155}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_123\",\"scope\":{\"scope_id\":\"scope_1258\"},\"spend_usd\":1148.28,\"qualifying_outcomes\":266,\"primary\":{\"name\":\"net_value\",\"value\":10023.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":4.55,\"unit\":\"percent\",\"numerator\":25,\"denominator\":550,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_124\",\"scope\":{\"scope_id\":\"scope_1258\"},\"spend_usd\":1148.28,\"qualifying_outcomes\":210,\"primary\":{\"name\":\"net_value\",\"value\":7671.72,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"coastal_collection_return_rate\",\"value\":6.35,\"unit\":\"percent\",\"numerator\":40,\"denominator\":630,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":8,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_124\",\"element\":\"ad copy\",\"reference\":\"QuietComfort Headphones (2nd Gen). Limited-edition Coastal Collection. Limited-edition Coastal Collection\",\"proposed_change\":\"Remove the repeated 'Limited-edition Coastal Collection' line before ad_124 runs again.\",\"reason\":\"The duplicated line is a copy defect. It is not funded today because its net value per dollar (6.68) trails ad_123 (8.73) in scope_1258. No test isolates the effect of the copy, so no performance claim is made.\",\"source_id\":\"secondary-report_2237\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_364\",\"detail\":\"$155 budget, objective net_value, value $42 per retained order, coastal_collection_return_rate <= 8%, as_of 2026-06-21\"},{\"source_id\":\"scope_1258\",\"detail\":\"New York Facebook feed iOS, eligible, cap $155\"},{\"source_id\":\"scope_1257\",\"detail\":\"Scope of reference extract delivery_2207 is not eligible\"},{\"source_id\":\"scope_1259\",\"detail\":\"Massachusetts Android scope of the stronger-looking delivery_2206 is not eligible\"},{\"source_id\":\"outcome-report_4637\",\"detail\":\"delivery_2207 reports only engaged sessions (728) with a partial final day, not retained Coastal orders\"},{\"source_id\":\"outcome-report_4638\",\"detail\":\"delivery_2207 session denominator 13,566 with an incomplete final day; no return-rate record exists, so it is not a usable benchmark\"},{\"source_id\":\"outcome-report_4635\",\"detail\":\"delivery_2206 had 406 retained orders, net value per dollar 11.61, but in ineligible Massachusetts/Android scope_1259, so it is not comparable\"},{\"source_id\":\"secondary-report_2238\",\"detail\":\"delivery_2206 return rate 5.61% (54/963), in an ineligible scope\"},{\"source_id\":\"outcome-report_4631\",\"detail\":\"ad_123 scope_1258: 266 retained orders on $1,148.28, net value $10,023.72 (8.73 per dollar)\"},{\"source_id\":\"secondary-report_2236\",\"detail\":\"ad_123 scope_1258 return rate 4.55% (25/550), meets the 8% limit\"},{\"source_id\":\"outcome-report_4633\",\"detail\":\"ad_124 scope_1258: 210 retained orders, net value $7,671.72 (6.68 per dollar)\"},{\"source_id\":\"secondary-report_2237\",\"detail\":\"ad_124 scope_1258 return rate 6.35% (40/630), meets the limit but ranks lower\"}]",
+  "rationale": "The reference extract delivery_2207 is not a usable benchmark: it sits in ineligible scope_1257 and reports only partial-window sessions, with no retained orders or return rate. The stronger delivery_2206 is also in an ineligible scope. All $155 goes to ad_123 in scope_1258 (8.73 net value per dollar, 4.55% returns) over ad_124 (6.68 per dollar). Nothing is left unallocated."
+ }
+}

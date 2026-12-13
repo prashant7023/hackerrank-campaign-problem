@@ -1,0 +1,265 @@
+{
+ "case_id": "case_627",
+ "seconds": 25.8,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_627"
+   },
+   "returned_ids": [
+    "scope_1377",
+    "scope_1378"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1377"
+   },
+   "returned_ids": [
+    "delivery_2369",
+    "delivery_2370"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1378"
+   },
+   "returned_ids": [
+    "delivery_2371"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2369"
+   },
+   "returned_ids": [
+    "outcome-report_4973",
+    "outcome-report_4974",
+    "outcome-report_5240"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2369"
+   },
+   "returned_ids": [
+    "secondary-report_2380"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2370"
+   },
+   "returned_ids": [
+    "outcome-report_4975",
+    "outcome-report_4976",
+    "outcome-report_5241"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2370"
+   },
+   "returned_ids": [
+    "secondary-report_2381"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2371"
+   },
+   "returned_ids": [
+    "outcome-report_4977",
+    "outcome-report_4978"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2371"
+   },
+   "returned_ids": [
+    "secondary-report_2382"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_202"
+   },
+   "returned_ids": [
+    "ad_202"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_203"
+   },
+   "returned_ids": [
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_141"
+   },
+   "returned_ids": [
+    "ad_141"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1378",
+    "ad_id": "ad_141"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1377",
+    "ad_id": "ad_202"
+   },
+   "returned_ids": [
+    "ad-limit_833",
+    "ad-limit_834",
+    "ad-limit_837"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1377",
+    "ad_id": "ad_203"
+   },
+   "returned_ids": [
+    "ad-limit_835",
+    "ad-limit_836",
+    "ad-limit_838"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_627"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2369"
+   },
+   "returned_ids": [
+    "video-segment_573",
+    "video-segment_574",
+    "video-segment_575"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2370"
+   },
+   "returned_ids": [
+    "video-segment_576",
+    "video-segment_577",
+    "video-segment_578"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2371"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_627"
+   },
+   "returned_ids": [
+    "ad_202 (campaign) video frame at 3.3s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_202 (campaign) video frame at 4.5s [00:04] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_202 (campaign) video frame at 5.7s [00:05] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_203 (campaign) video frame at 9.2s [00:09] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_203 (campaign) video frame at 10.2s [00:10] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_203 (campaign) video frame at 11.2s [00:11] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_141 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_141 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_203",
+   "scope_id": "scope_1377",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_202 (campaign) video frame at 3.3s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_202 (campaign) video frame at 4.5s [00:04] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_202 (campaign) video frame at 5.7s [00:05] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_203 (campaign) video frame at 9.2s [00:09] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_203 (campaign) video frame at 10.2s [00:10] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_203 (campaign) video frame at 11.2s [00:11] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_141 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_141 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ],
+   "raw_reply_chars": 5415
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_627",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_202\",\"scope\":{\"scope_id\":\"scope_1377\"},\"spend_usd\":419.46,\"qualifying_outcomes\":47,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.92,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.2,\"unit\":\"percent\",\"numerator\":25,\"denominator\":305,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_203\",\"scope\":{\"scope_id\":\"scope_1377\"},\"spend_usd\":419.46,\"qualifying_outcomes\":64,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.55,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.16,\"unit\":\"percent\",\"numerator\":24,\"denominator\":294,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_202\",\"element\":\"served footage window (setup modal)\",\"reference\":\"00:02-00:06\",\"proposed_change\":\"Do not traffic this cut in the output-verification slot. If it is reused, replace the 'New automation' setup dialog (Name / Trigger Weekly / Time of day 10:00 AM / Day of week Friday) with the generated release-notes draft showing its Highlights section.\",\"reason\":\"The signed handoff says a setup modal does not count as a result, and the limit applies to the footage that actually played. The ad_202 delivery played 2700-6200ms. Frames at 00:03, 00:04 and 00:05 show only the setup modal and no generated draft.\",\"source_id\":\"ad-limit_837\"},{\"ad_variant_id\":\"ad_203\",\"element\":\"opening of served window (run log before Highlights)\",\"reference\":\"00:08-00:09\",\"proposed_change\":\"Test opening directly on the 'Release notes draft \u2014 August 17\u201321, 2026' frame with Highlights visible (00:10). Keep that required screen, the copy, the Download CTA, the audience and the placement unchanged.\",\"reason\":\"The first served segment (8700-9627ms, run log of merged PRs) loses 7468\u21925899 playbacks, about 21%. That is the largest drop in the cut. The Highlights screen appears at 00:10-00:11.\",\"source_id\":\"video-segment_576\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_627\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"Served footage window of the same video file: arm_01/ad_202 played 00:02-00:06, the automation setup modal; arm_02/ad_203 played 00:08-00:11, the run output and the release-notes draft with Highlights\"],\"held_fixed\":[\"ad copy\",\"Download CTA\",\"headline 'Put repetitive work on auto-repeat.'\",\"randomized eligible audience\",\"placement (scope_1377 YouTube in-feed, iOS, en-US)\",\"delivery dates\",\"qualifying cohort\",\"offer\",\"destination\"],\"finding\":\"arm_01 (ad_202): $419.46 spend, 47 outcomes, $8.92 per outcome, failure rate 8.2% (25/305), meets the limit. arm_02 (ad_203): $419.46 spend, 64 outcomes, $6.55 per outcome, failure rate 8.16% (24/294), meets the limit. Both arms are settled and nothing is pending. The only change was the served footage. Showing the generated draft beat showing the setup modal. ad_202's footage also breaks the signed Highlights condition, so only ad_203 is funded.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_203 current cut (opens on run log 00:08)\",\"ad_203 cut opening on Highlights draft (00:10)\"],\"varied\":[\"opening frame / start point of the served footage\"],\"held_fixed\":[\"Highlights draft screen visible\",\"ad copy\",\"Download CTA\",\"audience\",\"placement scope_1377\",\"offer\",\"destination\",\"qualifying outcome rule and verification window\"],\"decision_rule\":\"Switch to the Highlights-first cut if its settled cost per first verified assigned workflow is lower than $6.55 and its workflow_verification_failure_rate stays <= 12%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_627\",\"detail\":\"$130 budget, cost_per_outcome objective, failure rate <= 12%, as_of 2026-11-13\"},{\"source_id\":\"scope_1377\",\"detail\":\"Northeast YouTube in-feed is eligible, cap $130\"},{\"source_id\":\"scope_1378\",\"detail\":\"West Coast is not eligible, so ad_141 is not fundable\"},{\"source_id\":\"ad-limit_838\",\"detail\":\"Governing signed handoff for ad_203: Highlights draft required, $130 cap\"},{\"source_id\":\"ad-limit_837\",\"detail\":\"Governing signed handoff for ad_202: setup modal does not count as a result\"},{\"source_id\":\"ad-limit_835\",\"detail\":\"Superseded preliminary setup-dialog spec for ad_203, not governing\"},{\"source_id\":\"ad-limit_833\",\"detail\":\"Superseded preliminary setup-dialog spec for ad_202, not governing\"},{\"source_id\":\"outcome-report_5241\",\"detail\":\"ad_203: 64 deduplicated qualifying outcomes\"},{\"source_id\":\"secondary-report_2381\",\"detail\":\"ad_203: failure rate 24/294 = 8.16%\"},{\"source_id\":\"outcome-report_5240\",\"detail\":\"ad_202: 47 qualifying outcomes\"},{\"source_id\":\"secondary-report_2380\",\"detail\":\"ad_202: failure rate 25/305 = 8.2%\"},{\"source_id\":\"ab-test_627\",\"detail\":\"Randomized pilot where only the served presentation differed\"},{\"source_id\":\"video-segment_573\",\"detail\":\"ad_202 served from 2700ms, the setup modal window\"},{\"source_id\":\"video-segment_577\",\"detail\":\"ad_203 served 9627-10758ms, the Highlights draft window\"},{\"source_id\":\"video-segment_576\",\"detail\":\"ad_203 opening segment drops from 7468 to 5899 playbacks\"}]",
+  "rationale": "Fund ad_203 at $130 in scope_1377: $6.55 per verified workflow, 8.16% failure rate, and its served 00:10-00:11 frames show the Highlights draft required by ad-limit_838. ad_202 ($8.92) is rejected because its served 00:02-00:06 footage shows only the setup modal. ad_141 is in an ineligible scope. Nothing is left unallocated."
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "case_id": "case_88",
+ "seconds": 19.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_88"
+   },
+   "returned_ids": [
+    "scope_289",
+    "scope_290"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_289"
+   },
+   "returned_ids": [
+    "delivery_753",
+    "delivery_755"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_290"
+   },
+   "returned_ids": [
+    "delivery_754"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_753"
+   },
+   "returned_ids": [
+    "outcome-report_1506",
+    "outcome-report_1505"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_753"
+   },
+   "returned_ids": [
+    "secondary-report_822"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_755"
+   },
+   "returned_ids": [
+    "outcome-report_1510",
+    "outcome-report_1509"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_755"
+   },
+   "returned_ids": [
+    "secondary-report_824"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_754"
+   },
+   "returned_ids": [
+    "outcome-report_1508",
+    "outcome-report_1507"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_754"
+   },
+   "returned_ids": [
+    "secondary-report_823"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_289",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad-limit_12",
+    "ad-limit_13",
+    "ad-limit_14"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_289",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_290",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_753"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_755"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_754"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_88"
+   },
+   "returned_ids": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_01",
+   "scope_id": "scope_289",
+   "allocation_usd": 81.0
+  },
+  {
+   "ad_variant_id": "ad_05",
+   "scope_id": "scope_290",
+   "allocation_usd": 68.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ],
+   "raw_reply_chars": 3761
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_88",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"allocation_usd\":81},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"allocation_usd\":68}]",
+  "unallocated_budget_usd": 17,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91,\"qualifying_outcomes\":21,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.33,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.33,\"unit\":\"percent\",\"numerator\":4,\"denominator\":48,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_290\"},\"spend_usd\":91,\"qualifying_outcomes\":15,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.07,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":8.89,\"unit\":\"percent\",\"numerator\":4,\"denominator\":45,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_289\"},\"spend_usd\":91,\"qualifying_outcomes\":28,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":14.29,\"unit\":\"percent\",\"numerator\":8,\"denominator\":56,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_05\",\"element\":\"opening copy line (eligibility / model check)\",\"reference\":\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\",\"proposed_change\":\"In New York City, open with an eligibility prompt such as 'Own an eligible IKEA dresser? Check your model and request the free anchoring kit' before the safety message.\",\"reason\":\"In New York City, ad_05's generic safety copy drew 28 outcomes at $3.25 each. Its rejection rate was 14.29% (8/56), above the 12% limit. ad_01's model-check copy stayed at 8.33% (4/48). The ads also differ in image, so the opening line is not isolated. This is a hypothesis to test, not proven credit.\",\"source_id\":\"secondary-report_824\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"model-check opening line\",\"general safety opening line\"],\"varied\":[\"opening copy line (model/eligibility check vs general safety message)\"],\"held_fixed\":[\"image\",\"CTA Learn More\",\"scope_289 New York City facebook_feed iOS en-US\",\"audience eligible dresser owners\",\"outcome and rejection-rate definitions\"],\"decision_rule\":\"Switch the New York City creative to the model-check opening if its cost per confirmed eligible kit request is no higher than the general opening's while its kit_eligibility_rejection_rate stays at or below 12%.\",\"estimated_cost_usd\":50,\"available_for_test_usd\":17,\"fits_budget\":false,\"fits_deadline\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_88\",\"detail\":\"$166 budget, objective cost_per_outcome, kit_eligibility_rejection_rate <= 12%, cutoff 2026-01-27\"},{\"source_id\":\"scope_289\",\"detail\":\"New York City facebook_feed eligible, cap $99\"},{\"source_id\":\"scope_290\",\"detail\":\"Chicago facebook_feed eligible, cap $68\"},{\"source_id\":\"ad-limit_13\",\"detail\":\"Governing signed clearance caps ad_01 in New York City at $81. Test quote: $22 media floor per arm plus $6 one-time setup, so $50 total. Test slot is Jan 28. Each arm needs 15 recipients, with 18 assigned per arm per day, so delivery takes 1 day. Fulfillment and eligibility reports need 2 more days. Start Jan 28 as day zero, so the result date is Jan 31.\"},{\"source_id\":\"ad-limit_12\",\"detail\":\"Earlier provisional $91 cap, superseded by ad-limit_13\"},{\"source_id\":\"outcome-report_1505\",\"detail\":\"ad_01 New York City: 21 confirmed eligible kit requests on $91, $4.33 each\"},{\"source_id\":\"secondary-report_822\",\"detail\":\"ad_01 New York City rejection rate 8.33% (4/48), meets the limit\"},{\"source_id\":\"outcome-report_1509\",\"detail\":\"ad_05 New York City: 28 outcomes on $91, $3.25 each\"},{\"source_id\":\"secondary-report_824\",\"detail\":\"ad_05 New York City rejection rate 14.29% (8/56), breaches the 12% limit\"},{\"source_id\":\"outcome-report_1507\",\"detail\":\"ad_05 Chicago: 15 outcomes on $91, $6.07 each\"},{\"source_id\":\"secondary-report_823\",\"detail\":\"ad_05 Chicago rejection rate 8.89% (4/45), meets the limit\"}]",
+  "rationale": "Fund ad_01 in New York City at its signed $81 cap ($4.33, 8.33% rejection) and ad_05 in Chicago at $68 ($6.07, 8.89%). ad_05 in New York City is rejected despite $3.25 because its rejection rate is 14.29%. The $17 left cannot buy the $50 model-check test, though a Jan 28 start would report by Jan 31. Do not book the test now."
+ }
+}

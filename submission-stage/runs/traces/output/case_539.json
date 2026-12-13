@@ -1,0 +1,237 @@
+{
+ "case_id": "case_539",
+ "seconds": 23.0,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_539"
+   },
+   "returned_ids": [
+    "scope_127",
+    "scope_128"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_127"
+   },
+   "returned_ids": [
+    "delivery_523",
+    "delivery_524"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_128"
+   },
+   "returned_ids": [
+    "delivery_525"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_523"
+   },
+   "returned_ids": [
+    "outcome-report_1101",
+    "outcome-report_1102"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_523"
+   },
+   "returned_ids": [
+    "secondary-report_612"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_524"
+   },
+   "returned_ids": [
+    "outcome-report_1103",
+    "outcome-report_1104"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_524"
+   },
+   "returned_ids": [
+    "secondary-report_613"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_525"
+   },
+   "returned_ids": [
+    "outcome-report_1105",
+    "outcome-report_1106"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_525"
+   },
+   "returned_ids": [
+    "secondary-report_614"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_143"
+   },
+   "returned_ids": [
+    "ad_143"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_127",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_128",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_127",
+    "ad_id": "ad_143"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_539"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_523"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_524"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_525"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_539"
+   },
+   "returned_ids": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_143 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_143",
+   "scope_id": "scope_127",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_143 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ],
+   "raw_reply_chars": 5129
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_539",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":84,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":7.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":10.71,\"unit\":\"percent\",\"numerator\":63,\"denominator\":588,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_143\",\"scope\":{\"scope_id\":\"scope_127\"},\"spend_usd\":668.01,\"qualifying_outcomes\":182,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.67,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":11.02,\"unit\":\"percent\",\"numerator\":78,\"denominator\":708,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_143\",\"element\":\"Opening copy line asking people to check their model first\",\"reference\":\"copy line: \\\"Check your dresser model before requesting the free anchoring kit.\\\"\",\"proposed_change\":\"Keep this opening line in every New York City placement. Do not change the image, body copy or Learn More CTA while scaling.\",\"reason\":\"This is the only element the randomized test changed. With identical spend ($668.01), confirmed eligible requests rose from 84 to 182 and cost per outcome fell from $7.95 to $3.67. The rejection rate stayed within the limit at 11.02%.\",\"source_id\":\"ab-test_539\"},{\"ad_variant_id\":\"ad_05\",\"element\":\"Model-check opening line on the general wall-anchoring creative\",\"reference\":\"copy line: \\\"Anchoring furniture keeps homes safer Make your home safer Safer homes start here\\\"\",\"proposed_change\":\"If Chicago becomes eligible, test adding \\\"Check your dresser model before requesting the free anchoring kit.\\\" above ad_05's existing copy. Keep the tipping-dresser image unchanged.\",\"reason\":\"ad_05's copy never mentions model eligibility or the free kit. The New York City test isolated this line as the driver of lower cost per confirmed request. It is not proven for Chicago, Android, or this creative.\",\"source_id\":\"ab-test_539\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_539\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"opening copy line added: \\\"Check your dresser model before requesting the free anchoring kit.\\\"\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Instagram feed, New York City)\",\"delivery dates (2025-12-06)\",\"media asset\",\"offer\",\"original body copy\",\"CTA label (Learn More)\",\"total arm spend\"],\"finding\":\"Arm_01 (ad_01, control): $668.01 spend, 84 confirmed eligible requests, $7.95 per outcome, rejection rate 10.71% (63/588). Arm_02 (ad_143, added opening line): $668.01 spend, 182 confirmed requests, $3.67 per outcome, rejection rate 11.02% (78/708). Both arms meet the 12% limit and both results are settled. Because only the opening line varied under random assignment, the improvement can be credited to that single edit in New York City Instagram feed on iOS. This supports funding ad_143. Nothing is pending.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_05 as-is (Chicago)\",\"ad_05 + model-check opening line (Chicago)\"],\"varied\":[\"opening copy line \\\"Check your dresser model before requesting the free anchoring kit.\\\"\"],\"held_fixed\":[\"Chicago dresser-owner audience\",\"Instagram feed, Android, en-US, 35-54\",\"tipping-dresser image\",\"existing body copy\",\"Learn More CTA\",\"dates and equal spend per arm\"],\"decision_rule\":\"Only run this once scope_128 is eligible. Switch Chicago to the variant with the added line if its cost per confirmed eligible request is lower than ad_05's $2.62 and its kit_eligibility_rejection_rate stays at or below 12%.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_539\",\"detail\":\"$120 budget, objective cost_per_outcome, kit_eligibility_rejection_rate <= 12%, cutoff 2026-01-30\"},{\"source_id\":\"scope_127\",\"detail\":\"New York City Instagram feed is eligible, cap $120\"},{\"source_id\":\"scope_128\",\"detail\":\"Chicago Instagram feed is not eligible, so it cannot be funded today\"},{\"source_id\":\"ab-test_539\",\"detail\":\"Randomized test that varied only the added opening line; everything else held fixed\"},{\"source_id\":\"outcome-report_1102\",\"detail\":\"ad_01: 84 confirmed eligible kit requests on $668.01\"},{\"source_id\":\"secondary-report_612\",\"detail\":\"ad_01 rejection rate 10.71% (63/588)\"},{\"source_id\":\"outcome-report_1104\",\"detail\":\"ad_143: 182 confirmed eligible kit requests on $668.01\"},{\"source_id\":\"secondary-report_613\",\"detail\":\"ad_143 rejection rate 11.02% (78/708), meets the 12% limit\"},{\"source_id\":\"outcome-report_1106\",\"detail\":\"ad_05 in Chicago: 217 confirmed requests at $2.62 each. Different scope and creative, so this is a benchmark only and earns no credit for the edit\"},{\"source_id\":\"secondary-report_614\",\"detail\":\"ad_05 rejection rate 10.83% (91/840)\"},{\"source_id\":\"ad_143\",\"detail\":\"Copy opens with the model-check line; same image and CTA as ad_01\"},{\"source_id\":\"ad_05\",\"detail\":\"Copy lacks any model-check or free-kit wording\"}]",
+  "rationale": "We fund ad_143 in New York City for the full $120: $3.67 per confirmed eligible request, 11.02% rejection. We can claim that the added model-check opening line roughly halved cost versus ad_01 ($7.95), as ab-test_539 isolates it. Chicago (ad_05) is ineligible and gets no spend; repeating the line there is a later test only. Nothing is left unallocated."
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "case_id": "case_274",
+ "seconds": 16.1,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": [
+    "ikea.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_274"
+   },
+   "returned_ids": [
+    "scope_1201",
+    "scope_1202",
+    "scope_1203"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1201"
+   },
+   "returned_ids": [
+    "delivery_2132"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1202"
+   },
+   "returned_ids": [
+    "delivery_2129",
+    "delivery_2130"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1203"
+   },
+   "returned_ids": [
+    "delivery_2131"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2132"
+   },
+   "returned_ids": [
+    "outcome-report_4478"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2132"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2129"
+   },
+   "returned_ids": [
+    "outcome-report_4471",
+    "outcome-report_4472",
+    "outcome-report_4477"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2129"
+   },
+   "returned_ids": [
+    "secondary-report_2176"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2130"
+   },
+   "returned_ids": [
+    "outcome-report_4473",
+    "outcome-report_4474"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2130"
+   },
+   "returned_ids": [
+    "secondary-report_2177"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2131"
+   },
+   "returned_ids": [
+    "outcome-report_4475",
+    "outcome-report_4476"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2131"
+   },
+   "returned_ids": [
+    "secondary-report_2178"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_01"
+   },
+   "returned_ids": [
+    "ad_01"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_05"
+   },
+   "returned_ids": [
+    "ad_05"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1201",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1202",
+    "ad_id": "ad_01"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1202",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1203",
+    "ad_id": "ad_05"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 4
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2132"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2129"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2130"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2131"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_274"
+   },
+   "returned_ids": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_01",
+   "scope_id": "scope_1202",
+   "allocation_usd": 120.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_01 (campaign) image media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "ad_05 (campaign) image media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg"
+   ],
+   "raw_reply_chars": 3092
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_274",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"allocation_usd\":120}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_01\",\"scope\":{\"scope_id\":\"scope_1202\"},\"spend_usd\":504.15,\"qualifying_outcomes\":80,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.3,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.09,\"unit\":\"percent\",\"numerator\":20,\"denominator\":220,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_05\",\"scope\":{\"scope_id\":\"scope_1202\"},\"spend_usd\":504.15,\"qualifying_outcomes\":60,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":8.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"kit_eligibility_rejection_rate\",\"value\":9.23,\"unit\":\"percent\",\"numerator\":30,\"denominator\":325,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_05\",\"element\":\"eligibility and free-kit framing in copy\",\"reference\":\"Image 1 headline 'Anchoring furniture keeps homes safer'; copy 'Anchoring furniture keeps homes safer Make your home safer Safer homes start here'\",\"proposed_change\":\"If ad_05 runs again, consider adding a line that names the eligible IKEA dresser and tells people to check their model, as ad_01 does: 'Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.'\",\"reason\":\"ad_05's copy and image only promote general safety and never mention the free kit or eligibility. In scope_1202 it cost $8.40 per confirmed request with a 9.23% rejection rate; ad_01 cost $6.30 with 9.09%. No A/B test isolates the copy, so this is a hypothesis to test, not a proven effect.\",\"source_id\":\"outcome-report_4474\"}]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_274\",\"detail\":\"$120 budget, objective cost_per_outcome, kit_eligibility_rejection_rate <= 12%, cutoff 2026-01-31\"},{\"source_id\":\"scope_1202\",\"detail\":\"New York City facebook_feed iOS is the only eligible scope; cap $120\"},{\"source_id\":\"scope_1201\",\"detail\":\"Scope of the reference extract delivery_2132; not eligible\"},{\"source_id\":\"scope_1203\",\"detail\":\"Chicago facebook_feed not eligible, so ad_05's $4.57 there cannot be funded\"},{\"source_id\":\"delivery_2132\",\"detail\":\"Reference extract: ad_01 in scope_1201, $476.15 spend, 1,180 outbound clicks; no fulfillment-confirmed outcome and no rejection-rate report\"},{\"source_id\":\"outcome-report_4478\",\"detail\":\"delivery_2132 reports only paid outbound clicks (window 2025-12-24 to 2025-12-30), not confirmed eligible kit requests\"},{\"source_id\":\"outcome-report_4472\",\"detail\":\"ad_01 in scope_1202: 80 confirmed eligible kit requests on $504.15, $6.30 per request\"},{\"source_id\":\"secondary-report_2176\",\"detail\":\"ad_01 in scope_1202: rejection rate 20/220 = 9.09%, within the 12% limit\"},{\"source_id\":\"outcome-report_4474\",\"detail\":\"ad_05 in scope_1202: 60 confirmed requests on $504.15, $8.40 per request\"},{\"source_id\":\"secondary-report_2177\",\"detail\":\"ad_05 in scope_1202: rejection rate 30/325 = 9.23%, within the 12% limit\"},{\"source_id\":\"outcome-report_4477\",\"detail\":\"ad_01 in scope_1202: 645 outbound clicks, fewer than delivery_2132, yet backed by confirmed requests\"}]",
+  "rationale": "The reference extract delivery_2132 is not a usable benchmark. It reports only 1,180 outbound clicks in ineligible scope_1201, with no fulfillment-confirmed requests and no rejection rate. Fund ad_01 in scope_1202 with the full $120: it costs $6.30 per confirmed request with a 9.09% rejection rate. ad_05 there costs $8.40 per request (9.23%). Nothing is left unallocated."
+ }
+}

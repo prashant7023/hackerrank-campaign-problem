@@ -1,0 +1,236 @@
+{
+ "case_id": "case_389",
+ "seconds": 12.8,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": [
+    "ramp.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_389"
+   },
+   "returned_ids": [
+    "scope_527",
+    "scope_528"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_527"
+   },
+   "returned_ids": [
+    "delivery_1116",
+    "delivery_1117"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_528"
+   },
+   "returned_ids": [
+    "delivery_1118"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1116"
+   },
+   "returned_ids": [
+    "outcome-report_2323",
+    "outcome-report_2324",
+    "outcome-report_2327"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1116"
+   },
+   "returned_ids": [
+    "secondary-report_1185",
+    "secondary-report_2509"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1117"
+   },
+   "returned_ids": [
+    "outcome-report_2325",
+    "outcome-report_2326"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1117"
+   },
+   "returned_ids": [
+    "secondary-report_1186",
+    "secondary-report_2510"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1118"
+   },
+   "returned_ids": [
+    "outcome-report_2328",
+    "outcome-report_2329"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1118"
+   },
+   "returned_ids": [
+    "secondary-report_1187"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_55"
+   },
+   "returned_ids": [
+    "ad_55"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_54"
+   },
+   "returned_ids": [
+    "ad_54"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_527",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_528",
+    "ad_id": "ad_54"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_527",
+    "ad_id": "ad_55"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1116"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1117"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1118"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_389"
+   },
+   "returned_ids": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_527",
+   "allocation_usd": 130.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_54 (campaign) image media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "ad_55 (campaign) image media/ramp/ai-spend-visibility-29895819873336825.jpg"
+   ],
+   "raw_reply_chars": 1634
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_389",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"allocation_usd\":130}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_54\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":45,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.17,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":75,\"unit\":\"percent\",\"numerator\":60,\"denominator\":80,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_55\",\"scope\":{\"scope_id\":\"scope_527\"},\"spend_usd\":187.77,\"qualifying_outcomes\":57,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.29,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"target_company_share_of_booked_demos\",\"value\":72,\"unit\":\"percent\",\"numerator\":72,\"denominator\":100,\"status\":\"confirmed\",\"operator\":\">=\",\"limit\":75,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_389\",\"detail\":\"$130 budget, objective cost_per_outcome, audited target-company share of booked demos must be >= 75%, cutoff 2026-01-15, deadline 2026-01-19\"},{\"source_id\":\"scope_527\",\"detail\":\"Northeast linkedin_feed is eligible with a $130 cap\"},{\"source_id\":\"scope_528\",\"detail\":\"Singapore is not eligible, so ad_54's $2.09 result there cannot be funded\"},{\"source_id\":\"outcome-report_2327\",\"detail\":\"ad_54 Northeast: 45 attended qualifying demos from a signed review that excludes duplicate companies, unsupported providers and no-shows; $187.77 spend gives $4.17 per outcome\"},{\"source_id\":\"secondary-report_2509\",\"detail\":\"ad_54 audited share: 60 of 80 booked demos (75.0%), which meets the >= 75% limit\"},{\"source_id\":\"outcome-report_2326\",\"detail\":\"ad_55 Northeast: 57 outcomes at $3.29 each, the lower cost per outcome\"},{\"source_id\":\"secondary-report_2510\",\"detail\":\"ad_55 audited share: 72 of 100 booked demos (72.0%), below the 75% limit, so it cannot be funded\"}]",
+  "rationale": "Fund ad_54 in Northeast with the full $130 cap. It costs $4.17 per attended qualified demo, and its audited share of 60 of 80 bookings (75.0%) meets the 75% limit. ad_55 is cheaper at $3.29 but fails the limit at 72 of 100 (72.0%). ad_54's $2.09 result in Singapore is ineligible. Nothing is left unallocated."
+ }
+}

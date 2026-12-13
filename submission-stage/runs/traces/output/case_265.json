@@ -1,0 +1,241 @@
+{
+ "case_id": "case_265",
+ "seconds": 21.3,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned_ids": [
+    "dailyobjects.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_265"
+   },
+   "returned_ids": [
+    "scope_808",
+    "scope_809"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_808"
+   },
+   "returned_ids": [
+    "delivery_1557",
+    "delivery_1558"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_809"
+   },
+   "returned_ids": [
+    "delivery_1559"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1557"
+   },
+   "returned_ids": [
+    "outcome-report_3275",
+    "outcome-report_3276",
+    "outcome-report_3281"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1557"
+   },
+   "returned_ids": [
+    "secondary-report_1626"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1558"
+   },
+   "returned_ids": [
+    "outcome-report_3277",
+    "outcome-report_3278"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1558"
+   },
+   "returned_ids": [
+    "secondary-report_1627"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1559"
+   },
+   "returned_ids": [
+    "outcome-report_3279",
+    "outcome-report_3280"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1559"
+   },
+   "returned_ids": [
+    "secondary-report_1628"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_34"
+   },
+   "returned_ids": [
+    "ad_34"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_33"
+   },
+   "returned_ids": [
+    "ad_33"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_34"
+   },
+   "returned_ids": [
+    "ad_34"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_808",
+    "ad_id": "ad_33"
+   },
+   "returned_ids": [
+    "ad-limit_239"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_808",
+    "ad_id": "ad_34"
+   },
+   "returned_ids": [
+    "ad-limit_238"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_809",
+    "ad_id": "ad_34"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1557"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1558"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1559"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_265"
+   },
+   "returned_ids": [
+    "ad_34 (campaign) image media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_808",
+   "allocation_usd": 75.0
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_809",
+   "allocation_usd": 35.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_34 (campaign) image media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+   ],
+   "raw_reply_chars": 3526
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_265",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_808\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_809\"},\"allocation_usd\":35}]",
+  "unallocated_budget_usd": 40,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_808\"},\"spend_usd\":554.58,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.4,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":8.51,\"unit\":\"percent\",\"numerator\":36,\"denominator\":423,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_33\",\"scope\":{\"scope_id\":\"scope_808\"},\"spend_usd\":554.58,\"qualifying_outcomes\":180,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.08,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.55,\"unit\":\"percent\",\"numerator\":108,\"denominator\":1431,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_34\",\"scope\":{\"scope_id\":\"scope_809\"},\"spend_usd\":589.23,\"qualifying_outcomes\":99,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"eligible_case_return_rate\",\"value\":7.76,\"unit\":\"percent\",\"numerator\":162,\"denominator\":2088,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_33\",\"element\":\"8-frame carousel (images -01 to -08) versus the single image -03 used by ad_34\",\"reference\":\"ad_33 media -01..-08; ad_34 media -03 (burgundy Stack case held by a model in a black blazer)\",\"proposed_change\":\"Keep the carousel as the Mumbai creative. Do not credit the single burgundy hero image (-03) for the deck's 180 retained orders.\",\"reason\":\"In Mumbai both ads ran the same copy on the same date with equal spend ($554.58). Delivery reports show ad_33 at 180 retained orders ($3.08 each) and ad_34 at 126 ($4.40 each). The deck's 180 figure for ad_34 is a planning attribution and does not match the delivery records. This is an observational comparison, not a randomized test, so treat the format effect as directional only.\",\"source_id\":\"outcome-report_3278\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_33 carousel in Delhi NCR\",\"ad_34 single image in Delhi NCR\"],\"varied\":[\"creative format (8-frame carousel vs single image -03)\"],\"held_fixed\":[\"scope_809 audience\",\"instagram_feed\",\"en-IN\",\"ad copy\",\"spend per arm\",\"7-day return window\"],\"decision_rule\":\"Switch Delhi NCR spend to ad_33 if its cost per retained eligible case order is below ad_34's $5.95 and its eligible_case_return_rate is at or under 10% once settled.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_265\",\"detail\":\"$150 budget, objective cost_per_outcome, eligible_case_return_rate <= 10%, as_of 2026-05-14\"},{\"source_id\":\"scope_808\",\"detail\":\"Mumbai instagram_feed eligible, cap $75\"},{\"source_id\":\"scope_809\",\"detail\":\"Delhi NCR instagram_feed eligible, cap $35\"},{\"source_id\":\"ad-limit_239\",\"detail\":\"ad_33 in scope_808 placement approval capped at $75, effective 2026-05-13\"},{\"source_id\":\"ad-limit_238\",\"detail\":\"ad_34 in scope_808 capped at $75; outranked by ad_33 in that scope\"},{\"source_id\":\"outcome-report_3278\",\"detail\":\"ad_33 Mumbai: 180 retained eligible orders on $554.58, $3.08 each\"},{\"source_id\":\"secondary-report_1627\",\"detail\":\"ad_33 Mumbai return rate 108/1431 = 7.55%, meets the 10% limit\"},{\"source_id\":\"outcome-report_3276\",\"detail\":\"ad_34 Mumbai: 126 retained orders, $4.40 each\"},{\"source_id\":\"secondary-report_1626\",\"detail\":\"ad_34 Mumbai return rate 36/423 = 8.51%\"},{\"source_id\":\"outcome-report_3280\",\"detail\":\"ad_34 Delhi NCR: 99 retained orders on $589.23, $5.95 each\"},{\"source_id\":\"secondary-report_1628\",\"detail\":\"ad_34 Delhi NCR return rate 162/2088 = 7.76%, meets the limit\"},{\"source_id\":\"outcome-report_3281\",\"detail\":\"The deck credits ad_34 with 180 outcomes across two deliveries. This is planning attribution only and is contradicted by the delivery-level reports.\"}]",
+  "rationale": "The deck's 180-order credit for ad_34 is a planning attribution; delivery reports tie those 180 orders to ad_33. Fund ad_33 in Mumbai at its $75 cap ($3.08 per order, 7.55% returns) and ad_34 in Delhi NCR at its $35 cap ($5.95, 7.76%). ad_34 in Mumbai ($4.40) is outranked. $40 stays unallocated; a Delhi carousel result could shift that scope."
+ }
+}

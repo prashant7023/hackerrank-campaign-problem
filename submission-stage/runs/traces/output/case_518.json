@@ -1,0 +1,241 @@
+{
+ "case_id": "case_518",
+ "seconds": 20.5,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": [
+    "hersheys.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_518"
+   },
+   "returned_ids": [
+    "scope_594",
+    "scope_595"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_594"
+   },
+   "returned_ids": [
+    "delivery_1218",
+    "delivery_1219"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_595"
+   },
+   "returned_ids": [
+    "delivery_1220"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1218"
+   },
+   "returned_ids": [
+    "outcome-report_2547",
+    "outcome-report_2548",
+    "outcome-report_2551"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1218"
+   },
+   "returned_ids": [
+    "secondary-report_1287"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1219"
+   },
+   "returned_ids": [
+    "outcome-report_2549",
+    "outcome-report_2550"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1219"
+   },
+   "returned_ids": [
+    "secondary-report_1288"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_1220"
+   },
+   "returned_ids": [
+    "outcome-report_2552",
+    "outcome-report_2553"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_1220"
+   },
+   "returned_ids": [
+    "secondary-report_1289"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_127"
+   },
+   "returned_ids": [
+    "ad_127"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_128"
+   },
+   "returned_ids": [
+    "ad_128"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_127"
+   },
+   "returned_ids": [
+    "ad_127"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_594",
+    "ad_id": "ad_127"
+   },
+   "returned_ids": [
+    "ad-limit_764",
+    "ad-limit_765"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_595",
+    "ad_id": "ad_127"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_594",
+    "ad_id": "ad_128"
+   },
+   "returned_ids": [
+    "ad-limit_766"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1219"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1220"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_518"
+   },
+   "returned_ids": [
+    "ad_127 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 10.0s [00:10] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_128 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 2.0s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 4.0s [00:04] of media/hersheys/creme-bars-6s-1071196952278470.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_127 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 5.0s [00:05] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_127 (campaign) video frame at 10.0s [00:10] of media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "ad_128 (campaign) video frame at 0.5s [00:00] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 2.0s [00:02] of media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "ad_128 (campaign) video frame at 4.0s [00:04] of media/hersheys/creme-bars-6s-1071196952278470.mp4"
+   ],
+   "raw_reply_chars": 4070
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_518",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"allocation_usd\":160}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":630.14,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"net_value\",\"value\":-718.34,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":44,\"denominator\":572,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":630.14,\"qualifying_outcomes\":154,\"primary\":{\"name\":\"net_value\",\"value\":-737.94,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.46,\"unit\":\"percent\",\"numerator\":35,\"denominator\":469,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":160,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"projected_qualifying_outcomes\",\"value\":31,\"unit\":\"orders\",\"status\":\"projected\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":44,\"denominator\":572,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_127\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":160,\"qualifying_outcomes\":31,\"primary\":{\"name\":\"projected_reservation_net_value\",\"value\":70.95,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.69,\"unit\":\"percent\",\"numerator\":44,\"denominator\":572,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":160,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"projected_qualifying_outcomes\",\"value\":39,\"unit\":\"orders\",\"status\":\"projected\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.46,\"unit\":\"percent\",\"numerator\":35,\"denominator\":469,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_128\",\"scope\":{\"scope_id\":\"scope_594\"},\"spend_usd\":160,\"qualifying_outcomes\":39,\"primary\":{\"name\":\"projected_reservation_net_value\",\"value\":50.6,\"unit\":\"USD\",\"status\":\"projected\"},\"secondary\":{\"name\":\"featured_bar_substitution_rate\",\"value\":7.46,\"unit\":\"percent\",\"numerator\":35,\"denominator\":469,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[]",
+  "comparisons_json": "[]",
+  "evidence_refs_json": "[{\"source_id\":\"case_518\",\"detail\":\"$160 budget, net_value objective, $0.70 incentive per order, featured_bar_substitution_rate <= 10%, as_of 2026-05-07\"},{\"source_id\":\"scope_594\",\"detail\":\"Northeast YouTube in-feed scope is eligible, cap $160\"},{\"source_id\":\"scope_595\",\"detail\":\"Toronto scope is not eligible, so delivery_1220 cannot be funded\"},{\"source_id\":\"ad-limit_764\",\"detail\":\"Signed $160 booking for ad_127, contribution $8.15 per qualifying order before incentive, effective 2026-05-06\"},{\"source_id\":\"ad-limit_766\",\"detail\":\"Signed $160 booking for ad_128, contribution $6.10 per qualifying order before incentive, effective 2026-05-06\"},{\"source_id\":\"outcome-report_2551\",\"detail\":\"ad_127 Northeast: 126 retained orders on $630.14 (signed review after returns and substitutions); floor(160*126/630.14) = 31\"},{\"source_id\":\"secondary-report_1287\",\"detail\":\"ad_127 substitution rate 44/572 = 7.69%, meets the 10% ceiling\"},{\"source_id\":\"outcome-report_2550\",\"detail\":\"ad_128 Northeast: 154 retained orders on $630.14; floor(160*154/630.14) = 39\"},{\"source_id\":\"secondary-report_1288\",\"detail\":\"ad_128 substitution rate 35/469 = 7.46%, meets the 10% ceiling\"}]",
+  "rationale": "Both Northeast options pass the substitution ceiling (ad_127 7.69%, ad_128 7.46%). I fund ad_127's full $160 reservation: 31 projected orders \u00d7 ($8.15 \u2212 $0.70) \u2212 $160 = $70.95 net. ad_128 projects 39 \u00d7 ($6.10 \u2212 $0.70) \u2212 $160 = $50.60, so it is rejected as the alternative. Toronto is ineligible. Nothing is left unallocated."
+ }
+}

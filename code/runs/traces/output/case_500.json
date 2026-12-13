@@ -1,0 +1,208 @@
+{
+ "case_id": "case_500",
+ "seconds": 20.7,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_500"
+   },
+   "returned_ids": [
+    "scope_1435",
+    "scope_1436"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1435"
+   },
+   "returned_ids": [
+    "delivery_2443"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_1436"
+   },
+   "returned_ids": [
+    "delivery_2444"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2443"
+   },
+   "returned_ids": [
+    "outcome-report_5121",
+    "outcome-report_5122"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2443"
+   },
+   "returned_ids": [
+    "secondary-report_2454"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2444"
+   },
+   "returned_ids": [
+    "outcome-report_5123",
+    "outcome-report_5124"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2444"
+   },
+   "returned_ids": [
+    "secondary-report_2455"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad_140"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1435",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad-limit_593",
+    "ad-limit_594",
+    "ad-limit_596"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1436",
+    "ad_id": "ad_140"
+   },
+   "returned_ids": [
+    "ad-limit_595"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2443"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2444"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_500"
+   },
+   "returned_ids": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_1435",
+   "allocation_usd": 75.0
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_1436",
+   "allocation_usd": 55.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_140 (campaign) video frame at 0.5s [00:00] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 5.0s [00:05] of media/github/one-patch-every-repo-1029248403561261.mp4",
+    "ad_140 (campaign) video frame at 10.0s [00:10] of media/github/one-patch-every-repo-1029248403561261.mp4"
+   ],
+   "raw_reply_chars": 3691
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_500",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"allocation_usd\":75},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"allocation_usd\":55}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_1435\"},\"spend_usd\":875.84,\"qualifying_outcomes\":168,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":5.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":9.15,\"unit\":\"percent\",\"numerator\":70,\"denominator\":765,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_140\",\"scope\":{\"scope_id\":\"scope_1436\"},\"spend_usd\":875.84,\"qualifying_outcomes\":126,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.95,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.93,\"unit\":\"percent\",\"numerator\":35,\"denominator\":392,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":12,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_140\",\"element\":\"result verification cue\",\"reference\":\"00:10\",\"proposed_change\":\"Test a short end-card or overlay after 00:10 that shows the workflow output being checked against the expected result. The current final frame shows sessions created and running in parallel but no check.\",\"reason\":\"The ad copy says 'verify its output', but no frame (00:00, 00:05, 00:10) shows a verification step. No completed test isolates this cue, so it gets no credit yet.\",\"source_id\":\"ad_140\"},{\"ad_variant_id\":\"ad_139\",\"element\":\"result verification cue\",\"reference\":\"00:07\",\"proposed_change\":\"Keep the current creative in rollout. Treat the 00:07 changelog-draft output frame as the place to add a later 'matches expected result' cue.\",\"reason\":\"The copy line 'check the result in your practice organization' is not shown on screen. The 00:07 frame shows only the draft being produced.\",\"source_id\":\"ad_139\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_140 current creative\",\"ad_140 + result verification cue\"],\"varied\":[\"presence of an on-screen result verification cue\"],\"held_fixed\":[\"ad copy\",\"CTA Download\",\"scope_1436 audience/platform/device/language en-US\",\"measurement window\",\"success-event definition\"],\"decision_rule\":\"Once the test is approved and the primary and secondary results settle: switch to the cue arm if its cost per first verified assigned workflow after install is lower and its workflow_verification_failure_rate stays <= 12%. Measure first verified assigned workflows rather than raw completed practice runs, because only verified runs count as outcomes.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_500\",\"detail\":\"$130 budget, cost_per_outcome objective, failure rate <= 12%, as_of 2026-11-11\"},{\"source_id\":\"scope_1435\",\"detail\":\"Northeast eligible, scope cap $90\"},{\"source_id\":\"scope_1436\",\"detail\":\"West Coast eligible, scope cap $75\"},{\"source_id\":\"ad-limit_594\",\"detail\":\"ad_139 governing signed clearance $75, effective 2026-11-10\"},{\"source_id\":\"ad-limit_593\",\"detail\":\"ad_139 earlier $87 provisional limit, superseded\"},{\"source_id\":\"ad-limit_596\",\"detail\":\"ad_139 $130 limit effective 2026-11-15, after as_of, so it cannot back today's booking\"},{\"source_id\":\"ad-limit_595\",\"detail\":\"ad_140 governing signed clearance $55\"},{\"source_id\":\"outcome-report_5122\",\"detail\":\"ad_139: 168 outcomes on $875.84 spend, $5.21 cost per outcome\"},{\"source_id\":\"secondary-report_2454\",\"detail\":\"ad_139 failure rate 70/765 = 9.15%, meets the limit\"},{\"source_id\":\"outcome-report_5124\",\"detail\":\"ad_140: 126 outcomes on $875.84 spend, $6.95 cost per outcome\"},{\"source_id\":\"secondary-report_2455\",\"detail\":\"ad_140 failure rate 35/392 = 8.93%, meets the limit\"}]",
+  "rationale": "Fund ad_139 at $75 ($5.21 per outcome, 9.15% failure rate) and ad_140 at $55 ($6.95, 8.93%), each at its governing signed limit. The combined $130 equals the current shared cap, which supersedes the older $138 cap. The $130 limit effective 2026-11-15 cannot back today's booking. Nothing is left unallocated. The verification-cue test awaits approval and does not change today's plan."
+ }
+}

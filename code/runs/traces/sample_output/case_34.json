@@ -1,0 +1,309 @@
+{
+ "case_id": "case_34",
+ "seconds": 22.9,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "starbucks.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_34"
+   },
+   "returned_ids": [
+    "scope_125"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_125"
+   },
+   "returned_ids": [
+    "delivery_520"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_03"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_520"
+   },
+   "returned_ids": [
+    "outcome-report_1039",
+    "outcome-report_1040"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_520"
+   },
+   "returned_ids": [
+    "secondary-report_581"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "outcome-report_1049",
+    "outcome-report_1050"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": [
+    "secondary-report_586"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "outcome-report_1051",
+    "outcome-report_1052"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": [
+    "secondary-report_587"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": [
+    "outcome-report_4661",
+    "outcome-report_4662"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": [
+    "outcome-report_4930",
+    "outcome-report_4931"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_13"
+   },
+   "returned_ids": [
+    "ad_13"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_17"
+   },
+   "returned_ids": [
+    "ad_17"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_125",
+    "ad_id": "ad_13"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1265",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1360",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_261",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_262",
+    "ad_id": "ad_17"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 5
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_520"
+   },
+   "returned_ids": [
+    "video-segment_443",
+    "video-segment_444",
+    "video-segment_473",
+    "video-segment_474"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_724"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_725"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2218"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2348"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_34"
+   },
+   "returned_ids": [
+    "ad_13 (campaign) video frame at 1.5s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.5s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 5.9s [00:05] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 8.9s [00:08] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_13 (campaign) video frame at 1.5s [00:01] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 3.5s [00:03] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 5.9s [00:05] of media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "ad_13 (campaign) video frame at 8.9s [00:08] of media/starbucks/scheduled-pickup-1094349916323568.mp4"
+   ],
+   "raw_reply_chars": 4421
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_34",
+  "allocations_json": "[]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_125\"},\"spend_usd\":54,\"qualifying_outcomes\":9,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"seven_day_uninstall_rate\",\"value\":7.14,\"unit\":\"percent\",\"numerator\":3,\"denominator\":42,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":10,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_125\"},\"name\":\"cta_clicks_per_100_playbacks_opening_00:00-00:03\",\"value\":0.71,\"unit\":\"clicks per 100 playbacks at segment start\",\"numerator\":7,\"denominator\":980,\"status\":\"confirmed\",\"source_id\":\"video-segment_443\"},{\"ad_variant_id\":\"ad_13\",\"scope\":{\"scope_id\":\"scope_125\"},\"name\":\"cta_clicks_per_100_playbacks_pickup_selector_00:04-00:07\",\"value\":5.28,\"unit\":\"clicks per 100 playbacks at segment start\",\"numerator\":29,\"denominator\":549,\"status\":\"confirmed\",\"source_id\":\"video-segment_473\"}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_13\",\"element\":\"opening hook\",\"reference\":\"00:00-00:03 ('Coffee break? We've got you.') vs 00:04-00:07 ('Pick the time that works for you' pickup-time selector: ASAP in 3-6 mins / 11:10-11:15)\",\"proposed_change\":\"In a test variant, open at 00:00 with the pickup-time selector card ('Pick the time that works for you', ASAP in 3-6 mins). Keep the rest of the video, the copy, the CTA, the audience and the end card ('Download the app and join', 00:08) unchanged.\",\"reason\":\"The opening earns 0.71 CTA clicks per 100 starting playbacks (7/980) and loses 39% of playbacks by 00:03 (980->598). The selector segment earns 5.28 per 100 (29/549). This is observational only. Later viewers are a self-selected, more engaged group, so the edit needs a controlled test before it gets credit.\",\"source_id\":\"video-segment_443\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"Current opening (Coffee break hook 00:00-00:03)\",\"Pickup-time selector opening at 00:00\"],\"varied\":[\"opening 0-3s creative: hook line vs pickup-time selector card\"],\"held_fixed\":[\"ad copy\",\"Install Now CTA\",\"scope_125 Seattle facebook_feed iOS en-US 18+ new eligible iPhone customers\",\"remaining video and end card\",\"attribution windows (install within 24h of click, first paid order within 48h of install)\",\"delivery dates and budget split per arm\"],\"decision_rule\":\"Evaluate only on cohorts whose windows have settled: the 24h install and 48h order windows, fulfillment, cancellation/refund removal, and the 7-day uninstall window. Count each new customer once and exclude canceled, refunded and duplicate orders. Switch to the selector opening if its cost per first fulfilled attributed app order (spend / fulfilled first paid orders from new installs who clicked the ad) is lower than the current opening's cost from the same period, and its seven_day_uninstall_rate stays <= 10%. CTA clicks per 100 playbacks are diagnostic only and do not decide the result.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_34\",\"detail\":\"$0 budget, objective cost_per_outcome, seven_day_uninstall_rate <= 10%, as_of 2026-06-15\"},{\"source_id\":\"scope_125\",\"detail\":\"Seattle facebook_feed eligible scope, cap $0; spend already assigned\"},{\"source_id\":\"outcome-report_1040\",\"detail\":\"ad_13 delivered 9 first fulfilled attributed orders on $54 spend ($6.00 per order)\"},{\"source_id\":\"outcome-report_1039\",\"detail\":\"42 attributed new installs for ad_13\"},{\"source_id\":\"secondary-report_581\",\"detail\":\"seven_day_uninstall_rate 3/42 = 7.14%, meets the 10% limit\"},{\"source_id\":\"video-segment_443\",\"detail\":\"0-3s: 7 CTA clicks on 980 starting playbacks (0.71/100); 598 playbacks remain at 3s\"},{\"source_id\":\"video-segment_444\",\"detail\":\"3-4s: 11 clicks on 598 playbacks (1.84/100)\"},{\"source_id\":\"video-segment_473\",\"detail\":\"4-7.8s pickup-time selector: 29 clicks on 549 playbacks (5.28/100)\"},{\"source_id\":\"video-segment_474\",\"detail\":\"7.8-10s end card: 6 clicks on 301 playbacks (1.99/100)\"}]",
+  "rationale": "No allocation: the budget and the scope_125 cap are both $0 because Seattle spend is already assigned. ad_13 settled at $6.00 per order with a 7.14% uninstall rate. The opening gets 0.71 CTA clicks per 100 playbacks versus 5.28 for the 00:04-00:07 pickup selector. I propose testing the selector at 00:00, judged on settled cost per fulfilled first order with uninstalls at or below 10%."
+ }
+}

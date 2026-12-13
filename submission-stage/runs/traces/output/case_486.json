@@ -1,0 +1,237 @@
+{
+ "case_id": "case_486",
+ "seconds": 23.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": [
+    "draftkings.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_486"
+   },
+   "returned_ids": [
+    "scope_183",
+    "scope_184"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_183"
+   },
+   "returned_ids": [
+    "delivery_608",
+    "delivery_609"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_184"
+   },
+   "returned_ids": [
+    "delivery_610"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_608"
+   },
+   "returned_ids": [
+    "outcome-report_1271",
+    "outcome-report_1272"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_608"
+   },
+   "returned_ids": [
+    "secondary-report_700"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_609"
+   },
+   "returned_ids": [
+    "outcome-report_1273",
+    "outcome-report_1274"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_609"
+   },
+   "returned_ids": [
+    "secondary-report_701"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_610"
+   },
+   "returned_ids": [
+    "outcome-report_1275",
+    "outcome-report_1276"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_610"
+   },
+   "returned_ids": [
+    "secondary-report_702"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_63"
+   },
+   "returned_ids": [
+    "ad_63"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_165"
+   },
+   "returned_ids": [
+    "ad_165"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_64"
+   },
+   "returned_ids": [
+    "ad_64"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_183",
+    "ad_id": "ad_165"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_183",
+    "ad_id": "ad_63"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_184",
+    "ad_id": "ad_64"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 3
+   },
+   "returned_ids": [
+    "ab-test_486"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_608"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_609"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_610"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_486"
+   },
+   "returned_ids": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_165 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_165",
+   "scope_id": "scope_183",
+   "allocation_usd": 140.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_63 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_165 (campaign) image media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "ad_64 (campaign) image media/draftkings/football-season-app-1321092556798997.jpg"
+   ],
+   "raw_reply_chars": 5031
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_486",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"allocation_usd\":140}]",
+  "unallocated_budget_usd": 0,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_63\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":91,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":6.75,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":3.66,\"unit\":\"percent\",\"numerator\":15,\"denominator\":410,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_165\",\"scope\":{\"scope_id\":\"scope_183\"},\"spend_usd\":614.18,\"qualifying_outcomes\":189,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.25,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"install_eligibility_rejection_rate\",\"value\":4.35,\"unit\":\"percent\",\"numerator\":24,\"denominator\":552,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":5,\"meets_limit\":true}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_165\",\"element\":\"opening copy line plus Learn More CTA (bundled change)\",\"reference\":\"Eligible adults can open the fantasy app to see the Battle Royale format. / CTA \\\"Learn More\\\"\",\"proposed_change\":\"Keep ad_165 as one tested package in designated area A. Do not report the gain as coming from the opening line alone or from the CTA alone. Do not carry a single edit to other ads until an isolated test supports it.\",\"reason\":\"ab-test_486 changed two things at once: it added an opening line and switched the CTA from Install Now to Learn More. The image asset was the same in both arms (Images 1 and 2, same Battle Royale 'Introducing' asset). The test supports credit only for the combined package.\",\"source_id\":\"ab-test_486\"},{\"ad_variant_id\":\"ad_64\",\"element\":\"different image asset and audience (area B, Android)\",\"reference\":\"Image 3: 'THIS PLAYER WON $50,000 WITH ONE $3 LINEUP' football-season asset\",\"proposed_change\":\"Do not expect the area-A copy/CTA result to repeat on ad_64. Revisit only if scope_184 becomes eligible and an isolated test has run there.\",\"reason\":\"ad_64 uses a different asset with a prize-win claim, runs on a different OS and region, and its scope is not eligible. Nothing from ab-test_486 was held fixed against it.\",\"source_id\":\"delivery_610\"}]",
+  "comparisons_json": "[{\"status\":\"analyzed\",\"comparison_id\":\"ab-test_486\",\"arms\":[\"arm_01\",\"arm_02\"],\"varied\":[\"added opening copy line\",\"CTA Install Now -> Learn More\"],\"held_fixed\":[\"audience eligibility\",\"platform and placement (Facebook feed, designated area A)\",\"delivery dates (2026-09-04)\",\"media asset\",\"offer\",\"original body copy\",\"total arm spend\"],\"finding\":\"Arm A (ad_63, control): $614.18 spend, 91 eligible first app opens, $6.75 per open, rejection rate 3.66% (15/410), meets the 5% limit. Arm B (ad_165, treatment): $614.18 spend, 189 opens, $3.25 per open, rejection rate 4.35% (24/552), meets the limit. Funnel: eligible installs were 462 vs 568, so opens per install were about 19.7% vs 33.3%. All results are settled and nothing is pending. Because two elements changed together, the gain can be credited only to the combined copy+CTA package, not to a single edit. The result supports funding ad_165 in scope_183.\"},{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_165 copy (opening line) + Install Now CTA\",\"ad_165 copy (opening line) + Learn More CTA\"],\"varied\":[\"CTA only\"],\"held_fixed\":[\"opening line and body copy\",\"media asset\",\"audience\",\"Facebook feed designated area A\",\"delivery dates\",\"arm spend\",\"3-day rejection window\"],\"decision_rule\":\"Credit the CTA if the Learn More arm has the lower cost per eligible first app open and both arms keep install_eligibility_rejection_rate <= 5%. If the arms tie, credit the opening line. Only then test repeating the isolated edit in another eligible scope.\"}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_486\",\"detail\":\"$140 budget, cost_per_outcome objective, install_eligibility_rejection_rate <= 5%, as_of 2026-09-18\"},{\"source_id\":\"scope_183\",\"detail\":\"Designated area A Facebook feed iOS, eligible, cap $140\"},{\"source_id\":\"scope_184\",\"detail\":\"Designated area B Facebook feed Android, not eligible, so ad_64 cannot be funded\"},{\"source_id\":\"ab-test_486\",\"detail\":\"Treatment added an opening line AND changed the CTA, so no single edit is isolated\"},{\"source_id\":\"outcome-report_1274\",\"detail\":\"ad_165: 189 eligible first app opens on $614.18 ($3.25 each)\"},{\"source_id\":\"secondary-report_701\",\"detail\":\"ad_165 rejection rate 4.35% (24/552), meets limit\"},{\"source_id\":\"outcome-report_1272\",\"detail\":\"ad_63: 91 opens on $614.18 ($6.75 each)\"},{\"source_id\":\"secondary-report_700\",\"detail\":\"ad_63 rejection rate 3.66% (15/410), meets limit\"},{\"source_id\":\"outcome-report_1273\",\"detail\":\"ad_165: 568 eligible installs\"},{\"source_id\":\"outcome-report_1271\",\"detail\":\"ad_63: 462 eligible installs\"},{\"source_id\":\"outcome-report_1276\",\"detail\":\"ad_64: $2.33 per open, but in an ineligible scope\"},{\"source_id\":\"secondary-report_702\",\"detail\":\"ad_64 rejection rate 3.45%, irrelevant because the scope is ineligible\"}]",
+  "rationale": "Fund ad_165 in scope_183 for the full $140: $3.25 per eligible first open with 4.35% rejection, against $6.75 for ad_63. We can credit only the combined opening line plus Learn More CTA, because ab-test_486 changed both. ad_64 ($2.33) sits in ineligible scope_184 and cannot be funded. Nothing is unallocated. A CTA-only test would show which edit is worth repeating."
+ }
+}

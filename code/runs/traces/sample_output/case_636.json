@@ -1,0 +1,190 @@
+{
+ "case_id": "case_636",
+ "seconds": 20.4,
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": [
+    "github.md"
+   ]
+  },
+  {
+   "tool": "get_case_scopes",
+   "args": {
+    "case_id": "case_636"
+   },
+   "returned_ids": [
+    "scope_327"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_id": "scope_327"
+   },
+   "returned_ids": [
+    "delivery_810",
+    "delivery_811"
+   ]
+  },
+  {
+   "tool": "get_peer_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_810"
+   },
+   "returned_ids": [
+    "outcome-report_1619",
+    "outcome-report_1620"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_810"
+   },
+   "returned_ids": [
+    "secondary-report_879"
+   ]
+  },
+  {
+   "tool": "get_outcome_reports",
+   "args": {
+    "delivery_id": "delivery_811"
+   },
+   "returned_ids": [
+    "outcome-report_1621",
+    "outcome-report_1622"
+   ]
+  },
+  {
+   "tool": "get_secondary_reports",
+   "args": {
+    "delivery_id": "delivery_811"
+   },
+   "returned_ids": [
+    "secondary-report_880"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad_139"
+   ]
+  },
+  {
+   "tool": "get_ad",
+   "args": {
+    "ad_id": "ad_142"
+   },
+   "returned_ids": [
+    "ad_142"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_327",
+    "ad_id": "ad_139"
+   },
+   "returned_ids": [
+    "ad-limit_69"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_327",
+    "ad_id": "ad_142"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": 2
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_810"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_811"
+   },
+   "returned_ids": []
+  },
+  {
+   "tool": "inspect_creatives",
+   "args": {
+    "case_id": "case_636"
+   },
+   "returned_ids": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_142 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_142 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_142 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4"
+   ]
+  }
+ ],
+ "default_allocation": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_327",
+   "allocation_usd": 90.0
+  }
+ ],
+ "steps": [
+  {
+   "step": "plan",
+   "model": "claude-opus-5-5",
+   "images": [
+    "ad_139 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_139 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_142 (campaign) video frame at 0.5s [00:00] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_142 (campaign) video frame at 4.0s [00:03] of media/github/automate-release-notes-1123269653856922.mp4",
+    "ad_142 (campaign) video frame at 8.0s [00:07] of media/github/automate-release-notes-1123269653856922.mp4"
+   ],
+   "raw_reply_chars": 4012
+  },
+  {
+   "step": "verify",
+   "errors": []
+  },
+  {
+   "step": "clip",
+   "notes": []
+  }
+ ],
+ "final_row": {
+  "case_id": "case_636",
+  "allocations_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_327\"},\"allocation_usd\":90}]",
+  "unallocated_budget_usd": 60,
+  "decision_metrics_json": "[{\"ad_variant_id\":\"ad_139\",\"scope\":{\"scope_id\":\"scope_327\"},\"spend_usd\":80,\"qualifying_outcomes\":19,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":4.21,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":5,\"unit\":\"percent\",\"numerator\":1,\"denominator\":20,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":true}},{\"ad_variant_id\":\"ad_142\",\"scope\":{\"scope_id\":\"scope_327\"},\"spend_usd\":80,\"qualifying_outcomes\":22,\"primary\":{\"name\":\"cost_per_outcome\",\"value\":3.64,\"unit\":\"USD\",\"status\":\"confirmed\"},\"secondary\":{\"name\":\"workflow_verification_failure_rate\",\"value\":8.33,\"unit\":\"percent\",\"numerator\":2,\"denominator\":24,\"status\":\"confirmed\",\"operator\":\"<=\",\"limit\":6,\"meets_limit\":false}}]",
+  "creative_recommendations_json": "[{\"ad_variant_id\":\"ad_139\",\"element\":\"verification sentence in ad copy\",\"reference\":\"Run the assigned steps and check the result in your practice organization.\",\"proposed_change\":\"Keep this sentence in the funded rollout. Test it against a version with the sentence removed, keeping the opening line and the video the same.\",\"reason\":\"ad_139 has this sentence and met the limit at 5.0% failures (1/20). ad_142 lacks it and failed at 8.33% (2/24). The two ads also differ in the rest of the copy, so the sentence cannot get credit until a controlled test isolates it.\",\"source_id\":\"secondary-report_879\"},{\"ad_variant_id\":\"ad_139\",\"element\":\"video storyline vs workflow-led copy\",\"reference\":\"00:03-00:07\",\"proposed_change\":\"Consider adding an end frame that shows the output being checked against the expected result.\",\"reason\":\"At 00:03 the video shows a 'New automation' dialog (Weekly, Friday 10:00 AM). At 00:07 it shows the Changelog draft run. That matches ad_142's scheduling message ('Put repetitive work on auto-repeat.'). No frame shows verification, so in ad_139 only the copy carries the verification message.\",\"source_id\":\"outcome-report_1620\"}]",
+  "comparisons_json": "[{\"status\":\"proposed\",\"comparison_id\":null,\"arms\":[\"ad_139 copy with verification sentence\",\"ad_139 copy without verification sentence\"],\"varied\":[\"presence of 'Run the assigned steps and check the result in your practice organization.'\"],\"held_fixed\":[\"opening line 'Try the release-notes workflow in the GitHub Copilot app.'\",\"video automate-release-notes-1123269653856922.mp4\",\"CTA Download\",\"scope_327 (US Northeast, facebook_feed, iOS mobile, en-US, 18+)\",\"6-day verification window\",\"$25 media per arm\"],\"decision_rule\":\"Keep the sentence if the with-sentence arm keeps verification failures at or below 6% while the other arm does not, or if it reaches a lower cost per verified first workflow with both arms at or below 6%. Otherwise the sentence earns no credit.\",\"estimated_cost_usd\":50,\"available_for_test_usd\":60,\"fits_budget\":true}]",
+  "evidence_refs_json": "[{\"source_id\":\"case_636\",\"detail\":\"$150 budget, cost_per_outcome objective, workflow_verification_failure_rate <= 6%, as_of 2026-11-22\"},{\"source_id\":\"scope_327\",\"detail\":\"US Northeast facebook_feed scope is eligible, with a $150 scope cap\"},{\"source_id\":\"ad-limit_69\",\"detail\":\"Signed Northeast rollout clearance caps ad_139 at $90, in effect on 2026-11-22 (governing)\"},{\"source_id\":\"outcome-report_1620\",\"detail\":\"ad_139: 19 verified first workflows on $80 spend, $4.21 per outcome\"},{\"source_id\":\"secondary-report_879\",\"detail\":\"ad_139: 1 of 20 failed verification, 5.0%, meets the 6% limit\"},{\"source_id\":\"outcome-report_1622\",\"detail\":\"ad_142: 22 verified first workflows on $80 spend, $3.64 per outcome\"},{\"source_id\":\"secondary-report_880\",\"detail\":\"ad_142: 2 of 24 failed verification, 8.33%, breaks the 6% limit, so not fundable\"},{\"source_id\":\"outcome-report_1619\",\"detail\":\"ad_139: 41 attributed new installs\"},{\"source_id\":\"outcome-report_1621\",\"detail\":\"ad_142: 57 attributed new installs\"}]",
+  "rationale": "Fund ad_139 at $90 in Northeast scope_327, the cap set by ad-limit_69. Its results are mature: $4.21 per verified workflow with 5.0% failures. ad_142 is rejected despite $3.64 because failures are 8.33%, above the 6% limit. $60 stays unallocated. The proposed verification-sentence test costs $50 (two $25 arms), leaving $10 above the experiment's minimum."
+ }
+}
